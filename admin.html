@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Admin Panel - Add Games | Arena Store</title>
+  <link rel="preconnect" href="https://googleapis.com" />
+  <link rel="preconnect" href="https://gstatic.com" crossorigin />
+  <link href="https://googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .admin-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 18px; box-shadow: var(--shadow-sm); margin-bottom: 20px; }
+    .form-group { margin-bottom: 14px; }
+    .form-label { display: block; font-size: 0.82rem; font-weight: 700; color: var(--text-primary); margin-bottom: 6px; }
+    .form-control { width: 100%; padding: 10px 12px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-primary); font-family: inherit; font-size: 0.88rem; outline: none; margin-bottom: 6px; }
+    .form-control:focus { border-color: var(--play-green); background: var(--bg-primary); }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .checkbox-row { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); background: var(--bg-secondary); border: 1px solid var(--border-color); cursor: pointer; font-size: 0.86rem; font-weight: 500; }
+    .checkbox-row input { width: 18px; height: 18px; accent-color: var(--play-green); }
+    .mode-switch-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 12px; }
+    .mode-btn { padding: 10px; border-radius: var(--radius-sm); border: 1px solid var(--border-color); background: var(--bg-secondary); color: var(--text-secondary); font-size: 0.82rem; font-weight: 700; cursor: pointer; }
+    .mode-btn.active { background: var(--play-green-soft); border-color: var(--play-green); color: var(--play-green); }
+    .gpu-group-box { background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-md); padding: 12px; margin-bottom: 10px; }
+    .gpu-group-title { font-size: 0.84rem; font-weight: 700; color: var(--play-green); margin-bottom: 8px; }
+    .extra-row { display: grid; grid-template-columns: 1fr 1.4fr auto; gap: 6px; align-items: center; margin-bottom: 8px; }
+    .remove-extra-btn { background: #d93025; color: #fff; border: none; border-radius: 6px; height: 38px; padding: 0 10px; font-weight: 700; cursor: pointer; margin-bottom: 6px; }
+    .add-extra-btn { width: 100%; padding: 9px; border-radius: var(--radius-sm); border: 1px dashed var(--play-green); background: var(--play-green-soft); color: var(--play-green); font-size: 0.84rem; font-weight: 700; cursor: pointer; }
+    .code-output-box { width: 100%; min-height: 180px; padding: 12px; border-radius: var(--radius-sm); background: #121316; color: #00e676; font-family: monospace; font-size: 0.8rem; border: 1px solid var(--border-color); }
+    .admin-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 12px; }
+    .secondary-btn { height: 44px; border-radius: var(--radius-pill); border: 1px solid var(--play-green); background: var(--play-green-soft); color: var(--play-green); font-size: 0.88rem; font-weight: 700; cursor: pointer; }
+  </style>
+</head>
+<body class="light-theme">
+
+  <!-- Hidden Google Translate Container -->
+  <div id="google_translate_element" style="display: none;"></div>
+
+  <!-- Header -->
+  <header class="play-header">
+    <div class="header-top-row">
+      <a href="index.html" class="back-btn">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span class="brand-title">Arena Store Admin</span>
+      </a>
+
+      <div class="header-actions">
+        <button id="openLangModalBtn" class="icon-pill-btn" title="Change Language" aria-label="Language">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="currentLangLabel">EN</span>
+        </button>
+
+        <button id="themeToggleBtn" class="icon-circle-btn" title="Toggle Dark Mode" aria-label="Theme">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="store-container">
+    <div class="admin-card">
+      <h1 class="section-title" style="margin-bottom: 4px;">Add New Game</h1>
+      <p class="section-subtitle" style="margin-bottom: 16px;">Configure APK, OBB, DATA per GPU or Universal, plus Subtitles &amp; Add-ons.</p>
+
+      <form id="addGameForm">
+              <div class="form-group">
+          <label class="form-label" for="gameTitle">Game Title *</label>
+          <input type="text" id="gameTitle" class="form-control" placeholder="e.g. Hitman: Absolution Mobile" required />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="form-label" for="gameCategory">Platform Section *</label>
+            <select id="gameCategory" class="form-control" required>
+              <option value="Ports">Ports</option>
+              <option value="Android">Android</option>
+              <option value="Winlator">Winlator</option>
+              <option value="PS2">PS2</option>
+              <option value="PSP">PSP</option>
+              <option value="Wii">Wii</option>
+              <option value="GameCube">GameCube</option>
+              <option value="Others">Others</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="gameSize">Total Size *</label>
+            <input type="text" id="gameSize" class="form-control" placeholder="e.g. 2.4 GB" required />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group">
+            <label class="form-label" for="gameRating">Rating</label>
+            <input type="text" id="gameRating" class="form-control" value="4.9" />
+          </div>
+          <div class="form-group">
+            <label class="form-label">&nbsp;</label>
+            <label class="checkbox-row">
+              <input type="checkbox" id="gameFeatured" />
+              <span>Hero Featured (Top 6)</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="gameIcon">Square Icon URL *</label>
+          <input type="url" id="gameIcon" class="form-control" placeholder="https://..." required />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="gameBanner">Wide Banner / Screenshot URL</label>
+          <input type="url" id="gameBanner" class="form-control" placeholder="https://... (Optional)" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="gameDesc">About This Game *</label>
+          <textarea id="gameDesc" class="form-control" rows="3" placeholder="Game description, install guide (extract OBB/DATA)..." required></textarea>
+        </div>
+
+        <!-- Download Package Type -->
+        <div class="form-group">
+          <label class="form-label">Download Package Mode</label>
+          <div class="mode-switch-tabs">
+            <button type="button" class="mode-btn active" id="modeUniversalBtn">Universal (APK / OBB / DATA)</button>
+            <button type="button" class="mode-btn" id="modeGpuBtn">By GPU (Adreno, Mali, PVR, Tegra)</button>
+          </div>
+
+          <!-- Universal Mode: APK, OBB, DATA -->
+          <div id="universalLinkBox" class="gpu-group-box">
+            <div class="gpu-group-title">Universal Files (Fill only what is needed)</div>
+            <input type="url" id="uniApk" class="form-control" placeholder="APK / ISO / Direct File URL" />
+            <input type="url" id="uniObb" class="form-control" placeholder="OBB File URL (Optional)" />
+            <input type="url" id="uniData" class="form-control" placeholder="DATA File URL (Optional)" />
+          </div>
+
+          <!-- GPU Mode: Each GPU has APK, OBB, DATA -->
+          <div id="gpuLinksBox" class="hidden">
+            <div class="gpu-group-box">
+              <div class="gpu-group-title">Adreno GPU</div>
+              <input type="url" id="adrenoApk" class="form-control" placeholder="Adreno APK URL" />
+              <input type="url" id="adrenoObb" class="form-control" placeholder="Adreno OBB URL (Optional)" />
+              <input type="url" id="adrenoData" class="form-control" placeholder="Adreno DATA URL (Optional)" />
+            </div>
+
+            <div class="gpu-group-box">
+              <div class="gpu-group-title">Mali GPU</div>
+              <input type="url" id="maliApk" class="form-control" placeholder="Mali APK URL" />
+              <input type="url" id="maliObb" class="form-control" placeholder="Mali OBB URL (Optional)" />
+              <input type="url" id="maliData" class="form-control" placeholder="Mali DATA URL (Optional)" />
+            </div>
+
+            <div class="gpu-group-box">
+              <div class="gpu-group-title">PowerVR GPU</div>
+              <input type="url" id="powervrApk" class="form-control" placeholder="PowerVR APK URL" />
+              <input type="url" id="powervrObb" class="form-control" placeholder="PowerVR OBB URL (Optional)" />
+              <input type="url" id="powervrData" class="form-control" placeholder="PowerVR DATA URL (Optional)" />
+            </div>
+
+            <div class="gpu-group-box">
+              <div class="gpu-group-title">Tegra GPU</div>
+              <input type="url" id="tegraApk" class="form-control" placeholder="Tegra APK URL" />
+              <input type="url" id="tegraObb" class="form-control" placeholder="Tegra OBB URL (Optional)" />
+              <input type="url" id="tegraData" class="form-control" placeholder="Tegra DATA URL (Optional)" />
+            </div>
+          </div>
+        </div>
+                <!-- Additional Files: Subtitles, Save Data, Mods (Always Unblurred) -->
+        <div class="form-group">
+          <label class="form-label">Subtitles &amp; Additional Data (Always Unblurred)</label>
+          <div id="extrasContainer"></div>
+          <button type="button" id="addExtraBtn" class="add-extra-btn">+ Add Subtitle / Save Data / Extra File</button>
+        </div>
+
+        <button type="submit" class="primary-download-btn">Generate Code &amp; Save Preview</button>
+      </form>
+    </div>
+
+    <div id="resultSection" class="admin-card hidden">
+      <div class="section-header" style="cursor: default;">
+        <div>
+          <h2 class="section-title">Ready for games-data.js</h2>
+          <p class="section-subtitle">Saved to browser preview! Copy below to add permanently to games-data.js</p>
+        </div>
+      </div>
+      <textarea id="generatedCodeOutput" class="code-output-box" readonly></textarea>
+      <div class="admin-btn-row">
+        <button type="button" id="copyCodeBtn" class="secondary-btn">Copy Code</button>
+        <a href="index.html" class="primary-download-btn" style="margin-bottom: 0; text-decoration: none;">Open Store Preview</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Automatic Language Popup (Opens 2s after load) -->
+  <div id="languageModal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="langModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 id="langModalTitle">Choose your language</h3>
+        <button id="closeLangModalBtn" class="modal-close-btn" aria-label="Close">&times;</button>
+      </div>
+      <p class="modal-desc">Translate Arena Store automatically using Google Translate</p>
+      <div class="language-grid">
+        <button class="lang-option-btn" data-lang="en">
+          <span class="lang-flag">🇺🇸</span>
+          <span class="lang-name">English</span>
+        </button>
+        <button class="lang-option-btn" data-lang="pt">
+          <span class="lang-flag">🇧🇷</span>
+          <span class="lang-name">Português</span>
+        </button>
+        <button class="lang-option-btn" data-lang="es">
+          <span class="lang-flag">🇪🇸</span>
+          <span class="lang-name">Español</span>
+        </button>
+        <button class="lang-option-btn" data-lang="ru">
+          <span class="lang-flag">🇷🇺</span>
+          <span class="lang-name">Русский</span>
+        </button>
+        <button class="lang-option-btn" data-lang="ar">
+          <span class="lang-flag">🇸🇦</span>
+          <span class="lang-name">العربية</span>
+        </button>
+        <button class="lang-option-btn" data-lang="hi">
+          <span class="lang-flag">🇮🇳</span>
+          <span class="lang-name">हिन्दी</span>
+        </button>
+        <button class="lang-option-btn" data-lang="id">
+          <span class="lang-flag">🇮🇩</span>
+          <span class="lang-name">Indonesia</span>
+        </button>
+        <button class="lang-option-btn" data-lang="fr">
+          <span class="lang-flag">🇫🇷</span>
+          <span class="lang-name">Français</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Core App Script (Handles Theme + 2s Language Popup) -->
+  <script src="app.js"></script>
+
+  <!-- Admin Form & Package Builder Script -->
+  <script>
+    let linkMode = 'universal';
+    const modeUniversalBtn = document.getElementById('modeUniversalBtn');
+    const modeGpuBtn = document.getElementById('modeGpuBtn');
+    const universalLinkBox = document.getElementById('universalLinkBox');
+    const gpuLinksBox = document.getElementById('gpuLinksBox');
+
+    modeUniversalBtn.addEventListener('click', () => {
+      linkMode = 'universal';
+      modeUniversalBtn.classList.add('active');
+      modeGpuBtn.classList.remove('active');
+      universalLinkBox.classList.remove('hidden');
+      gpuLinksBox.classList.add('hidden');
+    });
+
+    modeGpuBtn.addEventListener('click', () => {
+      linkMode = 'gpu';
+      modeGpuBtn.classList.add('active');
+      modeUniversalBtn.classList.remove('active');
+      gpuLinksBox.classList.remove('hidden');
+      universalLinkBox.classList.add('hidden');
+    });
+
+    const extrasContainer = document.getElementById('extrasContainer');
+    function addExtraRow(defaultLabel = '') {
+      const row = document.createElement('div');
+      row.className = 'extra-row';
+      row.innerHTML = `
+        <input type="text" class="form-control extra-label-input" placeholder="e.g. PT-BR Subtitles" value="${defaultLabel}" />
+        <input type="url" class="form-control extra-url-input" placeholder="https://..." />
+        <button type="button" class="remove-extra-btn">&times;</button>
+      `;
+      row.querySelector('.remove-extra-btn').addEventListener('click', () => row.remove());
+      extrasContainer.appendChild(row);
+    }
+    addExtraRow('Subtitles Pack');
+    document.getElementById('addExtraBtn').addEventListener('click', () => addExtraRow(''));
+
+    function readTriple(prefix) {
+      const apk = document.getElementById(prefix + 'Apk').value.trim();
+      const obb = document.getElementById(prefix + 'Obb').value.trim();
+      const data = document.getElementById(prefix + 'Data').value.trim();
+      const obj = {};
+      if (apk) obj.apk = apk;
+      if (obb) obj.obb = obb;
+      if (data) obj.data = data;
+      return Object.keys(obj).length ? obj : null;
+    }
+
+    document.getElementById('addGameForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const title = document.getElementById('gameTitle').value.trim();
+      const slug = title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '') + '-' + Date.now().toString().slice(-4);
+      const icon = document.getElementById('gameIcon').value.trim();
+      const banner = document.getElementById('gameBanner').value.trim() || icon;
+
+      const gameObj = {
+        id: slug,
+        title: title,
+        category: document.getElementById('gameCategory').value,
+        featured: document.getElementById('gameFeatured').checked,
+        rating: document.getElementById('gameRating').value.trim() || '4.9',
+        size: document.getElementById('gameSize').value.trim(),
+        icon: icon,
+        banner: banner,
+        screenshots: [banner],
+        description: document.getElementById('gameDesc').value.trim()
+      };
+
+      if (linkMode === 'universal') {
+        const uni = readTriple('uni');
+        if (!uni) {
+          alert('Please add at least one Universal link (APK, OBB, or DATA).');
+          return;
+        }
+        gameObj.universalPackages = uni;
+      } else {
+        const gpuPackages = {};
+        const adreno = readTriple('adreno');
+        const mali = readTriple('mali');
+        const powervr = readTriple('powervr');
+        const tegra = readTriple('tegra');
+
+        if (adreno) gpuPackages.Adreno = adreno;
+        if (mali) gpuPackages.Mali = mali;
+        if (powervr) gpuPackages.PowerVR = powervr;
+        if (tegra) gpuPackages.Tegra = tegra;
+
+        if (Object.keys(gpuPackages).length === 0) {
+          alert('Please add at least one GPU package.');
+          return;
+        }
+        gameObj.gpuPackages = gpuPackages;
+      }
+
+      const extras = [];
+      document.querySelectorAll('.extra-row').forEach((row) => {
+        const label = row.querySelector('.extra-label-input').value.trim();
+        const url = row.querySelector('.extra-url-input').value.trim();
+        if (url) extras.push({ label: label || 'Additional Data / Subtitles', url: url });
+      });
+      if (extras.length > 0) gameObj.extras = extras;
+
+      const existing = JSON.parse(localStorage.getItem('arena_custom_games') || '[]');
+      existing.unshift(gameObj);
+      localStorage.setItem('arena_custom_games', JSON.stringify(existing));
+
+      document.getElementById('generatedCodeOutput').value = JSON.stringify(gameObj, null, 2) + ',';
+      document.getElementById('resultSection').classList.remove('hidden');
+      document.getElementById('resultSection').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    document.getElementById('copyCodeBtn').addEventListener('click', () => {
+      const box = document.getElementById('generatedCodeOutput');
+      box.select();
+      document.execCommand('copy');
+      document.getElementById('copyCodeBtn').textContent = 'Copied!';
+      setTimeout(() => { document.getElementById('copyCodeBtn').textContent = 'Copy Code'; }, 2000);
+    });
+  </script>
+
+  <!-- Google Translate Integration -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,pt,es,ru,ar,hi,id,fr,tr,vi',
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript" src="https://google.com"></script>
+</body>
+</html>

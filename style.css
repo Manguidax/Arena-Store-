@@ -1,0 +1,1032 @@
+/* =========================================================
+   ARENA STORE - 100% GOOGLE PLAY STORE UI (LIGHT & DARK)
+   ========================================================= */
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f1f3f4;
+  --bg-card: #ffffff;
+  --bg-chip: #f1f3f4;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --border-color: #dadce0;
+  --play-green: #01875f;
+  --play-green-hover: #016e4d;
+  --play-green-soft: #e6f4ea;
+  --yt-red: #ff0000;
+  --gamer-glow: rgba(1, 135, 95, 0.35);
+  --shadow-sm: 0 1px 3px rgba(60, 64, 67, 0.15);
+  --shadow-md: 0 4px 12px rgba(60, 64, 67, 0.18);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+}
+
+body.dark-theme {
+  --bg-primary: #121316;
+  --bg-secondary: #1e2025;
+  --bg-card: #1a1c20;
+  --bg-chip: #282a30;
+  --text-primary: #e8eaed;
+  --text-secondary: #9aa0a6;
+  --border-color: #3c4043;
+  --play-green: #00c88c;
+  --play-green-hover: #00e09d;
+  --play-green-soft: rgba(0, 200, 140, 0.14);
+  --gamer-glow: rgba(0, 200, 140, 0.4);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.6);
+}
+
+/* Hide Google Translate Top Banner */
+.goog-te-banner-frame.skiptranslate,
+.goog-te-gadget-icon,
+#goog-gt-tt {
+  display: none !important;
+}
+body {
+  top: 0 !important;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.45;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  overflow-x: hidden;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* =========================================================
+   HEADER & NAVIGATION (PLAY STORE STYLE)
+   ========================================================= */
+.play-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+  padding: 10px 16px 0;
+  transition: background-color 0.25s ease;
+}
+
+.header-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  max-width: 1120px;
+  margin: 0 auto 10px;
+}
+
+.brand-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.mdx-logo-svg {
+  flex-shrink: 0;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.15));
+}
+
+.brand-title {
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  color: var(--text-primary);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.icon-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 34px;
+  padding: 0 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.icon-circle-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.yt-subscribe-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 34px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  background-color: var(--yt-red);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 6px rgba(255, 0, 0, 0.25);
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.yt-subscribe-btn:active {
+  transform: scale(0.96);
+}
+
+/* Search Bar */
+.search-bar-wrapper {
+  max-width: 1120px;
+  margin: 0 auto 8px;
+}
+
+.search-input-box {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-pill);
+  padding: 0 14px;
+  height: 42px;
+  border: 1px solid transparent;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input-box:focus-within {
+  background-color: var(--bg-primary);
+  border-color: var(--play-green);
+  box-shadow: 0 0 0 3px var(--play-green-soft);
+}
+
+.search-icon {
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.search-input-box input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  padding: 0 10px;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.clear-search-btn {
+  background: none;
+  border: none;
+  color: var(--text-secondary);
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+/* Category Tabs */
+.category-tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  max-width: 1120px;
+  margin: 0 auto;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.category-tabs::-webkit-scrollbar {
+  display: none;
+}
+
+.tab-btn {
+  position: relative;
+  background: none;
+  border: none;
+  padding: 10px 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.tab-btn.active {
+  color: var(--play-green);
+  font-weight: 700;
+}
+
+.tab-btn.active::after {
+  content: '';
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 0;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background-color: var(--play-green);
+}
+/* =========================================================
+   MAIN STORE CONTAINER & HERO CAROUSEL (6 FEATURED GAMES)
+   ========================================================= */
+.store-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+
+.hero-section {
+  margin-bottom: 20px;
+}
+
+.hero-carousel-viewport {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--border-color);
+  background: #0d1117;
+}
+
+.hero-track {
+  display: flex;
+  transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+.hero-slide {
+  position: relative;
+  min-width: 100%;
+  height: 225px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  padding: 18px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.hero-slide-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.68);
+  transform: scale(1);
+  transition: transform 4.5s ease-out;
+}
+
+/* Gamer Ken Burns + Neon Pulse Animation on Active Slide */
+.hero-slide.active-slide .hero-slide-bg {
+  animation: gamerZoomBanner 4.5s ease-out forwards;
+}
+
+.hero-slide.active-slide {
+  animation: gamerEdgeFlash 0.75s ease-out;
+}
+
+@keyframes gamerZoomBanner {
+  0% {
+    transform: scale(1.02);
+  }
+  100% {
+    transform: scale(1.11);
+  }
+}
+
+@keyframes gamerEdgeFlash {
+  0% {
+    box-shadow: inset 0 0 0 2px #00e676, 0 0 22px rgba(0, 230, 118, 0.65);
+  }
+  100% {
+    box-shadow: inset 0 0 0 0px transparent, 0 0 0 transparent;
+  }
+}
+
+.hero-slide::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(10, 12, 16, 0.94) 12%, rgba(10, 12, 16, 0.35) 60%, transparent 100%);
+  pointer-events: none;
+}
+
+.hero-slide-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hero-slide-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.hero-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(1, 135, 95, 0.9);
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.hero-title {
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hero-desc {
+  font-size: 0.8rem;
+  color: #d1d5db;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hero-get-btn {
+  flex-shrink: 0;
+  background-color: #01875f;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  border: none;
+  box-shadow: 0 3px 10px rgba(1, 135, 95, 0.45);
+}
+
+.hero-dots {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 3;
+  display: flex;
+  gap: 5px;
+}
+
+.hero-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  transition: width 0.25s ease, background-color 0.25s ease;
+}
+
+.hero-dot.active {
+  width: 18px;
+  border-radius: 99px;
+  background: #00e676;
+}
+
+/* =========================================================
+   HARDWARE & GPU DETECTOR CARD
+   ========================================================= */
+.hardware-card {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+  margin-bottom: 22px;
+}
+
+.hardware-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.hardware-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: var(--text-secondary);
+}
+
+.pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--play-green);
+  box-shadow: 0 0 0 0 var(--gamer-glow);
+  animation: pulseHardware 1.8s infinite;
+}
+
+@keyframes pulseHardware {
+  0% { box-shadow: 0 0 0 0 var(--gamer-glow); }
+  70% { box-shadow: 0 0 0 6px rgba(1, 135, 95, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(1, 135, 95, 0); }
+}
+
+.gpu-pill {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: var(--radius-pill);
+  background-color: var(--play-green-soft);
+  color: var(--play-green);
+}
+
+.hardware-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px 12px;
+}
+
+.hw-item {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-card);
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border-color);
+}
+
+.hw-label {
+  font-size: 0.7rem;
+  color: var(--text-secondary);
+}
+
+.hw-value {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* =========================================================
+   PLATFORM SECTIONS & PLAY STORE GAME CARDS
+   ========================================================= */
+.store-section {
+  margin-bottom: 24px;
+}
+
+.section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.section-title {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.section-subtitle {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+}
+
+.section-arrow {
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  padding: 4px 8px;
+}
+
+.horizontal-scroll-row {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.horizontal-scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 14px;
+}
+
+.game-card {
+  flex: 0 0 114px;
+  scroll-snap-align: start;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: transform 0.18s ease;
+}
+
+.games-grid .game-card {
+  flex: none;
+  width: 100%;
+}
+
+.game-card:active {
+  transform: scale(0.96);
+}
+
+.game-icon-wrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 20px;
+  overflow: hidden;
+  background-color: var(--bg-secondary);
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 7px;
+}
+
+.game-icon-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.platform-mini-tag {
+  position: absolute;
+  bottom: 5px;
+  right: 5px;
+  font-size: 0.62rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 5px;
+  background: rgba(18, 19, 22, 0.82);
+  color: #ffffff;
+}
+
+.game-card-title {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.3em;
+  margin-bottom: 3px;
+}
+
+.game-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.card-get-btn {
+  display: block;
+  width: 100%;
+  text-align: center;
+  padding: 5px 0;
+  border-radius: var(--radius-pill);
+  background-color: var(--play-green-soft);
+  color: var(--play-green);
+  font-size: 0.76rem;
+  font-weight: 700;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.game-card:hover .card-get-btn {
+  background-color: var(--play-green);
+  color: #ffffff;
+}
+/* =========================================================
+   DOWNLOAD DETAILS PAGE (download.html)
+   ========================================================= */
+.download-nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 12px 16px;
+}
+
+.back-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.app-detail-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.app-detail-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: var(--shadow-md);
+  flex-shrink: 0;
+  background-color: var(--bg-secondary);
+}
+
+.app-detail-headings {
+  flex: 1;
+  min-width: 0;
+}
+
+.app-detail-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.25;
+  margin-bottom: 4px;
+}
+
+.app-detail-category {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--play-green);
+}
+
+.app-detail-sub {
+  font-size: 0.78rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* Play Store 3-Column Metrics Row */
+.app-metrics-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+  text-align: center;
+  padding: 12px 0;
+  margin-bottom: 18px;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.metric-box {
+  position: relative;
+  padding: 0 8px;
+}
+
+.metric-box:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 15%;
+  height: 70%;
+  width: 1px;
+  background-color: var(--border-color);
+}
+
+.metric-top {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.metric-bottom {
+  font-size: 0.72rem;
+  color: var(--text-secondary);
+  margin-top: 2px;
+}
+
+/* Primary Download Button & 5s Countdown */
+.primary-download-btn {
+  width: 100%;
+  height: 46px;
+  border-radius: var(--radius-pill);
+  border: none;
+  background-color: var(--play-green);
+  color: #ffffff;
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 3px 10px rgba(1, 135, 95, 0.3);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+  margin-bottom: 16px;
+}
+
+.primary-download-btn:hover {
+  background-color: var(--play-green-hover);
+}
+
+.primary-download-btn:active {
+  transform: scale(0.98);
+}
+
+.primary-download-btn.counting {
+  background-color: #3c4043;
+  cursor: wait;
+}
+
+/* Unlocked Download Packages Panel (GPU Smart Filter + Subtitles) */
+.download-packages-panel {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 14px;
+  margin-bottom: 20px;
+  animation: fadeSlideDown 0.3s ease;
+}
+
+@keyframes fadeSlideDown {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.packages-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.package-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.package-download-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  text-decoration: none;
+  color: var(--text-primary);
+  transition: all 0.25s ease;
+}
+
+/* Recommended GPU (Adreno, Mali, PowerVR, Tegra) & Subtitles (Always Clear) */
+.package-download-link.recommended-pkg,
+.package-download-link.subtitle-pkg {
+  border: 2px solid var(--play-green);
+  background-color: var(--play-green-soft);
+  box-shadow: 0 3px 10px rgba(1, 135, 95, 0.18);
+  filter: none;
+  opacity: 1;
+}
+
+/* Non-matching GPUs get blurred to prevent wrong downloads */
+.package-download-link.blurred-gpu-pkg {
+  filter: blur(2.6px);
+  opacity: 0.52;
+  border-style: dashed;
+}
+
+.package-download-link.blurred-gpu-pkg:hover,
+.package-download-link.blurred-gpu-pkg:focus {
+  filter: blur(0px);
+  opacity: 0.95;
+}
+
+.pkg-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.pkg-title {
+  font-size: 0.88rem;
+  font-weight: 700;
+}
+
+.pkg-badge {
+  display: inline-block;
+  width: fit-content;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 5px;
+  background-color: var(--play-green);
+  color: #ffffff;
+}
+
+.pkg-badge.sub-badge {
+  background-color: #1a73e8;
+}
+
+.pkg-badge.muted-badge {
+  background-color: var(--text-secondary);
+}
+
+.pkg-action-icon {
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: var(--play-green);
+  white-space: nowrap;
+}
+
+/* Screenshots Gallery */
+.screenshots-row {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  margin-bottom: 20px;
+  padding-bottom: 4px;
+  scrollbar-width: none;
+}
+
+.screenshots-row::-webkit-scrollbar {
+  display: none;
+}
+
+.screenshot-img {
+  height: 165px;
+  width: auto;
+  border-radius: var(--radius-md);
+  object-fit: cover;
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+}
+
+.about-game-box {
+  margin-bottom: 24px;
+}
+
+.about-game-text {
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-top: 6px;
+}
+
+/* =========================================================
+   LANGUAGE POPUP MODAL (2s AUTO-OPEN)
+   ========================================================= */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  background-color: rgba(0, 0, 0, 0.58);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 460px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 22px;
+  padding: 20px;
+  box-shadow: var(--shadow-md);
+  animation: slideUpModal 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes slideUpModal {
+  from { opacity: 0; transform: translateY(28px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.modal-header h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.modal-close-btn {
+  background: var(--bg-secondary);
+  border: none;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.modal-desc {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  margin-bottom: 14px;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.lang-option-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.86rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.lang-option-btn:hover {
+  border-color: var(--play-green);
+  background-color: var(--play-green-soft);
+}
+
+.lang-flag {
+  font-size: 1.2rem;
+}
+
+/* Desktop Adjustments */
+@media (min-width: 768px) {
+  .hero-slide {
+    height: 310px;
+    padding: 28px;
+  }
+  .hardware-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .modal-backdrop {
+    align-items: center;
+  }
+}
