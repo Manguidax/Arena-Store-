@@ -550,5 +550,35 @@ src="https://translate.google.com/translate_a/element.js?cb=googleTranslateEleme
     ajustarCabecalho();
 })();
 </script>
+  <script>
+(function () {
+    const palavrasProtegidas = [
+        "Ports"
+    ];
+
+    function protegerPalavras() {
+        document.querySelectorAll(
+            "button, h1, h2, h3, span, a, label"
+        ).forEach(elemento => {
+            if (palavrasProtegidas.includes(
+                elemento.textContent.trim()
+            )) {
+                elemento.classList.add("notranslate");
+                elemento.setAttribute("translate", "no");
+            }
+        });
+    }
+
+    protegerPalavras();
+
+    new MutationObserver(protegerPalavras).observe(
+        document.body,
+        {
+            childList: true,
+            subtree: true
+        }
+    );
+})();
+  </script>
 </body>
   </html>
