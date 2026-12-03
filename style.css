@@ -1275,3 +1275,97 @@ html.translated-rtl .play-header {
     margin-top: 35px;
     transition: margin-top 0.25s ease;
 }
+/* =====================================
+   ARENA STORE - DETECTOR RESPONSIVO
+   CORREÇÃO GOOGLE TRADUTOR
+===================================== */
+
+body.google-traduzindo .hardware-card {
+    width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+body.google-traduzindo .hardware-header {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+}
+
+body.google-traduzindo .hardware-badge {
+    flex: 1 1 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+body.google-traduzindo .hardware-badge span {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.4;
+}
+
+body.google-traduzindo .gpu-pill {
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+    line-height: 1.4;
+}
+
+body.google-traduzindo .hardware-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    width: 100%;
+}
+
+body.google-traduzindo .hw-item {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+body.google-traduzindo .hw-label,
+body.google-traduzindo .hw-value {
+    display: block;
+    max-width: 100%;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: normal;
+    line-height: 1.4;
+    box-sizing: border-box;
+}
+
+body.google-traduzindo .hw-label {
+    font-size: 0.70rem;
+    margin-bottom: 4px;
+}
+
+body.google-traduzindo .hw-value {
+    font-size: 0.76rem;
+}
+
+/* Celulares */
+
+@media (max-width: 400px) {
+    body.google-traduzindo .hardware-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    body.google-traduzindo .hw-label {
+        font-size: 0.65rem;
+    }
+
+    body.google-traduzindo .hw-value {
+        font-size: 0.70rem;
+    }
+   }
