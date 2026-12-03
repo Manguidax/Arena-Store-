@@ -530,6 +530,25 @@ document.querySelectorAll('.arena-lang-btn').forEach(button => {
 <script
 src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
 </script>
+<script>
+(function () {
+    function ajustarCabecalho() {
+        const traduzido =
+            document.documentElement.classList.contains('translated-ltr') ||
+            document.documentElement.classList.contains('translated-rtl');
 
+        document.body.classList.toggle('google-traduzindo', traduzido);
+    }
+
+    const observer = new MutationObserver(ajustarCabecalho);
+
+    observer.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ['class']
+    });
+
+    ajustarCabecalho();
+})();
+</script>
 </body>
   </html>
