@@ -37,5 +37,21 @@ window.ARENA_GAMES = [
     "apk": "https://dl.apkvision.org/pes-2018/PES-2018-v0.3.0-patches-pes2018-full-apkvision.apk",
     "obb": "https://dl.apkvision.net/pes-2018/PES-2018-apkvision.7z"
   }
-},// Cole aqui os códigos gerados pelo seu admin.html
+},/{
+  "id": "modern-combat-3-fallen-nation-6677",
+  "title": "Modern Combat 3: Fallen Nation",
+  "category": "Android",
+  "featured": false,
+  "rating": "4.9",
+  "size": "860MB",
+  "icon": "https://apkvision.org/wp-content/uploads/2017/09/8275.jpg",
+  "banner": "https://img.apkvision.org/modern-combat-3-fallen-nation/modern-combat-3-fallen-nation-4.webp",
+  "screenshots": [
+    "https://img.apkvision.org/modern-combat-3-fallen-nation/modern-combat-3-fallen-nation-4.webp"
+  ],
+  "description": "Modern Combat 3: Fallen Nation / MC3 – one of the best and realistic shooters, from the first person – Modern Combat for android returns! The third part is called Fallen Nation. As before, the battle for freedom of the United States with improved graphics and physics, even more missions and weapons are waiting for you!\n\n• Complete 13 missions from Los Angeles to Pakistan.\n• Available 4 modes of network game: escort, destruction, helicopter fight, chase 4 by 4\n• Improved and reworked gameplay for smartphones with new sprint and roll-over functions.\n• Stunning special effects and a detailed graphic environment.\n• Sound effects and professional sound, making the game even more exciting",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/modern-combat-3-fallen-nation/Modern-Combat-3-Fallen-Nation-v1.1.7g-APKVision.apk"
+  }
+},/ Cole aqui os códigos gerados pelo seu admin.html
 ];
