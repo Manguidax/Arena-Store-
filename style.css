@@ -1030,3 +1030,248 @@ body {
     align-items: center;
   }
 }
+/* ==========================================
+   ARENA STORE - COMPACT DESIGN
+   AJUSTES DE FONTES E ESPAÇAMENTOS
+========================================== */
+
+/* Cabeçalho */
+.play-header {
+    padding: 7px 12px 0;
+}
+
+.header-top-row {
+    margin-bottom: 6px;
+}
+
+.brand-title {
+    font-size: 1.05rem;
+}
+
+.icon-pill-btn {
+    height: 30px;
+    font-size: 0.72rem;
+}
+
+/* Pesquisa */
+.search-input-box {
+    height: 37px;
+}
+
+.search-input-box input {
+    font-size: 0.82rem;
+}
+
+/* Categorias */
+.tab-btn {
+    font-size: 0.78rem;
+    padding: 8px 10px;
+}
+
+/* Conteúdo */
+.store-container {
+    padding: 12px 12px 35px;
+}
+
+/* Banner */
+.hero-slide {
+    height: 190px;
+    padding: 14px;
+}
+
+.hero-title {
+    font-size: 1rem;
+}
+
+.hero-desc {
+    font-size: 0.72rem;
+}
+
+.hero-tag {
+    font-size: 0.60rem;
+}
+
+.hero-get-btn {
+    font-size: 0.75rem;
+    padding: 7px 14px;
+}
+
+/* Hardware */
+.hardware-card {
+    padding: 10px;
+    margin-bottom: 16px;
+}
+
+.hardware-badge {
+    font-size: 0.66rem;
+}
+
+.gpu-pill {
+    font-size: 0.68rem;
+}
+
+.hw-label {
+    font-size: 0.65rem;
+}
+
+.hw-value {
+    font-size: 0.76rem;
+}
+
+/* Categorias de jogos */
+.store-section {
+    margin-bottom: 19px;
+}
+
+.section-header {
+    margin-bottom: 9px;
+}
+
+.section-title {
+    font-size: 0.98rem;
+}
+
+.section-subtitle {
+    font-size: 0.70rem;
+}
+
+/* Espaço entre jogos */
+.horizontal-scroll-row {
+    gap: 9px;
+}
+
+.games-grid {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    gap: 10px;
+}
+
+/* Cards */
+.game-card {
+    flex: 0 0 105px;
+}
+
+.game-icon-wrap {
+    border-radius: 15px;
+    margin-bottom: 5px;
+}
+
+.platform-mini-tag {
+    font-size: 0.56rem;
+}
+
+/* Nome dos jogos */
+.game-card-title {
+    font-size: 0.74rem;
+    line-height: 1.3;
+    min-height: 2em;
+    margin-bottom: 2px;
+}
+
+/* Informações dos jogos */
+.game-card-meta {
+    font-size: 0.65rem;
+    margin-bottom: 4px;
+}
+
+/* Botão GET */
+.card-get-btn {
+    font-size: 0.68rem;
+    padding: 4px 0;
+}
+
+/* ==========================================
+   PÁGINA DE DOWNLOAD
+========================================== */
+
+.download-nav-bar {
+    padding: 9px 12px;
+}
+
+.back-btn {
+    font-size: 0.84rem;
+}
+
+.app-detail-hero {
+    gap: 12px;
+    margin-bottom: 14px;
+}
+
+.app-detail-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 16px;
+}
+
+.app-detail-title {
+    font-size: 1.18rem;
+}
+
+.app-detail-category {
+    font-size: 0.76rem;
+}
+
+.app-detail-sub {
+    font-size: 0.70rem;
+}
+
+.app-metrics-row {
+    padding: 9px 0;
+    margin-bottom: 14px;
+}
+
+.metric-top {
+    font-size: 0.82rem;
+}
+
+.metric-bottom {
+    font-size: 0.65rem;
+}
+
+.primary-download-btn {
+    height: 42px;
+    font-size: 0.86rem;
+}
+
+/* ==========================================
+   AJUSTES EXCLUSIVOS PARA CELULARES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .store-container {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .hero-slide {
+        height: 170px;
+    }
+
+    .games-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px 9px;
+    }
+
+    .game-card {
+        min-width: 0;
+    }
+
+    .game-icon-wrap {
+        border-radius: 13px;
+    }
+
+    .section-title {
+        font-size: 0.94rem;
+    }
+
+    .horizontal-scroll-row {
+        gap: 8px;
+    }
+   }
+/* AJUSTE AUTOMÁTICO PARA GOOGLE TRADUTOR */
+
+html.translated-ltr .play-header,
+html.translated-rtl .play-header {
+    margin-top: 35px;
+    transition: margin-top 0.25s ease;
+}
