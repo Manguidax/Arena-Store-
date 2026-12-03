@@ -1369,3 +1369,105 @@ body.google-traduzindo .hw-value {
         font-size: 0.70rem;
     }
    }
+/* ======================================
+   ARENA STORE - LANGUAGE POPUP PRO
+====================================== */
+
+/* Fundo do popup */
+#arenaLanguagePopup {
+    padding: 12px;
+    background: rgba(0, 0, 0, 0.65);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+/* Caixa principal */
+#arenaLanguagePopup .arena-lang-card {
+    width: 100%;
+    max-width: 340px;
+    max-height: 85vh;
+    overflow-y: auto;
+    padding: 18px;
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,0.12);
+    box-shadow: 0 15px 45px rgba(0,0,0,0.4);
+
+    animation: arenaPopupEnter 0.38s
+    cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Animação de entrada */
+@keyframes arenaPopupEnter {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.94);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Título */
+#arenaLanguagePopup .arena-lang-header h3 {
+    font-size: 17px;
+}
+
+/* Botão fechar */
+#arenaLanguagePopup #arenaLangClose {
+    font-size: 24px;
+}
+
+/* Descrição */
+#arenaLanguagePopup .arena-lang-desc {
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+/* Grade de idiomas */
+#arenaLanguagePopup .arena-lang-grid {
+    gap: 8px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+/* Botões */
+#arenaLanguagePopup .arena-lang-btn {
+    min-width: 0;
+    padding: 10px 8px;
+    gap: 7px;
+    font-size: 12px;
+    border-radius: 10px;
+    transition: all 0.2s ease;
+}
+
+/* Bandeiras */
+#arenaLanguagePopup .arena-lang-btn img {
+    width: 20px;
+    height: 14px;
+    flex-shrink: 0;
+}
+
+/* Efeito ao tocar */
+#arenaLanguagePopup .arena-lang-btn:active {
+    transform: scale(0.96);
+}
+
+/* Status */
+#arenaLanguagePopup #arenaLangStatus {
+    font-size: 11px;
+    margin-top: 13px;
+}
+
+/* Celulares pequenos */
+@media (max-width: 360px) {
+    #arenaLanguagePopup .arena-lang-card {
+        max-width: 310px;
+        padding: 14px;
+    }
+
+    #arenaLanguagePopup .arena-lang-btn {
+        font-size: 11px;
+        padding: 9px 6px;
+    }
+   }
