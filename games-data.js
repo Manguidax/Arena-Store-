@@ -55,4 +55,38 @@ window.ARENA_GAMES = [
     "apk": "https://dl.apkvision.org/modern-combat-3-fallen-nation/Modern-Combat-3-Fallen-Nation-v1.1.7g-APKVision.apk"
   }
 },
+   {
+  "id": "the-walking-dead-season-two-pt-br-8063",
+  "title": "THE WALKING DEAD SEASON TWO (PT-BR🇧🇷)",
+  "category": "Android",
+  "featured": true,
+  "rating": "4.6",
+  "size": "2.03GB",
+  "icon": "https://play-lh.googleusercontent.com/h83TWRRQUnfYEOey3hVejDLzyZ1W0NEnZDVzzfCIurAu3fRx4sKXDg0XX7aml0BY-m16U0PKOyzMiHMe7IbbxQ",
+  "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png",
+  "screenshots": [
+    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png"
+  ],
+  "description": "The Walking Dead: Season Two – the follow-up to the acclaimed game The Walking Dead. It is an episodic, point-and-click adventure game based on the \"The Walking Dead\" comic book series by Robert Kirkman. The second season continues the adventures of Clementine, an orphan from Atlanta and the sole survivor in a world gone mad. The game picks up right where the adventures of the first season left off.",
+  "gpuPackages": {
+    "Adreno": {
+      "apk": "https://shrinkme.click/Wds2GPUadreno"
+    },
+    "Mali": {
+      "apk": "https://shrinkme.click/Wds2GPUmali"
+    },
+    "PowerVR": {
+      "apk": "https://shrinkme.click/Wds2GPUpowervr"
+    },
+    "Tegra": {
+      "apk": "https://shrinkme.click/Wds2GPUtegra"
+    }
+  },
+  "extras": [
+    {
+      "label": "Subtitle PT-BR 🇧🇷",
+      "url": "https://drive.google.com/file/d/19XL984CZ3wjwtKzyvAIXjhoDD1uRKxLj/view?usp=drivesdk"
+    }
+  ]
+},
 ];
