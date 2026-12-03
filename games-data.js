@@ -37,7 +37,8 @@ window.ARENA_GAMES = [
     "apk": "https://dl.apkvision.org/pes-2018/PES-2018-v0.3.0-patches-pes2018-full-apkvision.apk",
     "obb": "https://dl.apkvision.net/pes-2018/PES-2018-apkvision.7z"
   }
-},/{
+},
+   {
   "id": "modern-combat-3-fallen-nation-6677",
   "title": "Modern Combat 3: Fallen Nation",
   "category": "Android",
@@ -53,5 +54,5 @@ window.ARENA_GAMES = [
   "universalPackages": {
     "apk": "https://dl.apkvision.org/modern-combat-3-fallen-nation/Modern-Combat-3-Fallen-Nation-v1.1.7g-APKVision.apk"
   }
-},/ Cole aqui os códigos gerados pelo seu admin.html
+},
 ];
