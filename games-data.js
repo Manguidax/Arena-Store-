@@ -178,4 +178,22 @@ window.ARENA_GAMES = [
     "apk": "https://dl.apkvision.org/gta-5/GTA-V-v4.4.4-prod-apkvision.apk"
   }
 },
+   {
+  "id": "x-men-origins-wolverine-8352",
+  "title": "X-Men Origins: Wolverine",
+  "category": "Ports",
+  "featured": true,
+  "rating": "4.8",
+  "size": "6.07GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2026/12/x-men_origins_wolverine-square_2-140x140.jpg",
+  "banner": "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp",
+  "screenshots": [
+    "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp"
+  ],
+  "description": "This is an unofficial port of X-Men Origins: Wolverine for Android with touchscreen controls. Enjoy the game!\n\nINSTALLATION GUIDE:\n\n1. Download and install the X-Men Origins: Wolverine APK.\n\n2. Download and extract the .zip archive to get the game folder.\n\n3. Open the app, tap IMPORT FILES, choose Import Game Folder (Recommended), and select the extracted game folder.\n\n4. Wait for the files to import and the status to change to READY.\n\n5. Tap PLAY WOLVERINE to start the game.",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
+    "obb": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip"
+  }
+},
 ];
