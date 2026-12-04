@@ -161,24 +161,7 @@ window.ARENA_GAMES = [
     "obb": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check"
   }
 },
-   {
-  "id": "gta-v-2394",
-  "title": "GTA V",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.9",
-  "size": "290 MB + an additional 24 GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2019/08/ff3e12af5edebc5301ca1571986bb68d-140x140.png",
-  "banner": "https://img.apkvision.org/gta-5/gta-5-2.webp",
-  "screenshots": [
-    "https://img.apkvision.org/gta-5/gta-5-2.webp"
-  ],
-  "description": "GTA 5 – Grand Theft Auto V APK  is a mobile port of the fifth part of the famous series of third-person action games. Gamers get a very high-quality transfer despite all the difficulties and aspects of this practice. Which cannot but please true fans of the open world, chases, shootouts and a fascinating storyline. Ahead of them is everything that Los Santos and its surroundings can offer. Dozens of activities, crazy residents, various equipment, side missions and much, much more provide countless hours of great pastime together with the trio of main characters that are always ready for adventure!\n\nNote! This game is not an official development of Rockstar Games. The game is poorly optimized, so it will be difficult to run it on most smartphones. This is a demo version of the game, the developer has stopped working on the project, for this reason there will not be a full version.\n\nYou can find a lot of fake files on GTA 5 on the Internet, be careful a virus can get on your device!",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/gta-5/GTA-V-v4.4.4-prod-apkvision.apk"
-  }
-},
-   {
+{
   "id": "x-men-origins-wolverine-8352",
   "title": "X-Men Origins: Wolverine",
   "category": "Ports",
