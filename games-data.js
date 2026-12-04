@@ -89,4 +89,76 @@ window.ARENA_GAMES = [
     }
   ]
 },
+   {
+  "id": "resident-evil-6-5525",
+  "title": "Resident Evil 6",
+  "category": "Ports",
+  "featured": true,
+  "rating": "5",
+  "size": "16.9GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_6-square.jpg-140x140.png",
+  "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676",
+  "screenshots": [
+    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676"
+  ],
+  "description": "Home\nGames\nAction\nResident Evil 6 icon\nResident Evil 6 APK\nv0.1.14\nFull\nPort\nOffline\nShare\nResident Evil 6 is an action-packed survival horror game developed by Capcom, featuring an ambitious story that follows several familiar and new characters as they struggle to stop a global outbreak of the deadly C-virus. Players take control of iconic series protagonists Leon S. Kennedy, Chris Redfield, and Ada Wong, alongside newcomer Jake Muller, across four interconnected campaigns set in North America, Eastern Europe, and China. Each campaign offers a distinct gameplay experience, combining intense third-person shooting, exploration, cinematic action sequences, puzzle-solving, and encounters with terrifying infected creatures and powerful bio-organic monsters. The game introduces an updated combat system that allows players to shoot while moving, perform evasive maneuvers, slide, roll, and use a variety of melee attacks. With its multiple perspectives, branching storylines, diverse enemies, and a blend of survival horror and fast-paced action, Resident Evil 6 delivers one of the most expansive and action-oriented entries in the series.",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/resident-evil-6/RE6-port-v0.1.14-full-apkvision.apk",
+    "obb": "https://dl.apkvision.net/resident-evil-6/RE6-port-apkvision.7z"
+  }
+},
+{
+  "id": "call-of-duty-modern-warfare-3-0712",
+  "title": "Call of Duty: Modern Warfare 3",
+  "category": "Ports",
+  "featured": true,
+  "rating": "4.8",
+  "size": "8.08GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2026/11/call_of_duty_modern_warfare_3-square-140x140.png",
+  "banner": "https://img.apkvision.org/call-of-duty-modern-warfare-3/call-of-duty-modern-warfare-3-1.webp80.jpg?t=1768960676",
+  "screenshots": [
+    "https://img.apkvision.org/call-of-duty-modern-warfare-3/call-of-duty-modern-warfare-3-1.webp80.jpg?t=1768960676"
+  ],
+  "description": "Home\nGames\nAction\nCall of Duty: Modern Warfare 3 icon\nCall of Duty: Modern Warfare 3 APK\nv0.1.15 (81f61c1)\nFull\nPort\nShare\nCall of Duty: Modern Warfare 3 is a first-person military shooter and the direct sequel to Modern Warfare II, continuing the story of Captain John Price and Task Force 141 as they confront the growing threat of Vladimir Makarov, a ruthless ultranationalist war criminal determined to plunge the world into chaos. Players take part in an intense global conflict, engaging in cinematic firefights, high-risk operations, and covert missions across a variety of locations. The campaign introduces Open Combat Missions, offering greater freedom in how objectives are approached, allowing players to choose between stealth, tactical infiltration, or all-out assaults. Featuring familiar characters, modern weapons, explosive set pieces, and a darker storyline filled with unexpected twists, Modern Warfare III continues the dramatic narrative of the rebooted Modern Warfare series. The game also includes a large-scale Zombies mode, where players must complete missions, explore a dangerous open world, and survive against massive hordes of the undead.",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/call-of-duty-modern-warfare-3/CoD-Modern-Warfare-3-v0.1.15-81f61c1-full-apkvision.apk",
+    "obb": "https://dl.apkvision.net/call-of-duty-modern-warfare-3/Call-of-Duty-Modern-Warfare-3-apkvision.iso"
+  }
+},   
+   {
+  "id": "god-of-war-collection-1050",
+  "title": "God of War Collection",
+  "category": "Ports",
+  "featured": true,
+  "rating": "4.8",
+  "size": "3.22GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2026/11/god_of_war_collection-square-140x140.jpg",
+  "banner": "https://img.apkvision.org/god-of-war-collection/god-of-war-collection-1.webp",
+  "screenshots": [
+    "https://img.apkvision.org/god-of-war-collection/god-of-war-collection-1.webp"
+  ],
+  "description": "God of War Collection is an action-adventure game collection that brings together the first two legendary chapters of Kratos’ journey through the brutal world of Greek mythology. Follow the story of the Ghost of Sparta, a fearsome warrior seeking revenge against the gods of Olympus while struggling with the consequences of his tragic past. In God of War, Kratos sets out to defeat Ares, the God of War, in a quest filled with vengeance, betrayal, and epic battles. In God of War II, his journey continues as he challenges the power of Zeus and the Fates themselves, determined to rewrite his destiny. Fight your way through hordes of enemies, terrifying mythological creatures, and powerful gods using the iconic Blades of Chaos and a variety of devastating weapons and abilities. Explore ancient temples, mysterious ruins, and legendary locations, solve environmental puzzles, overcome deadly traps, and face enormous bosses in spectacular battles. Combining fast-paced hack-and-slash combat, challenging puzzles, cinematic storytelling, and a dark atmosphere inspired by Greek mythology, God of War Collection delivers two unforgettable adventures filled with violence, revenge, and epic confrontations.",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/god-of-war-collection/God-of-War-Collection-v0.1.4-apkvision.apk",
+    "obb": "https://dl.apkvision.net/god-of-war-collection/God-of-War-Collection-apkvision.zip"
+  }
+},
+   {
+  "id": "resident-evil-5-1655",
+  "title": "Resident Evil 5",
+  "category": "Ports",
+  "featured": true,
+  "rating": "4.8",
+  "size": "8.9GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2017/09/8655-140x140.jpg",
+  "banner": "https://img.apkvision.org/resident-evil-5/resident-evil-5-2.webp",
+  "screenshots": [
+    "https://img.apkvision.org/resident-evil-5/resident-evil-5-2.webp"
+  ],
+  "description": "Resident Evil 5 – The game is great for those who love different stories about zombies, as well as all the famous series of games Resident Evil. It does not matter if you are an ardent admirer of this series or for the first time you hear about it, you will have a great time playing in Resident Evil 5. Umbrella company and its stocks of deadly viruses have been destroyed. And a few years after the recent events in Raccoon City, Chris Redfield, the main character, is struggling with a new dangerous threat. Our hero is sent to Africa to explore a new aggressive reagent. But something terrible happens …",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
+    "obb": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check"
+  }
+},
 ];
