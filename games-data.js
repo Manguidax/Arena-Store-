@@ -179,4 +179,22 @@ window.ARENA_GAMES = [
     "obb": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip"
   }
 },
+   {
+  "id": "deadpool-4042",
+  "title": "Deadpool",
+  "category": "Ports",
+  "featured": true,
+  "rating": "4.9",
+  "size": "5.9GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2026/12/deadpool-square-140x140.jpg",
+  "banner": "https://img.apkvision.org/deadpool/deadpool-1.webp",
+  "screenshots": [
+    "https://img.apkvision.org/deadpool/deadpool-1.webp"
+  ],
+  "description": "Deadpool is a third-person action game based on the Marvel antihero of the same name, putting players in control of Wade Wilson, a wisecracking mercenary with an accelerated healing factor and an absolutely unpredictable personality. After a seemingly routine contract to assassinate a corrupt media mogul takes an unexpected turn, Deadpool finds himself caught up in a dangerous conspiracy involving the villainous Mister Sinister and his army of Marauders, threatening the fate of humanity. Featuring a unique blend of fast-paced melee combat and third-person shooting, the game allows players to unleash brutal combos using Deadpool’s signature katanas, dual pistols, explosives, and a variety of other weapons",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/deadpool/Deadpool-v0.4-beta-full-apkvision.apk",
+    "obb": "https://dl.apkvision.net/deadpool/Deadpool-apkvision.rar"
+  }
+},
 ];
