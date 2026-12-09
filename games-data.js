@@ -207,11 +207,11 @@ window.ARENA_GAMES = [
   "icon": "https://irs.www.warnerbros.com/mobile-app-games-square-jpeg/game/media/browser/tt_teenytitans_iconsquare.jpg",
   "banner": "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS",
   "screenshots": [
-    "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS"
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8Iaa3rVD4YrpXlBYw-nRlVL9f7o3L-_uEv7-w5UqQ&s=10"
   ],
   "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
   "universalPackages": {
-    "apk": "https://shrinki.cc/TTitans1"
+    "apk": "https://link-hub.net/1275086/3O98HnNFN69j"
   }
 },
 {
@@ -224,11 +224,11 @@ window.ARENA_GAMES = [
   "icon": "https://i.namu.wiki/i/6HZZQpo0P-Ru6GqszfsV0bAeEJhUXgRUY7eyR17l_NVjYXD0G7StO1InDhuDb8Quf_QTFBZcqenqMdQY1BBG5w.webp",
   "banner": "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS",
   "screenshots": [
-    "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS"
+    "https://media.pocketgamer.com/FCKEditorFiles/teen_titans_go_figre_teeny_titans_2_android_ios_switch_001.jpg"
   ],
   "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
   "universalPackages": {
-    "apk": "https://shrinki.cc/TTitans2"
+    "apk": "https://link-hub.net/1275086/wsFXfLL92Xs5"
   }
 },
 ];
