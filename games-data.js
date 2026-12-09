@@ -241,7 +241,11 @@ window.ARENA_GAMES = [
   "icon": "https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square-140x140.jpg",
   "banner": "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp. https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-3.webp. https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-4.webp",
   "screenshots": [
-    "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp" "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-3.webp" "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-4.webp"
+    "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp"],
+
+"screenshots": [ "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-3.webp"],
+
+ "screenshots": ["https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-4.webp"
   ],
   "description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the film. When a dangerous cross-species mutation virus developed by Oscorp spreads throughout Manhattan, infecting civilians and creating new threats, Spider-Man must find a way to stop the outbreak, save the affected people, and uncover the truth behind the experiment. The game returns to an open-world Manhattan, allowing players to freely explore the city, swing between skyscrapers, climb walls, and move across ceilings using Spider-Man’s iconic abilities. Its combat system features fast-paced, fluid battles inspired by the Batman: Arkham series, combining acrobatic attacks, counterattacks, evasive moves, and web-based stealth takedowns. Alongside the main storyline, players can take on various side missions, complete challenges.",
   "universalPackages": {
