@@ -249,4 +249,22 @@ window.ARENA_GAMES = [
     "obb": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z"
   }
 },
+{
+  "id": "need-for-speed-hot-pursuit-remastered-9480",
+  "title": "Need for Speed Hot Pursuit Remastered",
+  "category": "Ports",
+  "featured": false,
+  "rating": "4.9",
+  "size": "8GB",
+  "icon": "https://apkvision.org/wp-content/uploads/2026/12/need_for_speed_hot_pursuit-square_1-140x140.jpg",
+  "banner": "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp",
+  "screenshots": [
+    "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp"
+  ],
+  "description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world’s most powerful supercars in an intense battle between racers and the police. Set across the scenic open roads of Seacrest County, the game features two distinct career paths, allowing players to experience the thrill of illegal street racing or take on the role of a police officer tasked with bringing reckless drivers to justice. Both sides have access to a variety of powerful vehicles, tactical weapons, and special equipment, turning every pursuit into an adrenaline-fueled showdown. With a wide selection of exotic cars, challenging events, spectacular crashes, and fast-paced driving, the remastered edition brings enhanced visuals, all major additional content, and an exciting racing experience focused on speed, competition, and high-octane police chases.",
+  "universalPackages": {
+    "apk": "https://dl.apkvision.org/need-for-speed-hot-pursuit-remastered/Hot-Pursuit-Remastered-v2.1.0-full-apkvision.apk",
+    "obb": "https://dl.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip"
+  }
+},
 ];
