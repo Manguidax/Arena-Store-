@@ -448,12 +448,13 @@ function initSearchBar() {
 
 /* =========================================================
    ARENA STORE - COMPLETE APPLICATION LOGIC (PART 4 OF 5)
-   Download Page Initialization & 5-Second Countdown Button
+   Download Page Initialization, 1-Link Shortener & 5s Timer
    ========================================================= */
 
 function initDownloadPage() {
   const params = new URLSearchParams(window.location.search);
   const gameId = params.get('id');
+  const isUnlocked = params.get('unlocked') === '1';
   const allGames = getAllGames();
   const game = allGames.find((g) => String(g.id) === String(gameId)) || allGames[0];
 
@@ -493,11 +494,11 @@ function initDownloadPage() {
       .join('');
   }
 
-  setupDownloadCountdown(game);
+  setupDownloadCountdown(game, isUnlocked);
   renderRandomRecommended(allGames, game.id);
 }
 
-function setupDownloadCountdown(game) {
+function setupDownloadCountdown(game, isUnlocked) {
   const dlBtn = document.getElementById('startDownloadBtn');
   const packagesPanel = document.getElementById('downloadPackagesPanel');
   const packageList = document.getElementById('packageList');
@@ -507,7 +508,7 @@ function setupDownloadCountdown(game) {
 
   let countdownStarted = false;
 
-  dlBtn.addEventListener('click', () => {
+  const startTimer = () => {
     if (countdownStarted) return;
     countdownStarted = true;
 
@@ -527,6 +528,27 @@ function setupDownloadCountdown(game) {
         revealSmartPackages(game, packagesPanel, packageList, panelGpuLabel);
       }
     }, 1000);
+  };
+
+  // Se o usuário acabou de voltar do encurtador (?unlocked=1), inicia os 5s automaticamente
+  if (isUnlocked) {
+    // Limpa o ?unlocked=1 da barra de endereço para evitar compartilhar link já desbloqueado
+    const cleanUrl = `${window.location.pathname}?id=${encodeURIComponent(game.id)}`;
+    window.history.replaceState({}, document.title, cleanUrl);
+    startTimer();
+    return;
+  }
+
+  // Ao clicar no botão principal de Download
+  dlBtn.addEventListener('click', () => {
+    if (game.shortlink && game.shortlink.trim() !== '') {
+      dlBtn.classList.add('counting');
+      dlBtn.disabled = true;
+      dlBtn.textContent = 'Opening verification link...';
+      window.location.href = game.shortlink.trim();
+    } else {
+      startTimer();
+    }
   });
 }
 
