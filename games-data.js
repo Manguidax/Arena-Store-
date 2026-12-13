@@ -395,5 +395,5 @@ window.ARENA_GAMES = [
         "apk": "https://dl.apkvision.org/need-for-speed-the-run/NFS-The-Run-vbeta-0.1-full-apkvision.apk",
         "obb": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z"
     }
-},
+}
 ];
