@@ -4,17 +4,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#ffffff" id="themeColor">
+<meta name="theme-color" content="#0a0d14" id="themeColor">
 
 <title>Direct Download | Arena Store</title>
 
 <link rel="stylesheet" href="style.css">
 
 <style>
-/* =========================================
-   ARENA STORE - DIRECT DOWNLOAD
-   INTEGRAÇÃO COM STYLE.CSS ORIGINAL
-========================================= */
+/* ARENA STORE - DIRECT DOWNLOAD */
 
 .direct-container {
     width: min(100% - 24px, 760px);
@@ -41,9 +38,11 @@
     margin-bottom: 5px;
 }
 
-.direct-heading p {
+.direct-heading p,
+.direct-hint {
     color: var(--text-secondary);
     font-size: .78rem;
+    line-height: 1.5;
 }
 
 .direct-game {
@@ -94,6 +93,7 @@
 
 .direct-field select {
     width: 100%;
+    box-sizing: border-box;
     padding: 12px;
     border-radius: var(--radius-md);
     border: 1px solid var(--border-color);
@@ -106,12 +106,6 @@
 
 .direct-field select:focus {
     border-color: var(--play-green);
-}
-
-.direct-hint {
-    color: var(--text-secondary);
-    font-size: .72rem;
-    line-height: 1.5;
 }
 
 .package-list {
@@ -182,6 +176,7 @@
 .direct-tutorial {
     display: flex;
     width: 100%;
+    box-sizing: border-box;
     padding: 12px;
     margin-top: 12px;
 }
@@ -259,7 +254,7 @@
         </div>
     </section>
 
-    <section class="direct-card">
+    <section class="direct-card" id="compatibilityCard">
         <h3>Compatibilidade</h3>
 
         <div class="direct-field">
@@ -325,21 +320,14 @@
     const params = new URLSearchParams(location.search);
     const gameId = params.get("id");
 
-    const games = window.ARENA_GAMES || [];
+    const games = Array.isArray(window.ARENA_GAMES)
+        ? window.ARENA_GAMES
+        : [];
+
     const game = games.find(item => item.id === gameId);
 
     const packageList = document.getElementById("packageList");
     const gpuSelect = document.getElementById("gpuSelect");
-
-    function showMessage(message) {
-        packageList.innerHTML = "";
-
-        const element = document.createElement("div");
-        element.className = "direct-message";
-        element.textContent = message;
-
-        packageList.appendChild(element);
-    }
 
     function validUrl(value) {
         try {
@@ -353,6 +341,16 @@
         }
     }
 
+    function showMessage(message) {
+        packageList.replaceChildren();
+
+        const element = document.createElement("div");
+        element.className = "direct-message";
+        element.textContent = message;
+
+        packageList.appendChild(element);
+    }
+
     if (!gameId || !game) {
         document.getElementById("gameTitle").textContent =
             "Jogo não encontrado";
@@ -361,6 +359,7 @@
             "Não foi possível encontrar este jogo. Verifica o link de download."
         );
 
+        document.getElementById("compatibilityCard").hidden = true;
         return;
     }
 
@@ -376,24 +375,37 @@
     gameIcon.src = validUrl(game.icon || "") || "";
     gameIcon.alt = game.title;
 
-    // PACOTES
+    gameIcon.onerror = () => {
+        gameIcon.removeAttribute("src");
+    };
+
+    // PACOTES DE DOWNLOAD
 
     function getPackages(gpu) {
-        const direct = game.downloadConfig?.directPackages;
+        const config = game.downloadConfig || {};
+        const direct = config.directPackages;
 
         if (direct && Object.keys(direct).length) {
             return direct;
         }
 
-        if (game.gpuPackages) {
-            if (gpu !== "universal" && game.gpuPackages[gpu]) {
-                return game.gpuPackages[gpu];
+        const gpuPackages = game.gpuPackages || {};
+        const universal = game.universalPackages || {};
+
+        // Jogos com pacotes específicos para GPU
+        if (Object.keys(gpuPackages).length) {
+            if (gpu !== "universal" && gpuPackages[gpu]) {
+                return gpuPackages[gpu];
             }
 
-            return game.universalPackages || null;
+            return Object.keys(universal).length
+                ? universal
+                : null;
         }
 
-        return game.universalPackages || null;
+        return Object.keys(universal).length
+            ? universal
+            : null;
     }
 
     // RENDERIZAR DOWNLOADS
@@ -401,9 +413,9 @@
     function renderPackages() {
         const packages = getPackages(gpuSelect.value);
 
-        packageList.innerHTML = "";
+        packageList.replaceChildren();
 
-        if (!packages || Object.keys(packages).length === 0) {
+        if (!packages || typeof packages !== "object") {
             showMessage(
                 "Não existem ficheiros configurados para esta GPU."
             );
@@ -413,7 +425,11 @@
         const labels = {
             apk: "APK",
             obb: "OBB",
-            data: "DATA"
+            data: "DATA",
+            zip: "ZIP",
+            iso: "ISO",
+            rar: "RAR",
+            sevenz: "7Z"
         };
 
         let total = 0;
@@ -431,7 +447,8 @@
 
             const title = document.createElement("strong");
             title.textContent =
-                labels[key.toLowerCase()] || key.toUpperCase();
+                labels[key.toLowerCase()] ||
+                key.toUpperCase();
 
             const description = document.createElement("small");
             description.textContent = "Ficheiro disponível";
@@ -460,7 +477,7 @@
 
     gpuSelect.addEventListener("change", renderPackages);
 
-    // EXTRAS
+    // EXTRAS / LEGENDAS
 
     function renderExtras() {
         const extras = Array.isArray(game.extras)
@@ -470,7 +487,7 @@
         const card = document.getElementById("extrasCard");
         const container = document.getElementById("extrasList");
 
-        container.innerHTML = "";
+        container.replaceChildren();
 
         extras.forEach(extra => {
             if (!extra.label || !extra.url) return;
@@ -498,23 +515,27 @@
         card.hidden = container.children.length === 0;
     }
 
-    // TUTORIAL
+    // TUTORIAL INDIVIDUAL DO JOGO
 
-    const tutorial = game.downloadConfig?.tutorial;
+    function renderTutorial() {
+        const tutorial = game.downloadConfig?.tutorial;
+        const card = document.getElementById("tutorialCard");
+        const link = document.getElementById("tutorialLink");
 
-    if (tutorial) {
-        const tutorialUrl = validUrl(tutorial);
+        const url = validUrl(tutorial || "");
 
-        if (tutorialUrl) {
-            document.getElementById("tutorialCard").hidden = false;
-
-            document.getElementById("tutorialLink").href =
-                tutorialUrl;
+        if (!url) {
+            card.hidden = true;
+            return;
         }
+
+        link.href = url;
+        card.hidden = false;
     }
 
     renderPackages();
     renderExtras();
+    renderTutorial();
 
 })();
 </script>
