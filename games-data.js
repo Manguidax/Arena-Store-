@@ -114,6 +114,7 @@ window.ARENA_GAMES = [
       }
     ]
   },
+
   {
     "id": "resident-evil-6-5525",
     "title": "Resident Evil 6",
@@ -138,7 +139,6 @@ window.ARENA_GAMES = [
       "obb": "https://dl.apkvision.net/resident-evil-6/RE6-port-apkvision.7z"
     }
   },
-
   {
     "id": "call-of-duty-modern-warfare-3-0712",
     "title": "Call of Duty: Modern Warfare 3",
@@ -211,6 +211,7 @@ window.ARENA_GAMES = [
       "obb": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check"
     }
   },
+
   {
     "id": "x-men-origins-wolverine-8352",
     "title": "X-Men Origins: Wolverine",
@@ -259,7 +260,6 @@ window.ARENA_GAMES = [
       "obb": "https://dl.apkvision.net/deadpool/Deadpool-apkvision.rar"
     }
   },
-
   {
     "id": "tenny-titans-teen-5245",
     "title": "Tenny Titans Teen Go",
