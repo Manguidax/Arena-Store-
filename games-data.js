@@ -32,13 +32,12 @@ window.ARENA_GAMES = [
   "screenshots": [
     "https://img.apkvision.org/pes-2018/pes-2018-7.webp"
   ],
-  "description": "PES 2018 (Pro Evolution Soccer 2018) is a football simulation game developed by Konami, delivering a realistic and immersive football experience with improved gameplay, enhanced graphics, and more fluid player animations. Take full control of your team with new mechanics such as Strategic Dribbling and Real Touch+, compete in various game modes, or challenge friends in the new online co-op mode. Featuring an upgraded Master League, the return of Random Selection Match, PES League integration, and improved stadiums and player models, PES 2018 brings football closer to reality than ever before.\n\nVersion \nv0.3.0-patches (pes2018) Full\nPort\narm64-v8a\nOffline\nThis is an unofficial port of PES 2018 for Android with touchscreen controls. Enjoy the game!\n\nInstallation Guide:\n1. Download and install the PES 2018 APK.\n2. Extract the .7z archive to get the game folder.\n3. Open the app, tap KICK OFF, and grant storage access (“ALLOW STORAGE ACCESS”).\n4. Select the extracted game folder (tap USE ANYWAY if prompted) — the game will launch automatically.",
-"downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/PES18",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
+  "description": "PES 2018 (Pro Evolution Soccer 2018) is a football simulation game developed by Konami, delivering a realistic and immersive football experience with improved gameplay, enhanced graphics, and more fluid player animations. Take full control of your team with new mechanics such as Strategic Dribbling and Real Touch+, compete in various game modes, or challenge friends in the new online co-op mode. Featuring an upgraded Master League, the return of Random Selection Match, PES League integration, and improved stadiums and player models, PES 2018 brings football closer to reality than ever before.\n\nVersion:\nv0.3.0-patches (pes2018) Full\nPort\narm64-v8a\nOffline\n\nThis is an unofficial port of PES 2018 for Android with touchscreen controls. Enjoy the game!\n\nInstallation Guide:\n1. Download and install the PES 2018 APK.\n2. Extract the .7z archive to get the game folder.\n3. Open the app, tap KICK OFF, and grant storage access (ALLOW STORAGE ACCESS).\n4. Select the extracted game folder (tap USE ANYWAY if prompted) — the game will launch automatically.",
+  "downloadConfig": {
+    "provider": "shrinkme",
     "shortlink": "https://shrinki.cc/PES18",
+    "tutorial": "https://youtu.be/ZbHJG_iFre8"
+  },
   "universalPackages": {
     "apk": "https://dl.apkvision.org/pes-2018/PES-2018-v0.3.0-patches-pes2018-full-apkvision.apk",
     "obb": "https://dl.apkvision.net/pes-2018/PES-2018-apkvision.7z"
@@ -75,26 +74,24 @@ window.ARENA_GAMES = [
   ],
   "description": "The Walking Dead: Season Two – the follow-up to the acclaimed game The Walking Dead. It is an episodic, point-and-click adventure game based on the \"The Walking Dead\" comic book series by Robert Kirkman. The second season continues the adventures of Clementine, an orphan from Atlanta and the sole survivor in a world gone mad. The game picks up right where the adventures of the first season left off.",
   "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/Tdws2",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
+    "provider": "shrinkme",
     "shortlink": "https://shrinki.cc/Tdws2",
-    "gpuPackages": {
-        "adreno": {
-            "apk": "https://www.mediafire.com/file/2wgcza7cny9o06t/WD_S2_ADRENO.zip/file"
-        },
-        "mali": {
-            "apk": "https://www.mediafire.com/file/c62x8ho228mpihv/WD_S2_MALI.zip/file"
-        },
-        "powervr": {
-            "apk": "https://www.mediafire.com/file/1jtvgcvlj5fi2zg/WD_S2_POWEVR.zip/file"
-        },
-        "tegra": {
-            "apk": "https://www.mediafire.com/file/dgnm2o5qux07vwd/WD_S2_TEGRA.zip/file"
-        }
+    "tutorial": "https://youtu.be/ZbHJG_iFre8"
+  },
+  "gpuPackages": {
+    "adreno": {
+      "apk": "https://www.mediafire.com/file/2wgcza7cny9o06t/WD_S2_ADRENO.zip/file"
+    },
+    "mali": {
+      "apk": "https://www.mediafire.com/file/c62x8ho228mpihv/WD_S2_MALI.zip/file"
+    },
+    "powervr": {
+      "apk": "https://www.mediafire.com/file/1jtvgcvlj5fi2zg/WD_S2_POWEVR.zip/file"
+    },
+    "tegra": {
+      "apk": "https://www.mediafire.com/file/dgnm2o5qux07vwd/WD_S2_TEGRA.zip/file"
     }
-},
+  },
   "extras": [
     {
       "label": "Subtitle PT-BR 🇧🇷",
