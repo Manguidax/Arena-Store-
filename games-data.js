@@ -20,7 +20,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -42,10 +42,10 @@ window.ARENA_GAMES = [
     "description": "PES 2018 (Pro Evolution Soccer 2018) is a football simulation game developed by Konami, delivering a realistic and immersive football experience with improved gameplay, enhanced graphics, and more fluid player animations. Take full control of your team with new mechanics such as Strategic Dribbling and Real Touch+, compete in various game modes, or challenge friends in the new online co-op mode. Featuring an upgraded Master League, the return of Random Selection Match, PES League integration, and improved stadiums and player models, PES 2018 brings football closer to reality than ever before.\n\nVersion:\nv0.3.0-patches (pes2018) Full\nPort\narm64-v8a\nOffline\n\nThis is an unofficial port of PES 2018 for Android with touchscreen controls. Enjoy the game!\n\nInstallation Guide:\n1. Download and install the PES 2018 APK.\n2. Extract the .7z archive to get the game folder.\n3. Open the app, tap KICK OFF, and grant storage access (ALLOW STORAGE ACCESS).\n4. Select the extracted game folder (tap USE ANYWAY if prompted) — the game will launch automatically.",
     "downloadConfig": {
       "provider": "shrinkme",
-      "shortlink": "",
-      "tutorial": ""
+      "shortlink": "https://shrinki.cc/PES18",
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
-    "shortlink": "",
+    "shortlink": "https://shrinki.cc/PES18",
     "universalPackages": {
       "apk": "https://dl.apkvision.org/pes-2018/PES-2018-v0.3.0-patches-pes2018-full-apkvision.apk",
       "obb": "https://dl.apkvision.net/pes-2018/PES-2018-apkvision.7z"
@@ -67,7 +67,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -89,10 +89,10 @@ window.ARENA_GAMES = [
     "description": "The Walking Dead: Season Two – the follow-up to the acclaimed game The Walking Dead. It is an episodic, point-and-click adventure game based on the \"The Walking Dead\" comic book series by Robert Kirkman. The second season continues the adventures of Clementine, an orphan from Atlanta and the sole survivor in a world gone mad. The game picks up right where the adventures of the first season left off.",
     "downloadConfig": {
       "provider": "shrinkme",
-      "shortlink": "",
-      "tutorial": ""
+      "shortlink": "https://shrinki.cc/Tdws2",
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
-    "shortlink": "",
+    "shortlink": "https://shrinki.cc/Tdws2",
     "gpuPackages": {
       "adreno": {
         "apk": "https://www.mediafire.com/file/2wgcza7cny9o06t/WD_S2_ADRENO.zip/file"
@@ -130,7 +130,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -155,7 +155,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -179,7 +179,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -203,7 +203,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -227,7 +227,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -251,7 +251,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -276,7 +276,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -299,7 +299,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -322,7 +322,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -346,7 +346,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "",
-      "tutorial": ""
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
     "shortlink": "",
     "universalPackages": {
@@ -359,17 +359,17 @@ window.ARENA_GAMES = [
     "title": "FlatOut 2",
     "category": "Ports",
     "size": "2.06GB",
-    "rating": "4.9",
+    "rating": 4.9,
     "featured": false,
     "icon": "https://apkvision.org/wp-content/uploads/2026/12/flatout_2-square-140x140.png",
     "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2990/0000001062.1920x1080.jpg?t=1765237363",
     "description": "FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in intense races across a variety of environments, from city streets and industrial zones to dusty countryside tracks, where aggressive driving and crashing into opponents are just as important as crossing the finish line. Featuring a dynamic physics engine, fully deformable vehicles, and thousands of destructible track objects, every collision can turn a race into complete chaos. The game offers a wide selection of vehicles to unlock and upgrade, an extensive career mode with different racing events, and a collection of entertaining ragdoll mini-games where drivers are launched through their windshields in outrageous challenges. With its fast-paced gameplay, satisfying crashes, diverse tracks, and energetic rock soundtrack, FlatOut 2 delivers an unforgettable mix of arcade racing and destruction.",
     "downloadConfig": {
       "provider": "shrinkme",
-      "shortlink": "",
-      "tutorial": ""
+      "shortlink": "https://shrinki.cc/FlatoutII",
+      "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
-    "shortlink": "",
+    "shortlink": "https://shrinki.cc/FlatoutII",
     "universalPackages": {
       "apk": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.1-full-apkvision.apk?v=2e0f9bda74eba8b3",
       "obb": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z"
