@@ -222,7 +222,7 @@ window.ARENA_GAMES = [
     "icon": "https://apkvision.org/wp-content/uploads/2026/12/x-men_origins_wolverine-square_2-140x140.jpg",
     "banner": "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp",
     "screenshots": [
-      "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp"
+      "https://img.apkvision.org/oix-men-origins-wolverine/x-men-origins-wolverine-2.webp"
     ],
     "description": "This is an unofficial port of X-Men Origins: Wolverine for Android with touchscreen controls. Enjoy the game!\n\nINSTALLATION GUIDE:\n\n1. Download and install the X-Men Origins: Wolverine APK.\n\n2. Download and extract the .zip archive to get the game folder.\n\n3. Open the app, tap IMPORT FILES, choose Import Game Folder (Recommended), and select the extracted game folder.\n\n4. Wait for the files to import and the status to change to READY.\n\n5. Tap PLAY WOLVERINE to start the game.",
     "downloadConfig": {
@@ -390,7 +390,7 @@ window.ARENA_GAMES = [
         "shortlink": "https://shrinki.cc/NfsTheRuner",
         "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
-    "shortlink": "https://link-target.net/1275086/DXG4n2x9mAAW",
+    "shortlink": "https://shrinki.cc/NfsTheRuner",
     "universalPackages": {
         "apk": "https://dl.apkvision.org/need-for-speed-the-run/NFS-The-Run-vbeta-0.1-full-apkvision.apk",
         "obb": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z"
