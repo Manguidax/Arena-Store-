@@ -18,7 +18,7 @@ window.ARENA_GAMES = [
     ],
     "description": "The Amazing Spider-Man 2 APK is designed for devices running on the Android system. Such equipment includes mobile phones, tablets and others. The main character of the application is a famous and fearless superhero named Peter Parker, who lives in the largest city of the United States of America – new York. The company that created the game is called GameLoft.\n\nEvery modern person knows about the history of this character. Most fans of computer games at least once in my life played it. The character will again have to save his city from the villains, whose name is venom and Green Goblin. The second enemy was previously spider-Man’s best friend. All who obey criminals automatically become your enemies. Wards of your opponents will try to stop you.",
     "downloadConfig": {
-      "provider": shrinkme",
+      "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/TASM2",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
