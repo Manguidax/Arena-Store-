@@ -374,5 +374,26 @@ window.ARENA_GAMES = [
       "apk": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.1-full-apkvision.apk?v=2e0f9bda74eba8b3",
       "obb": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z"
     }
-  }
+  },
+{
+    "id": "need-for-speed-the-run-1837",
+    "title": "Need for Speed: The Run",
+    "category": "Ports",
+    "size": "10.9GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/NFS-The-Run-140x140.png",
+    "banner": "https://img.apkvision.org/need-for-speed-the-run/need-for-speed-the-run-3.webp",
+    "description": "Need for Speed: The Run is an action-packed racing game that follows Jackson “Jack” Rourke, a street racer caught in a dangerous situation after falling into debt with a powerful criminal organization. With a bounty on his head and nowhere left to turn, Jack enters The Run, an illegal cross-country race spanning 3,000 miles from San Francisco to New York City, with a $25 million prize at stake. Players must compete against 200 rival drivers while evading the police, outrunning dangerous enemies, and overcoming increasingly challenging races across a variety of real-world locations, including Las Vegas, Denver, and Detroit. Featuring a diverse selection of licensed cars, intense high-speed pursuits, cinematic sequences, and occasional on-foot action, the game combines arcade-style racing with a story-driven experience. With its varied environments, dynamic events, vehicle customization, and high-stakes atmosphere, Need for Speed: The Run delivers an adrenaline-fueled journey across the United States where every race brings Jack closer to freedom—or disaster.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/NfsTheRuner",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "https://link-target.net/1275086/DXG4n2x9mAAW",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/need-for-speed-the-run/NFS-The-Run-vbeta-0.1-full-apkvision.apk",
+        "obb": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z"
+    }
+},
 ];
