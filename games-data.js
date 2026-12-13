@@ -18,7 +18,7 @@ window.ARENA_GAMES = [
     ],
     "description": "The Amazing Spider-Man 2 APK is designed for devices running on the Android system. Such equipment includes mobile phones, tablets and others. The main character of the application is a famous and fearless superhero named Peter Parker, who lives in the largest city of the United States of America – new York. The company that created the game is called GameLoft.\n\nEvery modern person knows about the history of this character. Most fans of computer games at least once in my life played it. The character will again have to save his city from the villains, whose name is venom and Green Goblin. The second enemy was previously spider-Man’s best friend. All who obey criminals automatically become your enemies. Wards of your opponents will try to stop you.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -41,7 +41,7 @@ window.ARENA_GAMES = [
     ],
     "description": "PES 2018 (Pro Evolution Soccer 2018) is a football simulation game developed by Konami, delivering a realistic and immersive football experience with improved gameplay, enhanced graphics, and more fluid player animations. Take full control of your team with new mechanics such as Strategic Dribbling and Real Touch+, compete in various game modes, or challenge friends in the new online co-op mode. Featuring an upgraded Master League, the return of Random Selection Match, PES League integration, and improved stadiums and player models, PES 2018 brings football closer to reality than ever before.\n\nVersion:\nv0.3.0-patches (pes2018) Full\nPort\narm64-v8a\nOffline\n\nThis is an unofficial port of PES 2018 for Android with touchscreen controls. Enjoy the game!\n\nInstallation Guide:\n1. Download and install the PES 2018 APK.\n2. Extract the .7z archive to get the game folder.\n3. Open the app, tap KICK OFF, and grant storage access (ALLOW STORAGE ACCESS).\n4. Select the extracted game folder (tap USE ANYWAY if prompted) — the game will launch automatically.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "https://shrinki.cc/PES18",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -65,7 +65,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Modern Combat 3: Fallen Nation / MC3 – one of the best and realistic shooters, from the first person – Modern Combat for android returns! The third part is called Fallen Nation. As before, the battle for freedom of the United States with improved graphics and physics, even more missions and weapons are waiting for you!\n\n• Complete 13 missions from Los Angeles to Pakistan.\n• Available 4 modes of network game: escort, destruction, helicopter fight, chase 4 by 4\n• Improved and reworked gameplay for smartphones with new sprint and roll-over functions.\n• Stunning special effects and a detailed graphic environment.\n• Sound effects and professional sound, making the game even more exciting",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -128,7 +128,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Home\nGames\nAction\nResident Evil 6 icon\nResident Evil 6 APK\nv0.1.14\nFull\nPort\nOffline\nShare\nResident Evil 6 is an action-packed survival horror game developed by Capcom, featuring an ambitious story that follows several familiar and new characters as they struggle to stop a global outbreak of the deadly C-virus. Players take control of iconic series protagonists Leon S. Kennedy, Chris Redfield, and Ada Wong, alongside newcomer Jake Muller, across four interconnected campaigns set in North America, Eastern Europe, and China. Each campaign offers a distinct gameplay experience, combining intense third-person shooting, exploration, cinematic action sequences, puzzle-solving, and encounters with terrifying infected creatures and powerful bio-organic monsters. The game introduces an updated combat system that allows players to shoot while moving, perform evasive maneuvers, slide, roll, and use a variety of melee attacks. With its multiple perspectives, branching storylines, diverse enemies, and a blend of survival horror and fast-paced action, Resident Evil 6 delivers one of the most expansive and action-oriented entries in the series.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -153,7 +153,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Home\nGames\nAction\nCall of Duty: Modern Warfare 3 icon\nCall of Duty: Modern Warfare 3 APK\nv0.1.15 (81f61c1)\nFull\nPort\nShare\nCall of Duty: Modern Warfare 3 is a first-person military shooter and the direct sequel to Modern Warfare II, continuing the story of Captain John Price and Task Force 141 as they confront the growing threat of Vladimir Makarov, a ruthless ultranationalist war criminal determined to plunge the world into chaos. Players take part in an intense global conflict, engaging in cinematic firefights, high-risk operations, and covert missions across a variety of locations. The campaign introduces Open Combat Missions, offering greater freedom in how objectives are approached, allowing players to choose between stealth, tactical infiltration, or all-out assaults. Featuring familiar characters, modern weapons, explosive set pieces, and a darker storyline filled with unexpected twists, Modern Warfare III continues the dramatic narrative of the rebooted Modern Warfare series. The game also includes a large-scale Zombies mode, where players must complete missions, explore a dangerous open world, and survive against massive hordes of the undead.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -177,7 +177,7 @@ window.ARENA_GAMES = [
     ],
     "description": "God of War Collection is an action-adventure game collection that brings together the first two legendary chapters of Kratos’ journey through the brutal world of Greek mythology. Follow the story of the Ghost of Sparta, a fearsome warrior seeking revenge against the gods of Olympus while struggling with the consequences of his tragic past. In God of War, Kratos sets out to defeat Ares, the God of War, in a quest filled with vengeance, betrayal, and epic battles. In God of War II, his journey continues as he challenges the power of Zeus and the Fates themselves, determined to rewrite his destiny. Fight your way through hordes of enemies, terrifying mythological creatures, and powerful gods using the iconic Blades of Chaos and a variety of devastating weapons and abilities. Explore ancient temples, mysterious ruins, and legendary locations, solve environmental puzzles, overcome deadly traps, and face enormous bosses in spectacular battles. Combining fast-paced hack-and-slash combat, challenging puzzles, cinematic storytelling, and a dark atmosphere inspired by Greek mythology, God of War Collection delivers two unforgettable adventures filled with violence, revenge, and epic confrontations.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -201,7 +201,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Resident Evil 5 – The game is great for those who love different stories about zombies, as well as all the famous series of games Resident Evil. It does not matter if you are an ardent admirer of this series or for the first time you hear about it, you will have a great time playing in Resident Evil 5. Umbrella company and its stocks of deadly viruses have been destroyed. And a few years after the recent events in Raccoon City, Chris Redfield, the main character, is struggling with a new dangerous threat. Our hero is sent to Africa to explore a new aggressive reagent. But something terrible happens …",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -225,7 +225,7 @@ window.ARENA_GAMES = [
     ],
     "description": "This is an unofficial port of X-Men Origins: Wolverine for Android with touchscreen controls. Enjoy the game!\n\nINSTALLATION GUIDE:\n\n1. Download and install the X-Men Origins: Wolverine APK.\n\n2. Download and extract the .zip archive to get the game folder.\n\n3. Open the app, tap IMPORT FILES, choose Import Game Folder (Recommended), and select the extracted game folder.\n\n4. Wait for the files to import and the status to change to READY.\n\n5. Tap PLAY WOLVERINE to start the game.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -249,7 +249,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Deadpool is a third-person action game based on the Marvel antihero of the same name, putting players in control of Wade Wilson, a wisecracking mercenary with an accelerated healing factor and an absolutely unpredictable personality. After a seemingly routine contract to assassinate a corrupt media mogul takes an unexpected turn, Deadpool finds himself caught up in a dangerous conspiracy involving the villainous Mister Sinister and his army of Marauders, threatening the fate of humanity. Featuring a unique blend of fast-paced melee combat and third-person shooting, the game allows players to unleash brutal combos using Deadpool’s signature katanas, dual pistols, explosives, and a variety of other weapons",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -274,7 +274,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -297,7 +297,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -320,7 +320,7 @@ window.ARENA_GAMES = [
     ],
     "description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the film. When a dangerous cross-species mutation virus developed by Oscorp spreads throughout Manhattan, infecting civilians and creating new threats, Spider-Man must find a way to stop the outbreak, save the affected people, and uncover the truth behind the experiment. The game returns to an open-world Manhattan, allowing players to freely explore the city, swing between skyscrapers, climb walls, and move across ceilings using Spider-Man’s iconic abilities. Its combat system features fast-paced, fluid battles inspired by the Batman: Arkham series, combining acrobatic attacks, counterattacks, evasive moves, and web-based stealth takedowns. Alongside the main storyline, players can take on various side missions, complete challenges.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
@@ -344,7 +344,7 @@ window.ARENA_GAMES = [
     ],
     "description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world’s most powerful supercars in an intense battle between racers and the police. Set across the scenic open roads of Seacrest County, the game features two distinct career paths, allowing players to experience the thrill of illegal street racing or take on the role of a police officer tasked with bringing reckless drivers to justice. Both sides have access to a variety of powerful vehicles, tactical weapons, and special equipment, turning every pursuit into an adrenaline-fueled showdown. With a wide selection of exotic cars, challenging events, spectacular crashes, and fast-paced driving, the remastered edition brings enhanced visuals, all major additional content, and an exciting racing experience focused on speed, competition, and high-octane police chases.",
     "downloadConfig": {
-      "provider": "shrinkme",
+      "provider": "",
       "shortlink": "",
       "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
