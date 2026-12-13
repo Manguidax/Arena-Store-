@@ -1,0 +1,424 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#ffffff">
+<title>Verificação | Arena Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* MODO CLARO */
+body {
+    background: #f4f6fa !important;
+    color: #172033 !important;
+}
+
+.play-header {
+    background: #ffffff !important;
+    border-bottom: 1px solid #e5e9f0;
+    color: #172033 !important;
+}
+
+.back-button {
+    color: #172033 !important;
+    text-decoration: none;
+}
+
+#themeToggleBtn {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.verification-container {
+    width: min(100% - 28px, 650px);
+    margin: 35px auto 60px;
+}
+
+.verify-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 22px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, .04);
+}
+
+.verify-heading {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.verify-heading h1 {
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: #172033;
+}
+
+.verify-heading p {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.verify-game {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.verify-game img {
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 14px;
+    background: #f1f5f9;
+}
+
+.verify-game h2 {
+    font-size: 17px;
+    margin: 0 0 6px;
+    color: #172033;
+}
+
+.verify-game p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0;
+}
+
+.verify-card h3 {
+    color: #172033;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.verify-tutorial {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    background: #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.verify-tutorial iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.verify-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.verify-btn {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 15px;
+    border: 0;
+    border-radius: 10px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 18px;
+    transition: background .2s, transform .2s;
+}
+
+.verify-btn:hover:not(:disabled) {
+    background: #1d4ed8;
+}
+
+.verify-btn:active:not(:disabled) {
+    transform: scale(.98);
+}
+
+.verify-btn:disabled {
+    opacity: .5;
+    cursor: not-allowed;
+}
+
+.verify-note {
+    font-size: 12px;
+    color: #64748b;
+    text-align: center;
+    margin-top: 13px;
+}
+
+.verify-error {
+    color: #dc2626;
+    text-align: center;
+    font-size: 14px;
+    padding: 12px;
+}
+
+.verify-back {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #2563eb;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.verify-back:hover {
+    text-decoration: underline;
+}
+
+@media(max-width:500px) {
+    .verify-card {
+        padding: 16px;
+    }
+
+    .verify-heading h1 {
+        font-size: 21px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="play-header">
+
+    <a href="index.html" class="back-button">
+        <strong>Arena Store</strong>
+    </a>
+
+    <button id="themeToggleBtn" type="button"
+            aria-label="Modo claro">
+        ☀
+    </button>
+
+</header>
+
+<main class="verification-container">
+
+    <div class="verify-card">
+
+        <div class="verify-heading">
+            <h1>Verificação de Download</h1>
+            <p>Segue os passos abaixo para aceder aos ficheiros.</p>
+        </div>
+
+        <div class="verify-game">
+
+            <img id="gameIcon" src="" alt="">
+
+            <div>
+                <h2 id="gameTitle">A carregar jogo...</h2>
+                <p id="gameCategory">Arena Store</p>
+            </div>
+
+        </div>
+
+        <h3>Vídeo tutorial</h3>
+
+        <div class="verify-tutorial" id="tutorialContainer">
+            <div class="verify-placeholder">
+                A carregar tutorial...
+            </div>
+        </div>
+
+        <button id="continueBtn" class="verify-btn" disabled>
+            A preparar...
+        </button>
+
+        <p class="verify-note">
+            Ao continuar, poderás ser encaminhado para o serviço
+            de verificação seleccionado para este jogo.
+        </p>
+
+        <div id="verifyMessage" class="verify-error" hidden></div>
+
+        <a href="index.html" class="verify-back">
+            Voltar à Arena Store
+        </a>
+
+    </div>
+
+</main>
+
+<script src="games-data.js"></script>
+
+<script>
+(() => {
+
+    "use strict";
+
+    const params = new URLSearchParams(location.search);
+    const gameId = params.get("id");
+
+    const button = document.getElementById("continueBtn");
+    const message = document.getElementById("verifyMessage");
+
+    const games = window.ARENA_GAMES || [];
+
+    const game = games.find(item => item.id === gameId);
+
+    function showError(text) {
+        message.textContent = text;
+        message.hidden = false;
+        button.disabled = true;
+        button.textContent = "Indisponível";
+    }
+
+    function getYoutubeEmbed(url) {
+
+        if (!url) return null;
+
+        try {
+
+            const parsed = new URL(url);
+
+            let id = "";
+
+            if (parsed.hostname.includes("youtu.be")) {
+                id = parsed.pathname.split("/")[1];
+            } else if (
+                parsed.hostname.includes("youtube.com") ||
+                parsed.hostname.includes("youtube-nocookie.com")
+            ) {
+                id = parsed.searchParams.get("v") ||
+                     parsed.pathname.split("/").filter(Boolean).pop();
+
+                if (parsed.pathname.includes("/embed/")) {
+                    id = parsed.pathname.split("/embed/")[1];
+                }
+            }
+
+            if (!id || !/^[a-zA-Z0-9_-]{11}$/.test(id)) {
+                return null;
+            }
+
+            return "https://www.youtube-nocookie.com/embed/" + id;
+
+        } catch (error) {
+            return null;
+        }
+    }
+
+    if (!gameId || !game) {
+        showError("Não foi possível encontrar este jogo.");
+        return;
+    }
+
+    const config = game.downloadConfig || {};
+
+    document.title = game.title + " | Verificação";
+
+    document.getElementById("gameTitle").textContent = game.title;
+
+    document.getElementById("gameCategory").textContent =
+        game.category || "Arena Store";
+
+    const icon = document.getElementById("gameIcon");
+    icon.src = game.icon || "";
+    icon.alt = game.title;
+
+    // TUTORIAL
+    const tutorialUrl = getYoutubeEmbed(config.tutorial);
+
+    const tutorialContainer =
+        document.getElementById("tutorialContainer");
+
+    if (tutorialUrl) {
+
+        const iframe = document.createElement("iframe");
+
+        iframe.src = tutorialUrl;
+        iframe.title = "Tutorial de instalação - " + game.title;
+        iframe.allow =
+            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.allowFullscreen = true;
+        iframe.loading = "lazy";
+
+        tutorialContainer.replaceChildren(iframe);
+
+    } else {
+
+        tutorialContainer.innerHTML =
+            '<div class="verify-placeholder">Tutorial ainda não disponível.</div>';
+
+    }
+
+    // CONFIGURAÇÃO DO ENCURTADOR
+    const provider = config.provider || "none";
+    const shortlink = (config.shortlink || "").trim();
+
+    if (provider === "none") {
+
+        button.textContent = "Aceder aos Downloads";
+        button.disabled = false;
+
+    } else if (
+        ["shrinkme", "linkvertise", "directlink"].includes(provider) &&
+        shortlink
+    ) {
+
+        button.textContent = "Verificar e Continuar";
+        button.disabled = false;
+
+    } else {
+
+        showError(
+            "O encurtador deste jogo ainda não está configurado correctamente."
+        );
+
+        return;
+    }
+
+    // CONTINUAR
+    button.addEventListener("click", () => {
+
+        const destination =
+            "direct-download.html?id=" +
+            encodeURIComponent(game.id);
+
+        if (provider === "none") {
+
+            location.href = destination;
+            return;
+
+        }
+
+        try {
+
+            const shortUrl = new URL(shortlink);
+
+            if (!["http:", "https:"].includes(shortUrl.protocol)) {
+                throw new Error("URL inválida");
+            }
+
+            window.location.href = shortUrl.href;
+
+        } catch (error) {
+
+            showError("O link de verificação é inválido.");
+
+        }
+
+    });
+
+})();
+</script>
+
+</body>
+</html>

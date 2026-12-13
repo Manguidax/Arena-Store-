@@ -1,0 +1,612 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
+
+<title>Direct Download | Arena Store</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* MODO CLARO ARENA STORE */
+
+body {
+    background: #f4f6fa !important;
+    color: #172033 !important;
+}
+
+.play-header {
+    background: #ffffff !important;
+    color: #172033 !important;
+    border-bottom: 1px solid #e5e9f0;
+}
+
+.back-button {
+    color: #172033 !important;
+    text-decoration: none;
+}
+
+#themeToggleBtn {
+    background: #f1f5f9;
+    color: #334155;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+.direct-container {
+    width: min(100% - 28px, 720px);
+    margin: 30px auto 60px;
+}
+
+.direct-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 18px;
+    box-shadow: 0 5px 20px rgba(15, 23, 42, .04);
+}
+
+.direct-heading {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.direct-heading h1 {
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: #172033;
+}
+
+.direct-heading p {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.direct-game {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.direct-game img {
+    width: 85px;
+    height: 85px;
+    object-fit: cover;
+    border-radius: 12px;
+    background: #f1f5f9;
+}
+
+.direct-game h2 {
+    font-size: 18px;
+    margin: 0 0 7px;
+    color: #172033;
+}
+
+.direct-game p {
+    font-size: 13px;
+    color: #64748b;
+    margin: 0 0 5px;
+}
+
+.direct-card h3 {
+    color: #172033;
+    font-size: 16px;
+    margin: 0 0 16px;
+}
+
+.direct-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 16px;
+}
+
+.direct-field label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.direct-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px;
+    border-radius: 9px;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+    color: #172033;
+    font: inherit;
+    outline: none;
+}
+
+.direct-field select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, .10);
+}
+
+.package-list {
+    display: grid;
+    gap: 12px;
+}
+
+.package-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 14px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+}
+
+.package-item strong {
+    font-size: 14px;
+    color: #172033;
+}
+
+.package-item small {
+    display: block;
+    color: #64748b;
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.package-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 15px;
+    border-radius: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background .2s, transform .2s;
+}
+
+.package-download:hover {
+    background: #1d4ed8;
+}
+
+.package-download:active {
+    transform: scale(.97);
+}
+
+.direct-message {
+    padding: 15px;
+    border-radius: 9px;
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #dc2626;
+    font-size: 13px;
+    text-align: center;
+}
+
+.direct-tutorial {
+    display: block;
+    text-align: center;
+    padding: 13px;
+    background: #2563eb;
+    color: #ffffff;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    transition: background .2s;
+}
+
+.direct-tutorial:hover {
+    background: #1d4ed8;
+}
+
+.direct-back {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.direct-back:hover {
+    text-decoration: underline;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media(max-width:450px) {
+    .direct-card {
+        padding: 15px;
+    }
+
+    .direct-heading h1 {
+        font-size: 21px;
+    }
+
+    .package-item {
+        align-items: flex-start;
+    }
+
+    .package-download {
+        padding: 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="play-header">
+
+    <a href="index.html" class="back-button">
+        <strong>Arena Store</strong>
+    </a>
+
+    <button id="themeToggleBtn" type="button"
+            aria-label="Modo claro">
+        ☀
+    </button>
+
+</header>
+
+<main class="direct-container">
+
+    <div class="direct-card">
+
+        <div class="direct-heading">
+            <h1>Download dos Ficheiros</h1>
+            <p>Selecciona o pacote compatível com o teu dispositivo.</p>
+        </div>
+
+        <div class="direct-game">
+
+            <img id="gameIcon" src="" alt="">
+
+            <div>
+                <h2 id="gameTitle">A carregar...</h2>
+                <p id="gameCategory"></p>
+                <p id="gameSize"></p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="direct-card">
+
+        <h3>Compatibilidade</h3>
+
+        <div class="direct-field">
+
+            <label for="gpuSelect">
+                Selecciona a GPU do teu dispositivo
+            </label>
+
+            <select id="gpuSelect">
+                <option value="universal">Pacote Universal</option>
+                <option value="adreno">Qualcomm Adreno</option>
+                <option value="mali">ARM Mali</option>
+                <option value="powervr">PowerVR</option>
+                <option value="tegra">NVIDIA Tegra</option>
+            </select>
+
+        </div>
+
+        <p style="font-size:12px;color:#64748b">
+            Se não souberes qual é a tua GPU, consulta as
+            especificações do teu processador.
+        </p>
+
+    </div>
+
+    <div class="direct-card">
+
+        <h3>Ficheiros disponíveis</h3>
+
+        <div id="packageList" class="package-list">
+            <p>A carregar pacotes...</p>
+        </div>
+
+    </div>
+
+    <div class="direct-card" id="extrasCard" hidden>
+
+        <h3>Extras / Legendas</h3>
+
+        <div id="extrasList" class="package-list"></div>
+
+    </div>
+
+    <div class="direct-card" id="tutorialCard" hidden>
+
+        <h3>Precisas de ajuda?</h3>
+
+        <p style="font-size:13px;color:#64748b">
+            Assiste ao tutorial de instalação deste jogo.
+        </p>
+
+        <a id="tutorialLink" class="direct-tutorial"
+           target="_blank" rel="noopener noreferrer">
+            Ver tutorial
+        </a>
+
+    </div>
+
+    <a href="index.html" class="direct-back">
+        Voltar à Arena Store
+    </a>
+
+</main>
+
+<script src="games-data.js"></script>
+
+<script>
+(() => {
+
+    "use strict";
+
+    const params = new URLSearchParams(location.search);
+    const gameId = params.get("id");
+
+    const games = window.ARENA_GAMES || [];
+
+    const game = games.find(item => item.id === gameId);
+
+    const packageList = document.getElementById("packageList");
+    const gpuSelect = document.getElementById("gpuSelect");
+
+    function showMessage(text) {
+
+        packageList.innerHTML = "";
+
+        const message = document.createElement("div");
+        message.className = "direct-message";
+        message.textContent = text;
+
+        packageList.appendChild(message);
+
+    }
+
+    function validUrl(value) {
+
+        try {
+
+            const url = new URL(value);
+
+            return ["http:", "https:"].includes(url.protocol)
+                ? url.href
+                : null;
+
+        } catch (error) {
+
+            return null;
+
+        }
+
+    }
+
+    if (!gameId || !game) {
+
+        document.getElementById("gameTitle").textContent =
+            "Jogo não encontrado";
+
+        showMessage(
+            "Não foi possível encontrar este jogo. Verifica o link de download."
+        );
+
+        return;
+
+    }
+
+    document.title = game.title + " | Arena Store";
+
+    document.getElementById("gameTitle").textContent = game.title;
+
+    document.getElementById("gameCategory").textContent =
+        game.category || "";
+
+    document.getElementById("gameSize").textContent =
+        game.size || "";
+
+    document.getElementById("gameIcon").src =
+        game.icon || "";
+
+    // PACOTES
+
+    function getPackages(gpu) {
+
+        const config = game.downloadConfig || {};
+
+        const direct = config.directPackages;
+
+        if (direct && Object.keys(direct).length) {
+            return direct;
+        }
+
+        if (game.gpuPackages) {
+
+            if (gpu !== "universal" && game.gpuPackages[gpu]) {
+                return game.gpuPackages[gpu];
+            }
+
+            if (gpu === "universal" && game.universalPackages) {
+                return game.universalPackages;
+            }
+
+            if (game.universalPackages) {
+                return game.universalPackages;
+            }
+
+            return null;
+        }
+
+        return game.universalPackages || null;
+
+    }
+
+    // CRIAR BOTÕES DE DOWNLOAD
+
+    function renderPackages() {
+
+        const gpu = gpuSelect.value;
+
+        const packages = getPackages(gpu);
+
+        packageList.innerHTML = "";
+
+        if (!packages || Object.keys(packages).length === 0) {
+
+            showMessage(
+                "Não existem ficheiros configurados para esta GPU."
+            );
+
+            return;
+
+        }
+
+        const labels = {
+            apk: "APK",
+            obb: "OBB",
+            data: "DATA"
+        };
+
+        let total = 0;
+
+        Object.entries(packages).forEach(([key, value]) => {
+
+            if (typeof value !== "string" || !value.trim()) {
+                return;
+            }
+
+            const url = validUrl(value);
+
+            if (!url) return;
+
+            const item = document.createElement("div");
+            item.className = "package-item";
+
+            const info = document.createElement("div");
+
+            const title = document.createElement("strong");
+
+            title.textContent =
+                labels[key.toLowerCase()] ||
+                key.toUpperCase();
+
+            const description = document.createElement("small");
+            description.textContent = "Ficheiro disponível";
+
+            info.append(title, description);
+
+            const link = document.createElement("a");
+
+            link.className = "package-download";
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Descarregar";
+
+            item.append(info, link);
+
+            packageList.appendChild(item);
+
+            total++;
+
+        });
+
+        if (total === 0) {
+
+            showMessage(
+                "Não existem links válidos configurados para este pacote."
+            );
+
+        }
+
+    }
+
+    gpuSelect.addEventListener("change", renderPackages);
+
+    // EXTRAS
+
+    function renderExtras() {
+
+        const extras = Array.isArray(game.extras)
+            ? game.extras
+            : [];
+
+        const card = document.getElementById("extrasCard");
+        const container = document.getElementById("extrasList");
+
+        container.innerHTML = "";
+
+        extras.forEach(extra => {
+
+            if (!extra.label || !extra.url) return;
+
+            const url = validUrl(extra.url);
+
+            if (!url) return;
+
+            const item = document.createElement("div");
+            item.className = "package-item";
+
+            const title = document.createElement("strong");
+            title.textContent = extra.label;
+
+            const link = document.createElement("a");
+            link.className = "package-download";
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Descarregar";
+
+            item.append(title, link);
+
+            container.appendChild(item);
+
+        });
+
+        card.hidden = container.children.length === 0;
+
+    }
+
+    // TUTORIAL
+
+    const tutorial = game.downloadConfig?.tutorial;
+
+    if (tutorial) {
+
+        const tutorialUrl = validUrl(tutorial);
+
+        if (tutorialUrl) {
+
+            document.getElementById("tutorialCard").hidden = false;
+
+            document.getElementById("tutorialLink").href =
+                tutorialUrl;
+
+        }
+
+    }
+
+    renderPackages();
+    renderExtras();
+
+})();
+</script>
+
+<script src="app.js"></script>
+
+</body>
+</html>
