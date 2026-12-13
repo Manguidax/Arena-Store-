@@ -1,301 +1,378 @@
+
 /* =========================================================
    ARENA STORE - GAMES DATABASE (games-data.js)
    ========================================================= */
 
 window.ARENA_GAMES = [
   {
-  "id": "the-amazing-spider-man-2-2887",
-  "title": "The Amazing Spider-Man 2",
-  "category": "Android",
-  "featured": false,
-  "rating": "4.9",
-  "size": "600MB",
-  "icon": "https://apkvision.org/wp-content/uploads/2017/09/3178-140x140.jpg",
-  "banner": "https://img.apkvision.org/the-amazing-spider-man-2/the-amazing-spider-man-2-1.webp",
-  "screenshots": [
-    "https://img.apkvision.org/the-amazing-spider-man-2/the-amazing-spider-man-2-1.webp"
-  ],
-  "description": "The Amazing Spider-Man 2 APK is designed for devices running on the Android system. Such equipment includes mobile phones, tablets and others. The main character of the application is a famous and fearless superhero named Peter Parker, who lives in the largest city of the United States of America – new York. The company that created the game is called GameLoft.\n\nEvery modern person knows about the history of this character. Most fans of computer games at least once in my life played it. The character will again have to save his city from the villains, whose name is venom and Green Goblin. The second enemy was previously spider-Man’s best friend. All who obey criminals automatically become your enemies. Wards of your opponents will try to stop you.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/the-amazing-spider-man-2/Spider-Man-2-1.2.8d-arm64-v8a-APKVision.apk"
-  }
-},
-   {
-  "id": "pes-2028-8951",
-  "title": "PES 2028",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.9",
-  "size": "5.2GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/11/pro_evolution_soccer_2018-square.jpg",
-  "banner": "https://img.apkvision.org/pes-2018/pes-2018-7.webp",
-  "screenshots": [
-    "https://img.apkvision.org/pes-2018/pes-2018-7.webp"
-  ],
-  "description": "PES 2018 (Pro Evolution Soccer 2018) is a football simulation game developed by Konami, delivering a realistic and immersive football experience with improved gameplay, enhanced graphics, and more fluid player animations. Take full control of your team with new mechanics such as Strategic Dribbling and Real Touch+, compete in various game modes, or challenge friends in the new online co-op mode. Featuring an upgraded Master League, the return of Random Selection Match, PES League integration, and improved stadiums and player models, PES 2018 brings football closer to reality than ever before.\n\nVersion:\nv0.3.0-patches (pes2018) Full\nPort\narm64-v8a\nOffline\n\nThis is an unofficial port of PES 2018 for Android with touchscreen controls. Enjoy the game!\n\nInstallation Guide:\n1. Download and install the PES 2018 APK.\n2. Extract the .7z archive to get the game folder.\n3. Open the app, tap KICK OFF, and grant storage access (ALLOW STORAGE ACCESS).\n4. Select the extracted game folder (tap USE ANYWAY if prompted) — the game will launch automatically.",
-  "downloadConfig": {
-    "provider": "shrinkme",
-    "shortlink": "https://shrinki.cc/PES18",
-    "tutorial": "https://youtu.be/ZbHJG_iFre8"
-  },
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/pes-2018/PES-2018-v0.3.0-patches-pes2018-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/pes-2018/PES-2018-apkvision.7z"
-  }
-},
-   {
-  "id": "modern-combat-3-fallen-nation-6677",
-  "title": "Modern Combat 3: Fallen Nation",
-  "category": "Android",
-  "featured": false,
-  "rating": "4.9",
-  "size": "860MB",
-  "icon": "https://apkvision.org/wp-content/uploads/2017/09/8275.jpg",
-  "banner": "https://img.apkvision.org/modern-combat-3-fallen-nation/modern-combat-3-fallen-nation-4.webp",
-  "screenshots": [
-    "https://img.apkvision.org/modern-combat-3-fallen-nation/modern-combat-3-fallen-nation-4.webp"
-  ],
-  "description": "Modern Combat 3: Fallen Nation / MC3 – one of the best and realistic shooters, from the first person – Modern Combat for android returns! The third part is called Fallen Nation. As before, the battle for freedom of the United States with improved graphics and physics, even more missions and weapons are waiting for you!\n\n• Complete 13 missions from Los Angeles to Pakistan.\n• Available 4 modes of network game: escort, destruction, helicopter fight, chase 4 by 4\n• Improved and reworked gameplay for smartphones with new sprint and roll-over functions.\n• Stunning special effects and a detailed graphic environment.\n• Sound effects and professional sound, making the game even more exciting",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/modern-combat-3-fallen-nation/Modern-Combat-3-Fallen-Nation-v1.1.7g-APKVision.apk"
-  }
-},
-   {
-  "id": "the-walking-dead-season-two-pt-br-8063",
-  "title": "THE WALKING DEAD SEASON TWO (PT-BR🇧🇷)",
-  "category": "Android",
-  "featured": true,
-  "rating": "4.6",
-  "size": "2.03GB",
-  "icon": "https://play-lh.googleusercontent.com/h83TWRRQUnfYEOey3hVejDLzyZ1W0NEnZDVzzfCIurAu3fRx4sKXDg0XX7aml0BY-m16U0PKOyzMiHMe7IbbxQ",
-  "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png",
-  "screenshots": [
-    "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png"
-  ],
-  "description": "The Walking Dead: Season Two – the follow-up to the acclaimed game The Walking Dead. It is an episodic, point-and-click adventure game based on the \"The Walking Dead\" comic book series by Robert Kirkman. The second season continues the adventures of Clementine, an orphan from Atlanta and the sole survivor in a world gone mad. The game picks up right where the adventures of the first season left off.",
-  "downloadConfig": {
-    "provider": "shrinkme",
-    "shortlink": "https://shrinki.cc/Tdws2",
-    "tutorial": "https://youtu.be/ZbHJG_iFre8"
-  },
-  "gpuPackages": {
-    "adreno": {
-      "apk": "https://www.mediafire.com/file/2wgcza7cny9o06t/WD_S2_ADRENO.zip/file"
+    "id": "the-amazing-spider-man-2-2887",
+    "title": "The Amazing Spider-Man 2",
+    "category": "Android",
+    "featured": false,
+    "rating": "4.9",
+    "size": "600MB",
+    "icon": "https://apkvision.org/wp-content/uploads/2017/09/3178-140x140.jpg",
+    "banner": "https://img.apkvision.org/the-amazing-spider-man-2/the-amazing-spider-man-2-1.webp",
+    "screenshots": [
+      "https://img.apkvision.org/the-amazing-spider-man-2/the-amazing-spider-man-2-1.webp"
+    ],
+    "description": "The Amazing Spider-Man 2 APK is designed for devices running on the Android system. Such equipment includes mobile phones, tablets and others. The main character of the application is a famous and fearless superhero named Peter Parker, who lives in the largest city of the United States of America – new York. The company that created the game is called GameLoft.\n\nEvery modern person knows about the history of this character. Most fans of computer games at least once in my life played it. The character will again have to save his city from the villains, whose name is venom and Green Goblin. The second enemy was previously spider-Man’s best friend. All who obey criminals automatically become your enemies. Wards of your opponents will try to stop you.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
     },
-    "mali": {
-      "apk": "https://www.mediafire.com/file/c62x8ho228mpihv/WD_S2_MALI.zip/file"
-    },
-    "powervr": {
-      "apk": "https://www.mediafire.com/file/1jtvgcvlj5fi2zg/WD_S2_POWEVR.zip/file"
-    },
-    "tegra": {
-      "apk": "https://www.mediafire.com/file/dgnm2o5qux07vwd/WD_S2_TEGRA.zip/file"
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/the-amazing-spider-man-2/Spider-Man-2-1.2.8d-arm64-v8a-APKVision.apk"
     }
   },
-  "extras": [
-    {
-      "label": "Subtitle PT-BR 🇧🇷",
-      "url": "https://drive.google.com/file/d/19XL984CZ3wjwtKzyvAIXjhoDD1uRKxLj/view?usp=drivesdk"
+  {
+    "id": "pes-2028-8951",
+    "title": "PES 2028",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.9",
+    "size": "5.2GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/11/pro_evolution_soccer_2018-square.jpg",
+    "banner": "https://img.apkvision.org/pes-2018/pes-2018-7.webp",
+    "screenshots": [
+      "https://img.apkvision.org/pes-2018/pes-2018-7.webp"
+    ],
+    "description": "PES 2018 (Pro Evolution Soccer 2018) is a football simulation game developed by Konami, delivering a realistic and immersive football experience with improved gameplay, enhanced graphics, and more fluid player animations. Take full control of your team with new mechanics such as Strategic Dribbling and Real Touch+, compete in various game modes, or challenge friends in the new online co-op mode. Featuring an upgraded Master League, the return of Random Selection Match, PES League integration, and improved stadiums and player models, PES 2018 brings football closer to reality than ever before.\n\nVersion:\nv0.3.0-patches (pes2018) Full\nPort\narm64-v8a\nOffline\n\nThis is an unofficial port of PES 2018 for Android with touchscreen controls. Enjoy the game!\n\nInstallation Guide:\n1. Download and install the PES 2018 APK.\n2. Extract the .7z archive to get the game folder.\n3. Open the app, tap KICK OFF, and grant storage access (ALLOW STORAGE ACCESS).\n4. Select the extracted game folder (tap USE ANYWAY if prompted) — the game will launch automatically.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/pes-2018/PES-2018-v0.3.0-patches-pes2018-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/pes-2018/PES-2018-apkvision.7z"
     }
-  ]
-},
-   {
-  "id": "resident-evil-6-5525",
-  "title": "Resident Evil 6",
-  "category": "Ports",
-  "featured": true,
-  "rating": "5",
-  "size": "16.9GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_6-square.jpg-140x140.png",
-  "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676",
-  "screenshots": [
-    "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676"
-  ],
-  "description": "Home\nGames\nAction\nResident Evil 6 icon\nResident Evil 6 APK\nv0.1.14\nFull\nPort\nOffline\nShare\nResident Evil 6 is an action-packed survival horror game developed by Capcom, featuring an ambitious story that follows several familiar and new characters as they struggle to stop a global outbreak of the deadly C-virus. Players take control of iconic series protagonists Leon S. Kennedy, Chris Redfield, and Ada Wong, alongside newcomer Jake Muller, across four interconnected campaigns set in North America, Eastern Europe, and China. Each campaign offers a distinct gameplay experience, combining intense third-person shooting, exploration, cinematic action sequences, puzzle-solving, and encounters with terrifying infected creatures and powerful bio-organic monsters. The game introduces an updated combat system that allows players to shoot while moving, perform evasive maneuvers, slide, roll, and use a variety of melee attacks. With its multiple perspectives, branching storylines, diverse enemies, and a blend of survival horror and fast-paced action, Resident Evil 6 delivers one of the most expansive and action-oriented entries in the series.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/resident-evil-6/RE6-port-v0.1.14-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/resident-evil-6/RE6-port-apkvision.7z"
-  }
-},
-{
-  "id": "call-of-duty-modern-warfare-3-0712",
-  "title": "Call of Duty: Modern Warfare 3",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.8",
-  "size": "8.08GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/11/call_of_duty_modern_warfare_3-square-140x140.png",
-  "banner": "https://img.apkvision.org/call-of-duty-modern-warfare-3/call-of-duty-modern-warfare-3-1.webp80.jpg?t=1768960676",
-  "screenshots": [
-    "https://img.apkvision.org/call-of-duty-modern-warfare-3/call-of-duty-modern-warfare-3-1.webp80.jpg?t=1768960676"
-  ],
-  "description": "Home\nGames\nAction\nCall of Duty: Modern Warfare 3 icon\nCall of Duty: Modern Warfare 3 APK\nv0.1.15 (81f61c1)\nFull\nPort\nShare\nCall of Duty: Modern Warfare 3 is a first-person military shooter and the direct sequel to Modern Warfare II, continuing the story of Captain John Price and Task Force 141 as they confront the growing threat of Vladimir Makarov, a ruthless ultranationalist war criminal determined to plunge the world into chaos. Players take part in an intense global conflict, engaging in cinematic firefights, high-risk operations, and covert missions across a variety of locations. The campaign introduces Open Combat Missions, offering greater freedom in how objectives are approached, allowing players to choose between stealth, tactical infiltration, or all-out assaults. Featuring familiar characters, modern weapons, explosive set pieces, and a darker storyline filled with unexpected twists, Modern Warfare III continues the dramatic narrative of the rebooted Modern Warfare series. The game also includes a large-scale Zombies mode, where players must complete missions, explore a dangerous open world, and survive against massive hordes of the undead.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/call-of-duty-modern-warfare-3/CoD-Modern-Warfare-3-v0.1.15-81f61c1-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/call-of-duty-modern-warfare-3/Call-of-Duty-Modern-Warfare-3-apkvision.iso"
-  }
-},   
-   {
-  "id": "god-of-war-collection-1050",
-  "title": "God of War Collection",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.8",
-  "size": "3.22GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/11/god_of_war_collection-square-140x140.jpg",
-  "banner": "https://img.apkvision.org/god-of-war-collection/god-of-war-collection-1.webp",
-  "screenshots": [
-    "https://img.apkvision.org/god-of-war-collection/god-of-war-collection-1.webp"
-  ],
-  "description": "God of War Collection is an action-adventure game collection that brings together the first two legendary chapters of Kratos’ journey through the brutal world of Greek mythology. Follow the story of the Ghost of Sparta, a fearsome warrior seeking revenge against the gods of Olympus while struggling with the consequences of his tragic past. In God of War, Kratos sets out to defeat Ares, the God of War, in a quest filled with vengeance, betrayal, and epic battles. In God of War II, his journey continues as he challenges the power of Zeus and the Fates themselves, determined to rewrite his destiny. Fight your way through hordes of enemies, terrifying mythological creatures, and powerful gods using the iconic Blades of Chaos and a variety of devastating weapons and abilities. Explore ancient temples, mysterious ruins, and legendary locations, solve environmental puzzles, overcome deadly traps, and face enormous bosses in spectacular battles. Combining fast-paced hack-and-slash combat, challenging puzzles, cinematic storytelling, and a dark atmosphere inspired by Greek mythology, God of War Collection delivers two unforgettable adventures filled with violence, revenge, and epic confrontations.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/god-of-war-collection/God-of-War-Collection-v0.1.4-apkvision.apk",
-    "obb": "https://dl.apkvision.net/god-of-war-collection/God-of-War-Collection-apkvision.zip"
-  }
-},
-   {
-  "id": "resident-evil-5-1655",
-  "title": "Resident Evil 5",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.8",
-  "size": "8.9GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2017/09/8655-140x140.jpg",
-  "banner": "https://img.apkvision.org/resident-evil-5/resident-evil-5-2.webp",
-  "screenshots": [
-    "https://img.apkvision.org/resident-evil-5/resident-evil-5-2.webp"
-  ],
-  "description": "Resident Evil 5 – The game is great for those who love different stories about zombies, as well as all the famous series of games Resident Evil. It does not matter if you are an ardent admirer of this series or for the first time you hear about it, you will have a great time playing in Resident Evil 5. Umbrella company and its stocks of deadly viruses have been destroyed. And a few years after the recent events in Raccoon City, Chris Redfield, the main character, is struggling with a new dangerous threat. Our hero is sent to Africa to explore a new aggressive reagent. But something terrible happens …",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
-    "obb": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check"
-  }
-},
-{
-  "id": "x-men-origins-wolverine-8352",
-  "title": "X-Men Origins: Wolverine",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.8",
-  "size": "6.07GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/12/x-men_origins_wolverine-square_2-140x140.jpg",
-  "banner": "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp",
-  "screenshots": [
-    "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp"
-  ],
-  "description": "This is an unofficial port of X-Men Origins: Wolverine for Android with touchscreen controls. Enjoy the game!\n\nINSTALLATION GUIDE:\n\n1. Download and install the X-Men Origins: Wolverine APK.\n\n2. Download and extract the .zip archive to get the game folder.\n\n3. Open the app, tap IMPORT FILES, choose Import Game Folder (Recommended), and select the extracted game folder.\n\n4. Wait for the files to import and the status to change to READY.\n\n5. Tap PLAY WOLVERINE to start the game.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip"
-  }
-},
-   {
-  "id": "deadpool-4042",
-  "title": "Deadpool",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.9",
-  "size": "5.9GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/12/deadpool-square-140x140.jpg",
-  "banner": "https://img.apkvision.org/deadpool/deadpool-1.webp",
-  "screenshots": [
-    "https://img.apkvision.org/deadpool/deadpool-1.webp"
-  ],
-  "description": "Deadpool is a third-person action game based on the Marvel antihero of the same name, putting players in control of Wade Wilson, a wisecracking mercenary with an accelerated healing factor and an absolutely unpredictable personality. After a seemingly routine contract to assassinate a corrupt media mogul takes an unexpected turn, Deadpool finds himself caught up in a dangerous conspiracy involving the villainous Mister Sinister and his army of Marauders, threatening the fate of humanity. Featuring a unique blend of fast-paced melee combat and third-person shooting, the game allows players to unleash brutal combos using Deadpool’s signature katanas, dual pistols, explosives, and a variety of other weapons",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/deadpool/Deadpool-v0.4-beta-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/deadpool/Deadpool-apkvision.rar"
-  }
-},
-{
-  "id": "tenny-titans-teen-5245",
-  "title": "Tenny Titans Teen Go",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.9",
-  "size": "254MB",
-  "icon": "https://irs.www.warnerbros.com/mobile-app-games-square-jpeg/game/media/browser/tt_teenytitans_iconsquare.jpg",
-  "banner": "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS",
-  "screenshots": [
-    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8Iaa3rVD4YrpXlBYw-nRlVL9f7o3L-_uEv7-w5UqQ&s=10"
-  ],
-  "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
-  "universalPackages": {
-    "apk": "https://link-hub.net/1275086/3O98HnNFN69j"
-  }
-},
-{
-  "id": "tenny-titans-teen-go-2-2632",
-  "title": "Tenny Titans Teen Go 2",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.9",
-  "size": "462MB",
-  "icon": "https://i.namu.wiki/i/6HZZQpo0P-Ru6GqszfsV0bAeEJhUXgRUY7eyR17l_NVjYXD0G7StO1InDhuDb8Quf_QTFBZcqenqMdQY1BBG5w.webp",
-  "banner": "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS",
-  "screenshots": [
-    "https://media.pocketgamer.com/FCKEditorFiles/teen_titans_go_figre_teeny_titans_2_android_ios_switch_001.jpg"
-  ],
-  "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
-  "universalPackages": {
-    "apk": "https://link-hub.net/1275086/wsFXfLL92Xs5"
-  }
-},
-{
-  "id": "the-amazing-spider-man-pc-port-7247",
-  "title": "The Amazing Spider-Man (PC Port)",
-  "category": "Ports",
-  "featured": true,
-  "rating": "4.9",
-  "size": "7.6GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square-140x140.jpg",
-  "banner": "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp",
-  "screenshots": [
-    "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp"
-  ],
-  "description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the film. When a dangerous cross-species mutation virus developed by Oscorp spreads throughout Manhattan, infecting civilians and creating new threats, Spider-Man must find a way to stop the outbreak, save the affected people, and uncover the truth behind the experiment. The game returns to an open-world Manhattan, allowing players to freely explore the city, swing between skyscrapers, climb walls, and move across ceilings using Spider-Man’s iconic abilities. Its combat system features fast-paced, fluid battles inspired by the Batman: Arkham series, combining acrobatic attacks, counterattacks, evasive moves, and web-based stealth takedowns. Alongside the main storyline, players can take on various side missions, complete challenges.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z"
-  }
-},
-{
-  "id": "need-for-speed-hot-pursuit-remastered-9480",
-  "title": "Need for Speed Hot Pursuit Remastered",
-  "category": "Ports",
-  "featured": false,
-  "rating": "4.9",
-  "size": "8GB",
-  "icon": "https://apkvision.org/wp-content/uploads/2026/12/need_for_speed_hot_pursuit-square_1-140x140.jpg",
-  "banner": "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp",
-  "screenshots": [
-    "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp"
-  ],
-  "description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world’s most powerful supercars in an intense battle between racers and the police. Set across the scenic open roads of Seacrest County, the game features two distinct career paths, allowing players to experience the thrill of illegal street racing or take on the role of a police officer tasked with bringing reckless drivers to justice. Both sides have access to a variety of powerful vehicles, tactical weapons, and special equipment, turning every pursuit into an adrenaline-fueled showdown. With a wide selection of exotic cars, challenging events, spectacular crashes, and fast-paced driving, the remastered edition brings enhanced visuals, all major additional content, and an exciting racing experience focused on speed, competition, and high-octane police chases.",
-  "universalPackages": {
-    "apk": "https://dl.apkvision.org/need-for-speed-hot-pursuit-remastered/Hot-Pursuit-Remastered-v2.1.0-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip"
-  }
-},
+  },
+  {
+    "id": "modern-combat-3-fallen-nation-6677",
+    "title": "Modern Combat 3: Fallen Nation",
+    "category": "Android",
+    "featured": false,
+    "rating": "4.9",
+    "size": "860MB",
+    "icon": "https://apkvision.org/wp-content/uploads/2017/09/8275.jpg",
+    "banner": "https://img.apkvision.org/modern-combat-3-fallen-nation/modern-combat-3-fallen-nation-4.webp",
+    "screenshots": [
+      "https://img.apkvision.org/modern-combat-3-fallen-nation/modern-combat-3-fallen-nation-4.webp"
+    ],
+    "description": "Modern Combat 3: Fallen Nation / MC3 – one of the best and realistic shooters, from the first person – Modern Combat for android returns! The third part is called Fallen Nation. As before, the battle for freedom of the United States with improved graphics and physics, even more missions and weapons are waiting for you!\n\n• Complete 13 missions from Los Angeles to Pakistan.\n• Available 4 modes of network game: escort, destruction, helicopter fight, chase 4 by 4\n• Improved and reworked gameplay for smartphones with new sprint and roll-over functions.\n• Stunning special effects and a detailed graphic environment.\n• Sound effects and professional sound, making the game even more exciting",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/modern-combat-3-fallen-nation/Modern-Combat-3-Fallen-Nation-v1.1.7g-APKVision.apk"
+    }
+  },
+  {
+    "id": "the-walking-dead-season-two-pt-br-8063",
+    "title": "THE WALKING DEAD SEASON TWO (PT-BR🇧🇷)",
+    "category": "Android",
+    "featured": true,
+    "rating": "4.6",
+    "size": "2.03GB",
+    "icon": "https://play-lh.googleusercontent.com/h83TWRRQUnfYEOey3hVejDLzyZ1W0NEnZDVzzfCIurAu3fRx4sKXDg0XX7aml0BY-m16U0PKOyzMiHMe7IbbxQ",
+    "banner": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png",
+    "screenshots": [
+      "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png"
+    ],
+    "description": "The Walking Dead: Season Two – the follow-up to the acclaimed game The Walking Dead. It is an episodic, point-and-click adventure game based on the \"The Walking Dead\" comic book series by Robert Kirkman. The second season continues the adventures of Clementine, an orphan from Atlanta and the sole survivor in a world gone mad. The game picks up right where the adventures of the first season left off.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "gpuPackages": {
+      "adreno": {
+        "apk": "https://www.mediafire.com/file/2wgcza7cny9o06t/WD_S2_ADRENO.zip/file"
+      },
+      "mali": {
+        "apk": "https://www.mediafire.com/file/c62x8ho228mpihv/WD_S2_MALI.zip/file"
+      },
+      "powervr": {
+        "apk": "https://www.mediafire.com/file/1jtvgcvlj5fi2zg/WD_S2_POWEVR.zip/file"
+      },
+      "tegra": {
+        "apk": "https://www.mediafire.com/file/dgnm2o5qux07vwd/WD_S2_TEGRA.zip/file"
+      }
+    },
+    "extras": [
+      {
+        "label": "Subtitle PT-BR 🇧🇷",
+        "url": "https://drive.google.com/file/d/19XL984CZ3wjwtKzyvAIXjhoDD1uRKxLj/view?usp=drivesdk"
+      }
+    ]
+  },
+  {
+    "id": "resident-evil-6-5525",
+    "title": "Resident Evil 6",
+    "category": "Ports",
+    "featured": true,
+    "rating": "5",
+    "size": "16.9GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/resident_evil_6-square.jpg-140x140.png",
+    "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676",
+    "screenshots": [
+      "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/221040/ss_0a639c5912f2b359824cf80f35c7351b9e5ba984.1920x1080.jpg?t=1768960676"
+    ],
+    "description": "Home\nGames\nAction\nResident Evil 6 icon\nResident Evil 6 APK\nv0.1.14\nFull\nPort\nOffline\nShare\nResident Evil 6 is an action-packed survival horror game developed by Capcom, featuring an ambitious story that follows several familiar and new characters as they struggle to stop a global outbreak of the deadly C-virus. Players take control of iconic series protagonists Leon S. Kennedy, Chris Redfield, and Ada Wong, alongside newcomer Jake Muller, across four interconnected campaigns set in North America, Eastern Europe, and China. Each campaign offers a distinct gameplay experience, combining intense third-person shooting, exploration, cinematic action sequences, puzzle-solving, and encounters with terrifying infected creatures and powerful bio-organic monsters. The game introduces an updated combat system that allows players to shoot while moving, perform evasive maneuvers, slide, roll, and use a variety of melee attacks. With its multiple perspectives, branching storylines, diverse enemies, and a blend of survival horror and fast-paced action, Resident Evil 6 delivers one of the most expansive and action-oriented entries in the series.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/resident-evil-6/RE6-port-v0.1.14-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/resident-evil-6/RE6-port-apkvision.7z"
+    }
+  },
+
+  {
+    "id": "call-of-duty-modern-warfare-3-0712",
+    "title": "Call of Duty: Modern Warfare 3",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.8",
+    "size": "8.08GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/11/call_of_duty_modern_warfare_3-square-140x140.png",
+    "banner": "https://img.apkvision.org/call-of-duty-modern-warfare-3/call-of-duty-modern-warfare-3-1.webp80.jpg?t=1768960676",
+    "screenshots": [
+      "https://img.apkvision.org/call-of-duty-modern-warfare-3/call-of-duty-modern-warfare-3-1.webp80.jpg?t=1768960676"
+    ],
+    "description": "Home\nGames\nAction\nCall of Duty: Modern Warfare 3 icon\nCall of Duty: Modern Warfare 3 APK\nv0.1.15 (81f61c1)\nFull\nPort\nShare\nCall of Duty: Modern Warfare 3 is a first-person military shooter and the direct sequel to Modern Warfare II, continuing the story of Captain John Price and Task Force 141 as they confront the growing threat of Vladimir Makarov, a ruthless ultranationalist war criminal determined to plunge the world into chaos. Players take part in an intense global conflict, engaging in cinematic firefights, high-risk operations, and covert missions across a variety of locations. The campaign introduces Open Combat Missions, offering greater freedom in how objectives are approached, allowing players to choose between stealth, tactical infiltration, or all-out assaults. Featuring familiar characters, modern weapons, explosive set pieces, and a darker storyline filled with unexpected twists, Modern Warfare III continues the dramatic narrative of the rebooted Modern Warfare series. The game also includes a large-scale Zombies mode, where players must complete missions, explore a dangerous open world, and survive against massive hordes of the undead.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/call-of-duty-modern-warfare-3/CoD-Modern-Warfare-3-v0.1.15-81f61c1-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/call-of-duty-modern-warfare-3/Call-of-Duty-Modern-Warfare-3-apkvision.iso"
+    }
+  },
+  {
+    "id": "god-of-war-collection-1050",
+    "title": "God of War Collection",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.8",
+    "size": "3.22GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/11/god_of_war_collection-square-140x140.jpg",
+    "banner": "https://img.apkvision.org/god-of-war-collection/god-of-war-collection-1.webp",
+    "screenshots": [
+      "https://img.apkvision.org/god-of-war-collection/god-of-war-collection-1.webp"
+    ],
+    "description": "God of War Collection is an action-adventure game collection that brings together the first two legendary chapters of Kratos’ journey through the brutal world of Greek mythology. Follow the story of the Ghost of Sparta, a fearsome warrior seeking revenge against the gods of Olympus while struggling with the consequences of his tragic past. In God of War, Kratos sets out to defeat Ares, the God of War, in a quest filled with vengeance, betrayal, and epic battles. In God of War II, his journey continues as he challenges the power of Zeus and the Fates themselves, determined to rewrite his destiny. Fight your way through hordes of enemies, terrifying mythological creatures, and powerful gods using the iconic Blades of Chaos and a variety of devastating weapons and abilities. Explore ancient temples, mysterious ruins, and legendary locations, solve environmental puzzles, overcome deadly traps, and face enormous bosses in spectacular battles. Combining fast-paced hack-and-slash combat, challenging puzzles, cinematic storytelling, and a dark atmosphere inspired by Greek mythology, God of War Collection delivers two unforgettable adventures filled with violence, revenge, and epic confrontations.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/god-of-war-collection/God-of-War-Collection-v0.1.4-apkvision.apk",
+      "obb": "https://dl.apkvision.net/god-of-war-collection/God-of-War-Collection-apkvision.zip"
+    }
+  },
+  {
+    "id": "resident-evil-5-1655",
+    "title": "Resident Evil 5",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.8",
+    "size": "8.9GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2017/09/8655-140x140.jpg",
+    "banner": "https://img.apkvision.org/resident-evil-5/resident-evil-5-2.webp",
+    "screenshots": [
+      "https://img.apkvision.org/resident-evil-5/resident-evil-5-2.webp"
+    ],
+    "description": "Resident Evil 5 – The game is great for those who love different stories about zombies, as well as all the famous series of games Resident Evil. It does not matter if you are an ardent admirer of this series or for the first time you hear about it, you will have a great time playing in Resident Evil 5. Umbrella company and its stocks of deadly viruses have been destroyed. And a few years after the recent events in Raccoon City, Chris Redfield, the main character, is struggling with a new dangerous threat. Our hero is sent to Africa to explore a new aggressive reagent. But something terrible happens …",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/resident-evil-5/Resident-Evil-5-v1.0.0-APKVISION.apk",
+      "obb": "https://www.mediafire.com/file/vxb077skpgnda3y/game.zip/file?action=check"
+    }
+  },
+  {
+    "id": "x-men-origins-wolverine-8352",
+    "title": "X-Men Origins: Wolverine",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.8",
+    "size": "6.07GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/x-men_origins_wolverine-square_2-140x140.jpg",
+    "banner": "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp",
+    "screenshots": [
+      "https://img.apkvision.org/x-men-origins-wolverine/x-men-origins-wolverine-2.webp"
+    ],
+    "description": "This is an unofficial port of X-Men Origins: Wolverine for Android with touchscreen controls. Enjoy the game!\n\nINSTALLATION GUIDE:\n\n1. Download and install the X-Men Origins: Wolverine APK.\n\n2. Download and extract the .zip archive to get the game folder.\n\n3. Open the app, tap IMPORT FILES, choose Import Game Folder (Recommended), and select the extracted game folder.\n\n4. Wait for the files to import and the status to change to READY.\n\n5. Tap PLAY WOLVERINE to start the game.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/x-men-origins-wolverine/X-Men-Origins-Wolverine-v1.0.0-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/x-men-origins-wolverine/Xmen-Origins-Wolverine-apkvision.zip"
+    }
+  },
+  {
+    "id": "deadpool-4042",
+    "title": "Deadpool",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.9",
+    "size": "5.9GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/deadpool-square-140x140.jpg",
+    "banner": "https://img.apkvision.org/deadpool/deadpool-1.webp",
+    "screenshots": [
+      "https://img.apkvision.org/deadpool/deadpool-1.webp"
+    ],
+    "description": "Deadpool is a third-person action game based on the Marvel antihero of the same name, putting players in control of Wade Wilson, a wisecracking mercenary with an accelerated healing factor and an absolutely unpredictable personality. After a seemingly routine contract to assassinate a corrupt media mogul takes an unexpected turn, Deadpool finds himself caught up in a dangerous conspiracy involving the villainous Mister Sinister and his army of Marauders, threatening the fate of humanity. Featuring a unique blend of fast-paced melee combat and third-person shooting, the game allows players to unleash brutal combos using Deadpool’s signature katanas, dual pistols, explosives, and a variety of other weapons",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/deadpool/Deadpool-v0.4-beta-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/deadpool/Deadpool-apkvision.rar"
+    }
+  },
+
+  {
+    "id": "tenny-titans-teen-5245",
+    "title": "Tenny Titans Teen Go",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.9",
+    "size": "254MB",
+    "icon": "https://irs.www.warnerbros.com/mobile-app-games-square-jpeg/game/media/browser/tt_teenytitans_iconsquare.jpg",
+    "banner": "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS",
+    "screenshots": [
+      "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRif8Iaa3rVD4YrpXlBYw-nRlVL9f7o3L-_uEv7-w5UqQ&s=10"
+    ],
+    "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://link-hub.net/1275086/3O98HnNFN69j"
+    }
+  },
+  {
+    "id": "tenny-titans-teen-go-2-2632",
+    "title": "Tenny Titans Teen Go 2",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.9",
+    "size": "462MB",
+    "icon": "https://i.namu.wiki/i/6HZZQpo0P-Ru6GqszfsV0bAeEJhUXgRUY7eyR17l_NVjYXD0G7StO1InDhuDb8Quf_QTFBZcqenqMdQY1BBG5w.webp",
+    "banner": "https://youtu.be/axB7_myTyik?si=fjzM9DWBrv4HRAkS",
+    "screenshots": [
+      "https://media.pocketgamer.com/FCKEditorFiles/teen_titans_go_figre_teeny_titans_2_android_ios_switch_001.jpg"
+    ],
+    "description": "Neste vídeo trago os MINI TITÃS 1 e 2 para Android! 🔥 Dois jogos inspirados no universo de Jovens Titãs em Ação, com personagens conhecidos, aventuras divertidas, batalhas e muita diversão! Uma ótima opção para quem gosta de jogos mobile e procura títulos compatíveis com versões mais recentes do Android. Neste tutorial mostro os dois jogos e como instalar diretamente no teu celular! 💬 Se tiveres qualquer dúvida, comenta abaixo o modelo do teu dispositivo e eu te ajudo! ⚔️ SOBRE OS JOGOS: Teeny Titans e Teeny Titans 2 são jogos inspirados na série Jovens Titãs em Ação. Coleciona personagens, participa em batalhas e acompanha aventuras divertidas com os teus heróis favor",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://link-hub.net/1275086/wsFXfLL92Xs5"
+    }
+  },
+  {
+    "id": "the-amazing-spider-man-pc-port-7247",
+    "title": "The Amazing Spider-Man (PC Port)",
+    "category": "Ports",
+    "featured": true,
+    "rating": "4.9",
+    "size": "7.6GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/amazing_spider-man_2012-square-140x140.jpg",
+    "banner": "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp",
+    "screenshots": [
+      "https://img.apkvision.org/the-amazing-spider-man-pc-port/the-amazing-spider-man-pc-port-6.webp"
+    ],
+    "description": "The Amazing Spider-Man (PC Port) is an action-adventure game based on the movie of the same name, continuing the story shortly after the events of the film. When a dangerous cross-species mutation virus developed by Oscorp spreads throughout Manhattan, infecting civilians and creating new threats, Spider-Man must find a way to stop the outbreak, save the affected people, and uncover the truth behind the experiment. The game returns to an open-world Manhattan, allowing players to freely explore the city, swing between skyscrapers, climb walls, and move across ceilings using Spider-Man’s iconic abilities. Its combat system features fast-paced, fluid battles inspired by the Batman: Arkham series, combining acrobatic attacks, counterattacks, evasive moves, and web-based stealth takedowns. Alongside the main storyline, players can take on various side missions, complete challenges.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z"
+    }
+  },
+  {
+    "id": "need-for-speed-hot-pursuit-remastered-9480",
+    "title": "Need for Speed Hot Pursuit Remastered",
+    "category": "Ports",
+    "featured": false,
+    "rating": "4.9",
+    "size": "8GB",
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/need_for_speed_hot_pursuit-square_1-140x140.jpg",
+    "banner": "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp",
+    "screenshots": [
+      "https://img.apkvision.org/need-for-speed-hot-pursuit-remastered/need-for-speed-hot-pursuit-remastered-1.webp"
+    ],
+    "description": "Need for Speed Hot Pursuit Remastered is a high-speed arcade racing game that puts players behind the wheels of some of the world’s most powerful supercars in an intense battle between racers and the police. Set across the scenic open roads of Seacrest County, the game features two distinct career paths, allowing players to experience the thrill of illegal street racing or take on the role of a police officer tasked with bringing reckless drivers to justice. Both sides have access to a variety of powerful vehicles, tactical weapons, and special equipment, turning every pursuit into an adrenaline-fueled showdown. With a wide selection of exotic cars, challenging events, spectacular crashes, and fast-paced driving, the remastered edition brings enhanced visuals, all major additional content, and an exciting racing experience focused on speed, competition, and high-octane police chases.",
+    "downloadConfig": {
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
+    },
+    "shortlink": "",
+    "universalPackages": {
+      "apk": "https://dl.apkvision.org/need-for-speed-hot-pursuit-remastered/Hot-Pursuit-Remastered-v2.1.0-full-apkvision.apk",
+      "obb": "https://dl.apkvision.net/need-for-speed-hot-pursuit-remastered/NFSHPR-apkvision.zip"
+    }
+  },
   {
     "id": "flatout-2-4595",
     "title": "FlatOut 2",
     "category": "Ports",
     "size": "2.06GB",
-    "rating": 4.9,
+    "rating": "4.9",
     "featured": false,
     "icon": "https://apkvision.org/wp-content/uploads/2026/12/flatout_2-square-140x140.png",
     "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2990/0000001062.1920x1080.jpg?t=1765237363",
     "description": "FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in intense races across a variety of environments, from city streets and industrial zones to dusty countryside tracks, where aggressive driving and crashing into opponents are just as important as crossing the finish line. Featuring a dynamic physics engine, fully deformable vehicles, and thousands of destructible track objects, every collision can turn a race into complete chaos. The game offers a wide selection of vehicles to unlock and upgrade, an extensive career mode with different racing events, and a collection of entertaining ragdoll mini-games where drivers are launched through their windshields in outrageous challenges. With its fast-paced gameplay, satisfying crashes, diverse tracks, and energetic rock soundtrack, FlatOut 2 delivers an unforgettable mix of arcade racing and destruction.",
     "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/FlatoutII",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "provider": "shrinkme",
+      "shortlink": "",
+      "tutorial": ""
     },
-    "shortlink": "https://shrinki.cc/FlatoutII",
+    "shortlink": "",
     "universalPackages": {
-        "apk": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.1-full-apkvision.apk?v=2e0f9bda74eba8b3",
-        "obb": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z"
+      "apk": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.1-full-apkvision.apk?v=2e0f9bda74eba8b3",
+      "obb": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z"
     }
-},
+  }
 ];
