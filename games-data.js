@@ -68,20 +68,27 @@ window.ARENA_GAMES = [
     "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi33LaQkgxcpbbMLZPSIopDjLgcpKvEVQkI3ELDRkYjomEA7ocUzRxiHpkBpWNcPqoIfJaNVwglcw9r702XSsF2yqXEEwi50KvI1uJoWNpgDZ3vJ7ar8V17jxl3E8mBReRm35k0AywS8CY1Q7E2vN7InZizGT-3zMENjeOTLlyFYjgOv9oAHxkPNKy7gNs/s2340/Screenshot_20250424-114053.png"
   ],
   "description": "The Walking Dead: Season Two – the follow-up to the acclaimed game The Walking Dead. It is an episodic, point-and-click adventure game based on the \"The Walking Dead\" comic book series by Robert Kirkman. The second season continues the adventures of Clementine, an orphan from Atlanta and the sole survivor in a world gone mad. The game picks up right where the adventures of the first season left off.",
-  "gpuPackages": {
-    "Adreno": {
-      "apk": "https://shrinkme.click/Wds2GPUadreno"
+  "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/Tdws2",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
-    "Mali": {
-      "apk": "https://shrinkme.click/Wds2GPUmali"
-    },
-    "PowerVR": {
-      "apk": "https://shrinkme.click/Wds2GPUpowervr"
-    },
-    "Tegra": {
-      "apk": "https://shrinkme.click/Wds2GPUtegra"
+    "shortlink": "https://shrinki.cc/Tdws2",
+    "gpuPackages": {
+        "adreno": {
+            "apk": "https://www.mediafire.com/file/2wgcza7cny9o06t/WD_S2_ADRENO.zip/file"
+        },
+        "mali": {
+            "apk": "https://www.mediafire.com/file/c62x8ho228mpihv/WD_S2_MALI.zip/file"
+        },
+        "powervr": {
+            "apk": "https://www.mediafire.com/file/1jtvgcvlj5fi2zg/WD_S2_POWEVR.zip/file"
+        },
+        "tegra": {
+            "apk": "https://www.mediafire.com/file/dgnm2o5qux07vwd/WD_S2_TEGRA.zip/file"
+        }
     }
-  },
+},
   "extras": [
     {
       "label": "Subtitle PT-BR 🇧🇷",
