@@ -1,6 +1,6 @@
 
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,24 +8,24 @@
 
 <title>Direct Download | Arena Store</title>
 
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="style.css">
 
 <style>
-/* ARENA STORE - DIRECT DOWNLOAD */
+/* DIRECT DOWNLOAD - ARENA STORE */
 
 .direct-container {
     width: min(100% - 24px, 760px);
-    margin: 20px auto 45px;
+    margin: 24px auto 45px;
 }
 
 .direct-card {
     background: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: var(--radius-lg);
-    padding: 17px;
+    padding: 18px;
     margin-bottom: 15px;
     box-shadow: var(--shadow-sm);
-    transition: background .25s, border-color .25s;
 }
 
 .direct-heading {
@@ -33,9 +33,9 @@
 }
 
 .direct-heading h1 {
-    font-size: 1.15rem;
+    font-size: 1.2rem;
     color: var(--text-primary);
-    margin-bottom: 5px;
+    margin-bottom: 6px;
 }
 
 .direct-heading p,
@@ -55,7 +55,7 @@
     width: 76px;
     height: 76px;
     object-fit: cover;
-    border-radius: 16px;
+    border-radius: 15px;
     background: var(--bg-secondary);
     flex-shrink: 0;
 }
@@ -101,11 +101,11 @@
     color: var(--text-primary);
     font: inherit;
     font-size: .82rem;
-    outline: none;
 }
 
 .direct-field select:focus {
     border-color: var(--play-green);
+    outline: none;
 }
 
 .package-list {
@@ -118,7 +118,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    padding: 12px;
+    padding: 13px;
     border: 1px solid var(--border-color);
     border-radius: var(--radius-md);
     background: var(--bg-secondary);
@@ -155,11 +155,10 @@
 .package-download:hover,
 .direct-tutorial:hover {
     background: var(--play-green);
-    color: #fff;
+    color: white;
 }
 
-.package-download:active,
-.direct-tutorial:active {
+.package-download:active {
     transform: scale(.96);
 }
 
@@ -184,7 +183,7 @@
 .direct-back {
     display: block;
     text-align: center;
-    margin-top: 18px;
+    margin-top: 20px;
     color: var(--play-green);
     font-size: .8rem;
     font-weight: 600;
@@ -193,6 +192,127 @@
 
 [hidden] {
     display: none !important;
+}
+
+/* LANGUAGE POPUP */
+
+#arenaLanguagePopup {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: rgba(0,0,0,.78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+}
+
+#arenaLanguagePopup.hidden {
+    display: none !important;
+}
+
+.arena-lang-card {
+    background: var(--bg-card, #151515);
+    color: var(--text-primary, white);
+    width: 100%;
+    max-width: 390px;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color, #333);
+}
+
+.arena-lang-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.arena-lang-header h3 {
+    font-size: 17px;
+    margin: 0;
+}
+
+#arenaLangClose {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.arena-lang-desc {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.arena-lang-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+}
+
+.arena-lang-btn {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    padding: 11px 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+}
+
+.arena-lang-btn:hover {
+    border-color: var(--play-green);
+}
+
+.arena-lang-btn img {
+    width: 22px;
+    height: 15px;
+    object-fit: cover;
+}
+
+.arena-lang-btn:disabled {
+    opacity: .5;
+}
+
+#arenaLangStatus {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 11px;
+    margin-top: 14px;
+}
+
+/* GOOGLE TRANSLATE */
+
+#google_translate_element {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+}
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+    display: none !important;
+}
+
+.goog-text-highlight {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body {
+    top: 0 !important;
 }
 
 @media(max-width:450px) {
@@ -210,28 +330,87 @@
     }
 
     .package-download {
-        padding: 9px 11px;
+        padding: 9px 10px;
         font-size: .70rem;
     }
 }
 </style>
 </head>
 
-<body>
+<body class="light-theme">
+
+<div id="google_translate_element"></div>
 
 <header class="play-header">
-    <div class="download-nav-bar">
-        <a href="index.html" class="back-btn">
-            <span>←</span>
-            <strong>Arena Store</strong>
+    <div class="header-top-row">
+
+        <a href="index.html" class="brand-logo">
+            <svg class="mdx-logo-svg"
+                 viewBox="0 0 64 64"
+                 width="34"
+                 height="34"
+                 xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z"
+                      fill="#01875f"/>
+                <path d="M22 39H42L46 47H18L22 39Z"
+                      fill="#00a876"/>
+                <rect x="8" y="45" width="48" height="14"
+                      rx="3" fill="#181a1f"/>
+                <text x="32" y="55"
+                      font-family="Arial"
+                      font-weight="800"
+                      font-size="10.5"
+                      fill="#ffffff"
+                      text-anchor="middle">MDX</text>
+            </svg>
+
+            <span class="brand-title">Arena Store</span>
         </a>
 
-        <button id="themeToggleBtn"
-                class="icon-circle-btn"
-                type="button"
-                aria-label="Alternar tema">
-            ◐
-        </button>
+        <div class="header-actions">
+
+            <button id="openLangModalBtn"
+                    class="icon-pill-btn"
+                    type="button"
+                    aria-label="Change language">
+                <svg viewBox="0 0 24 24"
+                     width="18" height="18"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10
+                    15.3 15.3 0 0 1-4 10
+                    15.3 15.3 0 0 1-4-10
+                    15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+                <span id="currentLangLabel">EN</span>
+            </button>
+
+            <button id="themeToggleBtn"
+                    class="icon-circle-btn"
+                    type="button"
+                    aria-label="Toggle theme">
+                <svg id="themeIcon"
+                     viewBox="0 0 24 24"
+                     width="18" height="18"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1
+                    11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+
+            <a href="https://youtube.com/@manguidx"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="yt-subscribe-btn">
+                Subscribe
+            </a>
+
+        </div>
     </div>
 </header>
 
@@ -244,7 +423,7 @@
         </div>
 
         <div class="direct-game">
-            <img id="gameIcon" src="" alt="Ícone do jogo">
+            <img id="gameIcon" src="" alt="Game icon">
 
             <div>
                 <h2 id="gameTitle">A carregar...</h2>
@@ -311,6 +490,74 @@
 
 </main>
 
+<!-- LANGUAGE POPUP -->
+
+<div id="arenaLanguagePopup" class="hidden">
+
+    <div class="arena-lang-card">
+
+        <div class="arena-lang-header">
+            <h3>🌍 Choose your language</h3>
+            <button id="arenaLangClose" type="button">&times;</button>
+        </div>
+
+        <p class="arena-lang-desc">
+            Translate Arena Store automatically
+        </p>
+
+        <div class="arena-lang-grid">
+
+            <button class="arena-lang-btn" data-lang="en">
+                <img src="https://flagcdn.com/us.svg" alt="USA">
+                English
+            </button>
+
+            <button class="arena-lang-btn" data-lang="pt">
+                <img src="https://flagcdn.com/br.svg" alt="Brasil">
+                Português
+            </button>
+
+            <button class="arena-lang-btn" data-lang="es">
+                <img src="https://flagcdn.com/es.svg" alt="España">
+                Español
+            </button>
+
+            <button class="arena-lang-btn" data-lang="ru">
+                <img src="https://flagcdn.com/ru.svg" alt="Russia">
+                Русский
+            </button>
+
+            <button class="arena-lang-btn" data-lang="ar">
+                <img src="https://flagcdn.com/sa.svg" alt="Saudi Arabia">
+                العربية
+            </button>
+
+            <button class="arena-lang-btn" data-lang="hi">
+                <img src="https://flagcdn.com/in.svg" alt="India">
+                हिन्दी
+            </button>
+
+            <button class="arena-lang-btn" data-lang="id">
+                <img src="https://flagcdn.com/id.svg" alt="Indonesia">
+                Indonesia
+            </button>
+
+            <button class="arena-lang-btn" data-lang="fr">
+                <img src="https://flagcdn.com/fr.svg" alt="France">
+                Français
+            </button>
+
+        </div>
+
+        <div id="arenaLangStatus">
+            Select your preferred language
+        </div>
+
+    </div>
+</div>
+
+<!-- GAME DATA -->
+
 <script src="games-data.js"></script>
 
 <script>
@@ -366,12 +613,15 @@
     document.title = game.title + " | Arena Store";
 
     document.getElementById("gameTitle").textContent = game.title;
+
     document.getElementById("gameCategory").textContent =
         game.category || "";
+
     document.getElementById("gameSize").textContent =
         game.size || "";
 
     const gameIcon = document.getElementById("gameIcon");
+
     gameIcon.src = validUrl(game.icon || "") || "";
     gameIcon.alt = game.title;
 
@@ -379,7 +629,7 @@
         gameIcon.removeAttribute("src");
     };
 
-    // PACOTES DE DOWNLOAD
+    // PACOTES
 
     function getPackages(gpu) {
         const config = game.downloadConfig || {};
@@ -392,7 +642,6 @@
         const gpuPackages = game.gpuPackages || {};
         const universal = game.universalPackages || {};
 
-        // Jogos com pacotes específicos para GPU
         if (Object.keys(gpuPackages).length) {
             if (gpu !== "universal" && gpuPackages[gpu]) {
                 return gpuPackages[gpu];
@@ -515,10 +764,11 @@
         card.hidden = container.children.length === 0;
     }
 
-    // TUTORIAL INDIVIDUAL DO JOGO
+    // TUTORIAL
 
     function renderTutorial() {
         const tutorial = game.downloadConfig?.tutorial;
+
         const card = document.getElementById("tutorialCard");
         const link = document.getElementById("tutorialLink");
 
@@ -540,7 +790,242 @@
 })();
 </script>
 
+<!-- APP SCRIPT -->
 <script src="app.js"></script>
+
+<!-- GOOGLE TRANSLATE -->
+
+<script>
+(function () {
+    "use strict";
+
+    const STORAGE_KEY = "arenaLanguage";
+
+    const popup = document.getElementById("arenaLanguagePopup");
+    const openButton = document.getElementById("openLangModalBtn");
+    const closeButton = document.getElementById("arenaLangClose");
+    const status = document.getElementById("arenaLangStatus");
+    const langLabel = document.getElementById("currentLangLabel");
+
+    const supportedLanguages = [
+        "en", "pt", "es", "ru", "ar", "hi", "id", "fr"
+    ];
+
+    const labels = {
+        en: "EN",
+        pt: "PT",
+        es: "ES",
+        ru: "RU",
+        ar: "AR",
+        hi: "HI",
+        id: "ID",
+        fr: "FR"
+    };
+
+    let selectedLanguage = null;
+
+    try {
+        selectedLanguage = localStorage.getItem(STORAGE_KEY);
+    } catch (error) {
+        selectedLanguage = null;
+    }
+
+    if (!supportedLanguages.includes(selectedLanguage)) {
+        selectedLanguage = null;
+    }
+
+    function setLanguageCookie(language) {
+        const cookieValue = "/en/" + language;
+
+        document.cookie =
+            "googtrans=" + cookieValue + ";path=/;max-age=31536000;SameSite=Lax";
+
+        document.cookie =
+            "googtrans=" + cookieValue +
+            ";path=/;domain=" + location.hostname +
+            ";max-age=31536000;SameSite=Lax";
+    }
+
+    function updateLanguageLabel(language) {
+        if (langLabel) {
+            langLabel.textContent = labels[language] || "EN";
+        }
+    }
+
+    function openPopup() {
+        popup.classList.remove("hidden");
+    }
+
+    function closePopup() {
+        popup.classList.add("hidden");
+    }
+
+    if (openButton) {
+        openButton.addEventListener("click", openPopup);
+    }
+
+    if (closeButton) {
+        closeButton.addEventListener("click", closePopup);
+    }
+
+    // RESTAURAR IDIOMA GUARDADO
+
+    updateLanguageLabel(selectedLanguage || "en");
+
+    // MOSTRAR POPUP APENAS NA PRIMEIRA VISITA
+
+    if (!selectedLanguage) {
+        setTimeout(openPopup, 1500);
+    }
+
+    // ESPERAR GOOGLE TRANSLATE
+
+    function waitForGoogleTranslate() {
+        return new Promise((resolve, reject) => {
+            let attempts = 0;
+
+            const timer = setInterval(() => {
+                const select = document.querySelector(".goog-te-combo");
+
+                if (select) {
+                    clearInterval(timer);
+                    resolve(select);
+                    return;
+                }
+
+                attempts++;
+
+                if (attempts >= 100) {
+                    clearInterval(timer);
+                    reject(new Error("Google Translate unavailable"));
+                }
+
+            }, 200);
+        });
+    }
+
+    // APLICAR IDIOMA
+
+    async function applyLanguage(language, save = true) {
+        if (!supportedLanguages.includes(language)) return;
+
+        status.textContent = "Loading translation...";
+
+        const buttons = document.querySelectorAll(".arena-lang-btn");
+
+        buttons.forEach(button => {
+            button.disabled = true;
+        });
+
+        try {
+            const select = await waitForGoogleTranslate();
+
+            if (save) {
+                try {
+                    localStorage.setItem(STORAGE_KEY, language);
+                } catch (error) {
+                    console.warn("Could not save language.", error);
+                }
+            }
+
+            selectedLanguage = language;
+
+            setLanguageCookie(language);
+            updateLanguageLabel(language);
+
+            select.value = language;
+
+            select.dispatchEvent(new Event("change", {
+                bubbles: true
+            }));
+
+            status.textContent = "Translation selected!";
+
+            setTimeout(closePopup, 700);
+
+        } catch (error) {
+            status.textContent =
+                "Translation unavailable. Try again.";
+
+            console.error(error);
+
+        } finally {
+            buttons.forEach(button => {
+                button.disabled = false;
+            });
+        }
+    }
+
+    // BOTÕES DE IDIOMA
+
+    document.querySelectorAll(".arena-lang-btn").forEach(button => {
+        button.addEventListener("click", function () {
+            applyLanguage(this.dataset.lang, true);
+        });
+    });
+
+    // RESTAURAR AUTOMATICAMENTE O IDIOMA NAS OUTRAS PÁGINAS
+
+    if (selectedLanguage) {
+        window.addEventListener("load", () => {
+            applyLanguage(selectedLanguage, false);
+        });
+    }
+
+    // FECHAR POPUP AO CLICAR FORA
+
+    popup.addEventListener("click", function (event) {
+        if (event.target === popup) {
+            closePopup();
+        }
+    });
+
+    // EXPOR FUNÇÃO PARA ALTERAÇÃO MANUAL
+
+    window.ArenaChangeLanguage = function () {
+        openPopup();
+    };
+
+})();
+
+// ESCONDER BARRA DO GOOGLE
+
+(function () {
+    function adjustTranslate() {
+        const translated =
+            document.documentElement.classList.contains("translated-ltr") ||
+            document.documentElement.classList.contains("translated-rtl");
+
+        document.body.classList.toggle("google-traduzindo", translated);
+    }
+
+    new MutationObserver(adjustTranslate).observe(
+        document.documentElement,
+        {
+            attributes: true,
+            attributeFilter: ["class"]
+        }
+    );
+
+    adjustTranslate();
+})();
+</script>
+
+<!-- LOAD GOOGLE TRANSLATE -->
+
+<script
+src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+
+<script>
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: "en",
+        includedLanguages: "en,pt,es,ru,ar,hi,id,fr",
+        autoDisplay: false
+    }, "google_translate_element");
+}
+</script>
 
 </body>
 </html>
