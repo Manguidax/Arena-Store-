@@ -294,10 +294,11 @@ window.ARENA_GAMES = [
     "banner": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2990/0000001062.1920x1080.jpg?t=1765237363",
     "description": "FlatOut 2 is an adrenaline-fueled arcade racing game that combines high-speed competition with spectacular vehicular destruction. Players take part in intense races across a variety of environments, from city streets and industrial zones to dusty countryside tracks, where aggressive driving and crashing into opponents are just as important as crossing the finish line. Featuring a dynamic physics engine, fully deformable vehicles, and thousands of destructible track objects, every collision can turn a race into complete chaos. The game offers a wide selection of vehicles to unlock and upgrade, an extensive career mode with different racing events, and a collection of entertaining ragdoll mini-games where drivers are launched through their windshields in outrageous challenges. With its fast-paced gameplay, satisfying crashes, diverse tracks, and energetic rock soundtrack, FlatOut 2 delivers an unforgettable mix of arcade racing and destruction.",
     "downloadConfig": {
-        "provider": "none",
-        "shortlink": "",
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/FlatoutII",
         "tutorial": "https://youtu.be/ZbHJG_iFre8"
     },
+    "shortlink": "https://shrinki.cc/FlatoutII",
     "universalPackages": {
         "apk": "https://dl.apkvision.org/flatout-2/FlatOut-2-v0.1.1-full-apkvision.apk?v=2e0f9bda74eba8b3",
         "obb": "https://dl.apkvision.net/flatout-2/FlatOut-2-apkvision.7z"
