@@ -1,54 +1,33 @@
 
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <meta name="theme-color" content="#ffffff">
-<title>Verificação | Arena Store</title>
+
+<title>Verification | Arena Store</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
 
 <style>
-/* MODO CLARO */
-body {
-    background: #f4f6fa !important;
-    color: #172033 !important;
-}
-
-.play-header {
-    background: #ffffff !important;
-    border-bottom: 1px solid #e5e9f0;
-    color: #172033 !important;
-}
-
-.back-button {
-    color: #172033 !important;
-    text-decoration: none;
-}
-
-#themeToggleBtn {
-    background: #f1f5f9;
-    color: #334155;
-    border: 1px solid #e2e8f0;
-    border-radius: 9px;
-    padding: 8px 12px;
-    cursor: pointer;
-}
-
+/* VERIFICATION PAGE */
 .verification-container {
-    width: min(100% - 28px, 650px);
-    margin: 35px auto 60px;
+    width: min(100% - 24px, 650px);
+    margin: 24px auto 50px;
 }
 
 .verify-card {
-    background: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 16px;
-    padding: 22px;
-    margin-bottom: 18px;
-    box-shadow: 0 5px 20px rgba(15, 23, 42, .04);
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    padding: 20px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow-sm);
 }
 
 .verify-heading {
@@ -57,55 +36,60 @@ body {
 }
 
 .verify-heading h1 {
-    font-size: 23px;
-    margin-bottom: 8px;
-    color: #172033;
+    color: var(--text-primary);
+    font-size: 1.35rem;
+    margin-bottom: 7px;
 }
 
 .verify-heading p {
-    color: #64748b;
-    font-size: 14px;
+    color: var(--text-secondary);
+    font-size: .85rem;
 }
 
 .verify-game {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 14px;
+    padding: 13px;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     margin-bottom: 22px;
 }
 
 .verify-game img {
-    width: 76px;
-    height: 76px;
+    width: 68px;
+    height: 68px;
     object-fit: cover;
-    border-radius: 14px;
-    background: #f1f5f9;
+    border-radius: 12px;
+    background: var(--bg-chip);
+    flex-shrink: 0;
 }
 
 .verify-game h2 {
-    font-size: 17px;
-    margin: 0 0 6px;
-    color: #172033;
+    color: var(--text-primary);
+    font-size: 1rem;
+    margin-bottom: 5px;
 }
 
 .verify-game p {
-    font-size: 13px;
-    color: #64748b;
-    margin: 0;
+    color: var(--text-secondary);
+    font-size: .78rem;
 }
 
 .verify-card h3 {
-    color: #172033;
-    font-size: 16px;
+    color: var(--text-primary);
+    font-size: .95rem;
     margin-bottom: 12px;
 }
 
 .verify-tutorial {
     position: relative;
     width: 100%;
-    aspect-ratio: 16/9;
-    background: #e2e8f0;
-    border-radius: 12px;
+    aspect-ratio: 16 / 9;
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
     overflow: hidden;
 }
 
@@ -120,8 +104,10 @@ body {
     align-items: center;
     justify-content: center;
     height: 100%;
-    color: #64748b;
-    font-size: 13px;
+    color: var(--text-secondary);
+    font-size: .8rem;
+    padding: 15px;
+    text-align: center;
 }
 
 .verify-btn {
@@ -129,21 +115,21 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 10px;
-    padding: 15px;
+    gap: 9px;
+    padding: 14px;
     border: 0;
-    border-radius: 10px;
-    background: #2563eb;
-    color: #ffffff;
-    font-size: 15px;
+    border-radius: var(--radius-md);
+    background: var(--play-green);
+    color: white;
+    font-size: .9rem;
     font-weight: 700;
     cursor: pointer;
     margin-top: 18px;
-    transition: background .2s, transform .2s;
+    transition: .2s ease;
 }
 
 .verify-btn:hover:not(:disabled) {
-    background: #1d4ed8;
+    background: var(--play-green-hover);
 }
 
 .verify-btn:active:not(:disabled) {
@@ -156,111 +142,300 @@ body {
 }
 
 .verify-note {
-    font-size: 12px;
-    color: #64748b;
+    font-size: .73rem;
+    color: var(--text-secondary);
     text-align: center;
-    margin-top: 13px;
+    margin-top: 12px;
+    line-height: 1.5;
 }
 
 .verify-error {
     color: #dc2626;
     text-align: center;
-    font-size: 14px;
+    font-size: .82rem;
     padding: 12px;
 }
 
 .verify-back {
     display: block;
     text-align: center;
-    margin-top: 20px;
-    color: #2563eb;
-    font-size: 13px;
+    margin-top: 19px;
+    color: var(--play-green);
+    font-size: .82rem;
+    font-weight: 500;
     text-decoration: none;
 }
 
-.verify-back:hover {
-    text-decoration: underline;
+/* GOOGLE TRANSLATE */
+#google_translate_element {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
 }
 
-@media(max-width:500px) {
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+    display: none !important;
+}
+
+.goog-text-highlight {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body {
+    top: 0 !important;
+}
+
+/* COMPACT LANGUAGE POPUP */
+#arenaLanguagePopup {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px;
+    background: rgba(0,0,0,.65);
+    backdrop-filter: blur(5px);
+}
+
+#arenaLanguagePopup.hidden {
+    display: none;
+}
+
+.arena-lang-card {
+    width: 100%;
+    max-width: 340px;
+    padding: 17px;
+    border-radius: 17px;
+    background: #151515;
+    color: white;
+    border: 1px solid #333;
+    box-shadow: 0 15px 45px rgba(0,0,0,.35);
+}
+
+.arena-lang-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.arena-lang-header h3 {
+    font-size: 16px;
+    margin: 0;
+}
+
+#arenaLangClose {
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.arena-lang-desc {
+    color: #aaa;
+    font-size: 12px;
+    margin-bottom: 13px;
+}
+
+.arena-lang-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+}
+
+.arena-lang-btn {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 8px;
+    min-width: 0;
+    border-radius: 9px;
+    border: 1px solid #444;
+    background: #242424;
+    color: white;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.arena-lang-btn img {
+    width: 20px;
+    height: 14px;
+    object-fit: cover;
+}
+
+.arena-lang-btn:active {
+    transform: scale(.97);
+}
+
+#arenaLangStatus {
+    text-align: center;
+    color: #aaa;
+    font-size: 11px;
+    margin-top: 12px;
+}
+
+@media(max-width: 500px) {
     .verify-card {
-        padding: 16px;
+        padding: 15px;
     }
 
     .verify-heading h1 {
-        font-size: 21px;
+        font-size: 1.2rem;
     }
 }
 </style>
 </head>
 
-<body>
+<body class="light-theme">
 
+<div id="google_translate_element"></div>
+
+<!-- HEADER - INDEX LAYOUT -->
 <header class="play-header">
+    <div class="header-top-row">
 
-    <a href="index.html" class="back-button">
-        <strong>Arena Store</strong>
-    </a>
+        <a href="index.html" class="brand-logo" aria-label="Arena Store Home">
+            <svg class="mdx-logo-svg" viewBox="0 0 64 64" width="34" height="34">
+                <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z" fill="#01875f"/>
+                <path d="M22 39H42L46 47H18L22 39Z" fill="#00a876"/>
+                <rect x="8" y="45" width="48" height="14" rx="3" fill="#181a1f"/>
+                <text x="32" y="55" font-family="Roboto,Arial" font-weight="800" font-size="10.5" fill="#fff" text-anchor="middle">MDX</text>
+            </svg>
+            <span class="brand-title">Arena Store</span>
+        </a>
 
-    <button id="themeToggleBtn" type="button"
-            aria-label="Modo claro">
-        ☀
-    </button>
+        <div class="header-actions">
 
+            <button id="openLangModalBtn" class="icon-pill-btn" title="Change Language" aria-label="Language">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="12" cy="12" r="10"/>
+                    <line x1="2" y1="12" x2="22" y2="12"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                </svg>
+                <span id="currentLangLabel">EN</span>
+            </button>
+
+            <button id="themeToggleBtn" class="icon-circle-btn" title="Toggle Dark Mode" aria-label="Theme">
+                <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                </svg>
+            </button>
+
+        </div>
+    </div>
 </header>
 
+<!-- VERIFICATION CONTENT -->
 <main class="verification-container">
 
-    <div class="verify-card">
+    <section class="verify-card">
 
         <div class="verify-heading">
-            <h1>Verificação de Download</h1>
-            <p>Segue os passos abaixo para aceder aos ficheiros.</p>
+            <h1>Download Verification</h1>
+            <p>Follow the steps below to access your files.</p>
         </div>
 
         <div class="verify-game">
-
             <img id="gameIcon" src="" alt="">
 
             <div>
-                <h2 id="gameTitle">A carregar jogo...</h2>
+                <h2 id="gameTitle">Loading game...</h2>
                 <p id="gameCategory">Arena Store</p>
             </div>
-
         </div>
 
-        <h3>Vídeo tutorial</h3>
+        <h3>Video Tutorial</h3>
 
         <div class="verify-tutorial" id="tutorialContainer">
             <div class="verify-placeholder">
-                A carregar tutorial...
+                Loading tutorial...
             </div>
         </div>
 
         <button id="continueBtn" class="verify-btn" disabled>
-            A preparar...
+            Preparing...
         </button>
 
         <p class="verify-note">
-            Ao continuar, poderás ser encaminhado para o serviço
-            de verificação seleccionado para este jogo.
+            When you continue, you may be redirected to the verification
+            service selected for this game.
         </p>
 
         <div id="verifyMessage" class="verify-error" hidden></div>
 
         <a href="index.html" class="verify-back">
-            Voltar à Arena Store
+            ← Back to Arena Store
         </a>
 
-    </div>
+    </section>
 
 </main>
+
+<!-- LANGUAGE POPUP -->
+<div id="arenaLanguagePopup" class="hidden">
+    <div class="arena-lang-card">
+
+        <div class="arena-lang-header">
+            <h3>Choose your language</h3>
+            <button id="arenaLangClose" type="button">&times;</button>
+        </div>
+
+        <p class="arena-lang-desc">Translate Arena Store automatically</p>
+
+        <div class="arena-lang-grid">
+
+            <button class="arena-lang-btn" data-lang="en">
+                <img src="https://flagcdn.com/us.svg" alt=""> English
+            </button>
+
+            <button class="arena-lang-btn" data-lang="pt">
+                <img src="https://flagcdn.com/br.svg" alt=""> Português
+            </button>
+
+            <button class="arena-lang-btn" data-lang="es">
+                <img src="https://flagcdn.com/es.svg" alt=""> Español
+            </button>
+
+            <button class="arena-lang-btn" data-lang="ru">
+                <img src="https://flagcdn.com/ru.svg" alt=""> Русский
+            </button>
+
+            <button class="arena-lang-btn" data-lang="ar">
+                <img src="https://flagcdn.com/sa.svg" alt=""> العربية
+            </button>
+
+            <button class="arena-lang-btn" data-lang="hi">
+                <img src="https://flagcdn.com/in.svg" alt=""> हिन्दी
+            </button>
+
+            <button class="arena-lang-btn" data-lang="id">
+                <img src="https://flagcdn.com/id.svg" alt=""> Indonesia
+            </button>
+
+            <button class="arena-lang-btn" data-lang="fr">
+                <img src="https://flagcdn.com/fr.svg" alt=""> Français
+            </button>
+
+        </div>
+
+        <div id="arenaLangStatus">Select your preferred language</div>
+    </div>
+</div>
 
 <script src="games-data.js"></script>
 
 <script>
 (() => {
-
     "use strict";
 
     const params = new URLSearchParams(location.search);
@@ -268,26 +443,21 @@ body {
 
     const button = document.getElementById("continueBtn");
     const message = document.getElementById("verifyMessage");
-
     const games = window.ARENA_GAMES || [];
-
     const game = games.find(item => item.id === gameId);
 
     function showError(text) {
         message.textContent = text;
         message.hidden = false;
         button.disabled = true;
-        button.textContent = "Indisponível";
+        button.textContent = "Unavailable";
     }
 
     function getYoutubeEmbed(url) {
-
         if (!url) return null;
 
         try {
-
             const parsed = new URL(url);
-
             let id = "";
 
             if (parsed.hostname.includes("youtu.be")) {
@@ -316,16 +486,15 @@ body {
     }
 
     if (!gameId || !game) {
-        showError("Não foi possível encontrar este jogo.");
+        showError("Could not find this game.");
         return;
     }
 
     const config = game.downloadConfig || {};
 
-    document.title = game.title + " | Verificação";
+    document.title = game.title + " | Verification";
 
     document.getElementById("gameTitle").textContent = game.title;
-
     document.getElementById("gameCategory").textContent =
         game.category || "Arena Store";
 
@@ -335,90 +504,199 @@ body {
 
     // TUTORIAL
     const tutorialUrl = getYoutubeEmbed(config.tutorial);
-
-    const tutorialContainer =
-        document.getElementById("tutorialContainer");
+    const tutorialContainer = document.getElementById("tutorialContainer");
 
     if (tutorialUrl) {
-
         const iframe = document.createElement("iframe");
 
         iframe.src = tutorialUrl;
-        iframe.title = "Tutorial de instalação - " + game.title;
+        iframe.title = "Installation Tutorial - " + game.title;
         iframe.allow =
             "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
         iframe.allowFullscreen = true;
         iframe.loading = "lazy";
 
         tutorialContainer.replaceChildren(iframe);
-
     } else {
-
         tutorialContainer.innerHTML =
-            '<div class="verify-placeholder">Tutorial ainda não disponível.</div>';
-
+            '<div class="verify-placeholder">Tutorial not available yet.</div>';
     }
 
-    // CONFIGURAÇÃO DO ENCURTADOR
+    // SHORTENER CONFIGURATION
     const provider = config.provider || "none";
     const shortlink = (config.shortlink || "").trim();
 
     if (provider === "none") {
-
-        button.textContent = "Aceder aos Downloads";
+        button.textContent = "Access Downloads";
         button.disabled = false;
 
     } else if (
         ["shrinkme", "linkvertise", "directlink"].includes(provider) &&
         shortlink
     ) {
-
-        button.textContent = "Verificar e Continuar";
+        button.textContent = "Verify and Continue";
         button.disabled = false;
 
     } else {
-
-        showError(
-            "O encurtador deste jogo ainda não está configurado correctamente."
-        );
-
+        showError("The shortener for this game is not configured correctly.");
         return;
     }
 
-    // CONTINUAR
+    // CONTINUE
     button.addEventListener("click", () => {
-
         const destination =
-            "direct-download.html?id=" +
-            encodeURIComponent(game.id);
+            "direct-download.html?id=" + encodeURIComponent(game.id);
 
         if (provider === "none") {
-
             location.href = destination;
             return;
-
         }
 
         try {
-
             const shortUrl = new URL(shortlink);
 
             if (!["http:", "https:"].includes(shortUrl.protocol)) {
-                throw new Error("URL inválida");
+                throw new Error("Invalid URL");
             }
 
-            window.location.href = shortUrl.href;
+            location.href = shortUrl.href;
 
         } catch (error) {
-
-            showError("O link de verificação é inválido.");
-
+            showError("The verification link is invalid.");
         }
-
     });
 
 })();
 </script>
+
+<!-- THEME TOGGLE -->
+<script>
+(() => {
+    const body = document.body;
+    const toggle = document.getElementById("themeToggleBtn");
+    const icon = document.getElementById("themeIcon");
+    const THEME_KEY = "arena_store_theme";
+
+    function applyTheme(theme) {
+        body.classList.toggle("dark-theme", theme === "dark");
+        body.classList.toggle("light-theme", theme !== "dark");
+
+        if (icon) {
+            icon.innerHTML = theme === "dark"
+                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
+                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+
+        localStorage.setItem(THEME_KEY, theme);
+    }
+
+    applyTheme(localStorage.getItem(THEME_KEY) || "light");
+
+    toggle.addEventListener("click", () => {
+        applyTheme(body.classList.contains("dark-theme") ? "light" : "dark");
+    });
+})();
+</script>
+
+<!-- GOOGLE TRANSLATE -->
+<script>
+const LANG_KEY = "arena_store_language";
+
+function googleTranslateElementInit() {
+    new google.translate.TranslateElement({
+        pageLanguage: "en",
+        includedLanguages: "en,pt,es,ru,ar,hi,id,fr",
+        autoDisplay: false
+    }, "google_translate_element");
+
+    const savedLanguage = localStorage.getItem(LANG_KEY);
+    if (savedLanguage) {
+        applySavedLanguage(savedLanguage);
+    }
+}
+
+function waitForTranslate() {
+    return new Promise((resolve, reject) => {
+        let attempts = 0;
+
+        const timer = setInterval(() => {
+            const select = document.querySelector(".goog-te-combo");
+
+            if (select) {
+                clearInterval(timer);
+                resolve(select);
+            }
+
+            if (++attempts >= 60) {
+                clearInterval(timer);
+                reject(new Error("Google Translate unavailable"));
+            }
+        }, 250);
+    });
+}
+
+async function applySavedLanguage(language) {
+    try {
+        const select = await waitForTranslate();
+        select.value = language;
+        select.dispatchEvent(new Event("change", { bubbles: true }));
+
+        const label = document.getElementById("currentLangLabel");
+        if (label) label.textContent = language.toUpperCase();
+
+    } catch (error) {
+        console.warn("Google Translate unavailable.");
+    }
+}
+
+document.querySelectorAll(".arena-lang-btn").forEach(btn => {
+    btn.addEventListener("click", async () => {
+        const language = btn.dataset.lang;
+        const status = document.getElementById("arenaLangStatus");
+
+        status.textContent = "Applying translation...";
+
+        document.querySelectorAll(".arena-lang-btn").forEach(item => {
+            item.disabled = true;
+        });
+
+        try {
+            const select = await waitForTranslate();
+
+            select.value = language;
+            select.dispatchEvent(new Event("change", { bubbles: true }));
+
+            localStorage.setItem(LANG_KEY, language);
+
+            const label = document.getElementById("currentLangLabel");
+            if (label) label.textContent = language.toUpperCase();
+
+            status.textContent = "Language selected!";
+
+            setTimeout(() => {
+                document.getElementById("arenaLanguagePopup").classList.add("hidden");
+            }, 500);
+
+        } catch (error) {
+            status.textContent = "Translation unavailable. Try again.";
+        } finally {
+            document.querySelectorAll(".arena-lang-btn").forEach(item => {
+                item.disabled = false;
+            });
+        }
+    });
+});
+
+document.getElementById("openLangModalBtn").addEventListener("click", () => {
+    document.getElementById("arenaLanguagePopup").classList.remove("hidden");
+});
+
+document.getElementById("arenaLangClose").addEventListener("click", () => {
+    document.getElementById("arenaLanguagePopup").classList.add("hidden");
+});
+</script>
+
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 
 </body>
 </html>
