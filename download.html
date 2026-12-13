@@ -213,5 +213,132 @@
     }
   </script>
   <script type="text/javascript" src="https://google.com"></script>
+
+<!-- ARENA STORE - SISTEMA DE TRADUÇÃO -->
+<div id="google_translate_element" style="display:none"></div>
+
+<script>
+(function () {
+    const LANGUAGES = [
+        { code: "pt", name: "Português" },
+        { code: "en", name: "English" },
+        { code: "fr", name: "Français" },
+        { code: "es", name: "Español" },
+        { code: "ru", name: "Русский" },
+        { code: "ar", name: "العربية" },
+        { code: "hi", name: "हिन्दी" },
+        { code: "id", name: "Indonesia" }
+    ];
+
+    const STORAGE_KEY = "arenaLanguage";
+    const savedLanguage = localStorage.getItem(STORAGE_KEY) || "pt";
+
+    // Criar seletor de idioma
+    const selector = document.createElement("select");
+    selector.id = "arenaLanguageSelector";
+    selector.setAttribute("aria-label", "Selecionar idioma");
+
+    selector.style.cssText = `
+        background:var(--bg-card,#151923);
+        color:var(--text-primary,#fff);
+        border:1px solid var(--border-color,#333);
+        border-radius:12px;
+        padding:10px 12px;
+        font-size:14px;
+        outline:none;
+        max-width:145px;
+        cursor:pointer;
+    `;
+
+    LANGUAGES.forEach(lang => {
+        const option = document.createElement("option");
+        option.value = lang.code;
+        option.textContent = lang.name;
+        selector.appendChild(option);
+    });
+
+    selector.value = savedLanguage;
+
+    // Colocar no cabeçalho da página
+    const header = document.querySelector(".download-nav-bar");
+
+    if (header) {
+        header.appendChild(selector);
+    } else {
+        selector.style.position = "fixed";
+        selector.style.top = "15px";
+        selector.style.right = "15px";
+        selector.style.zIndex = "99999";
+        document.body.appendChild(selector);
+    }
+
+    // Definir idioma através do Google Tradutor
+    function applyLanguage(language) {
+        localStorage.setItem(STORAGE_KEY, language);
+
+        if (language === "pt") {
+            document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/";
+            document.cookie = "googtrans=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; domain=" + location.hostname;
+            location.reload();
+            return;
+        }
+
+        const cookieValue = "/pt/" + language;
+
+        document.cookie = "googtrans=" + cookieValue + "; path=/";
+        document.cookie = "googtrans=" + cookieValue + "; path=/; domain=" + location.hostname;
+
+        const combo = document.querySelector(".goog-te-combo");
+
+        if (combo) {
+            combo.value = language;
+            combo.dispatchEvent(new Event("change"));
+        } else {
+            location.reload();
+        }
+    }
+
+    selector.addEventListener("change", function () {
+        applyLanguage(this.value);
+    });
+
+    // Inicialização do Google Tradutor
+    window.googleTranslateElementInit = function () {
+        new google.translate.TranslateElement({
+            pageLanguage: "pt",
+            includedLanguages: LANGUAGES.map(l => l.code).join(","),
+            autoDisplay: false
+        }, "google_translate_element");
+
+        // Aplicar idioma guardado
+        if (savedLanguage !== "pt") {
+            let attempts = 0;
+
+            const timer = setInterval(function () {
+                const combo = document.querySelector(".goog-te-combo");
+                attempts++;
+
+                if (combo) {
+                    clearInterval(timer);
+                    combo.value = savedLanguage;
+                    combo.dispatchEvent(new Event("change"));
+                }
+
+                if (attempts >= 30) {
+                    clearInterval(timer);
+                }
+            }, 500);
+        }
+    };
+
+    // Carregar Google Tradutor
+    const script = document.createElement("script");
+    script.src = "https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit";
+    script.async = true;
+    document.head.appendChild(script);
+})();
+</script>
+<!-- FIM DO SISTEMA DE TRADUÇÃO -->
+
 </body>
 </html>
