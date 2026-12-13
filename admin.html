@@ -1,0 +1,1409 @@
+
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0d14">
+<title>Arena Store | Admin</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+.admin-container {
+    width: min(100% - 28px, 1000px);
+    margin: 25px auto 60px;
+}
+
+.admin-title { margin-bottom: 6px; }
+.admin-subtitle { opacity: .65; margin-bottom: 24px; }
+
+.admin-card {
+    background: var(--card-bg, #151b27);
+    border: 1px solid var(--border-color, #293244);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 18px;
+}
+
+.admin-card h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 17px;
+    margin: 0 0 20px;
+}
+
+.admin-icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    vertical-align: middle;
+}
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 14px;
+}
+
+.admin-field {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 14px;
+    min-width: 0;
+}
+
+.admin-field.full { grid-column: 1/-1; }
+
+.admin-field label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-field input,
+.admin-field select,
+.admin-field textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 12px;
+    border-radius: 9px;
+    border: 1px solid var(--border-color,#354052);
+    background: var(--input-bg,#0d121c);
+    color: var(--text-color,#fff);
+    font: inherit;
+    outline: none;
+}
+
+.admin-field input:focus,
+.admin-field select:focus,
+.admin-field textarea:focus {
+    border-color: #3987ff;
+}
+
+.admin-field textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.admin-check {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 8px 0 20px;
+    font-size: 14px;
+}
+
+.admin-check input {
+    width: 18px;
+    height: 18px;
+    accent-color: #3987ff;
+}
+
+.admin-tabs {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.admin-tab {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 16px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color,#354052);
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.admin-tab.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.package-group {
+    border: 1px solid var(--border-color,#354052);
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 14px;
+}
+
+.package-group h3 {
+    font-size: 14px;
+    margin: 0 0 15px;
+}
+
+.admin-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border: 0;
+    border-radius: 9px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.admin-btn:hover { opacity: .85; }
+
+.admin-btn.secondary { background: #303b4e; }
+.admin-btn.danger { background: #dc3545; }
+
+.admin-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.extra-row {
+    display: grid;
+    grid-template-columns: 1fr 2fr auto;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.extra-row input {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    padding: 11px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color,#354052);
+    background: var(--input-bg,#0d121c);
+    color: var(--text-color,#fff);
+}
+
+.remove-extra {
+    border: 0;
+    border-radius: 8px;
+    padding: 10px 13px;
+    background: #dc3545;
+    color: white;
+    cursor: pointer;
+}
+
+.admin-result { display: none; }
+
+.admin-result textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 9px;
+    border: 1px solid var(--border-color,#354052);
+    background: #080d16;
+    color: #a9e6b0;
+    font-family: monospace;
+    font-size: 13px;
+    resize: vertical;
+}
+
+.admin-result .destination {
+    min-height: 70px;
+    color: #8fc7ff;
+    overflow-wrap: anywhere;
+}
+
+.admin-result .json-output { min-height: 320px; }
+
+.admin-note {
+    font-size: 12px;
+    opacity: .65;
+    margin-top: 8px;
+}
+
+.admin-message {
+    display: none;
+    padding: 13px;
+    border-radius: 8px;
+    background: #173b2a;
+    color: #a8f0bf;
+    margin-bottom: 16px;
+    overflow-wrap: anywhere;
+}
+
+[hidden] { display: none !important; }
+
+@media(max-width:600px) {
+    .admin-grid { grid-template-columns: 1fr; }
+    .extra-row { grid-template-columns: 1fr; }
+    .admin-card { padding: 15px; }
+    .admin-actions .admin-btn { flex: 1; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SVG ICON LIBRARY -->
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     style="display:none" aria-hidden="true">
+
+<symbol id="i-gamepad" viewBox="0 0 24 24">
+<path d="M6 11h4m-2-2v4m7-2h.01M18 10h.01M7 7h10a4 4 0 0 1 3.9 3.1l1 4.5a2.5 2.5 0 0 1-4.2 2.3L15 14H9l-2.7 2.9a2.5 2.5 0 0 1-4.2-2.3l1-4.5A4 4 0 0 1 7 7Z"
+fill="none" stroke="currentColor" stroke-width="1.7"
+stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="i-package" viewBox="0 0 24 24">
+<path d="m12 3 9 5-9 5-9-5 9-5Zm-9 5v9l9 5 9-5V8M12 13v9"
+fill="none" stroke="currentColor" stroke-width="1.7"
+stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="i-link" viewBox="0 0 24 24">
+<path d="M10 13a5 5 0 0 0 7.1 0l3-3A5 5 0 0 0 13 2.9l-1.7 1.7M14 11a5 5 0 0 0-7.1 0l-3 3A5 5 0 0 0 11 21.1l1.7-1.7"
+fill="none" stroke="currentColor" stroke-width="1.8"
+stroke-linecap="round"/>
+</symbol>
+
+<symbol id="i-rocket" viewBox="0 0 24 24">
+<path d="M12 15 9 12c1-5 4-8 12-9-1 8-4 11-9 12Zm-3-3-4 1-2 4 5-1m4 2-1 4 4-2 1-4M8 16l-4 4"
+fill="none" stroke="currentColor" stroke-width="1.7"
+stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="i-copy" viewBox="0 0 24 24">
+<rect x="8" y="8" width="13" height="13" rx="2"
+fill="none" stroke="currentColor" stroke-width="1.7"/>
+<path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+fill="none" stroke="currentColor" stroke-width="1.7"/>
+</symbol>
+
+<symbol id="i-home" viewBox="0 0 24 24">
+<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z"
+fill="none" stroke="currentColor" stroke-width="1.7"
+stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="i-moon" viewBox="0 0 24 24">
+<path d="M20.5 15.5A9 9 0 0 1 8.5 3.5 9 9 0 1 0 20.5 15.5Z"
+fill="none" stroke="currentColor" stroke-width="1.8"/>
+</symbol>
+
+<symbol id="i-trash" viewBox="0 0 24 24">
+<path d="M3 6h18m-2 0-1 15H6L5 6m4 0V3h6v3m-5 4v7m4-7v7"
+fill="none" stroke="currentColor" stroke-width="1.7"
+stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="i-plus" viewBox="0 0 24 24">
+<path d="M12 5v14m-7-7h14"
+fill="none" stroke="currentColor" stroke-width="2"
+stroke-linecap="round"/>
+</symbol>
+
+<symbol id="i-arrow" viewBox="0 0 24 24">
+<path d="m15 18-6-6 6-6M9 12h12"
+fill="none" stroke="currentColor" stroke-width="1.8"
+stroke-linecap="round" stroke-linejoin="round"/>
+</symbol>
+
+<symbol id="i-star" viewBox="0 0 24 24">
+<path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1.1 6.2-5.6-3-5.6 3 1.1-6.2L3 9.6l6.2-.9Z"
+fill="none" stroke="currentColor" stroke-width="1.7"
+stroke-linejoin="round"/>
+</symbol>
+
+</svg>
+
+<!-- HEADER -->
+
+<header class="play-header">
+
+    <a href="index.html" class="back-button"
+       aria-label="Voltar à página inicial">
+        <svg class="admin-icon">
+            <use href="#i-arrow"/>
+        </svg>
+    </a>
+
+    <div class="header-title">
+        <strong>Arena Store</strong>
+        <small>Admin Panel</small>
+    </div>
+
+    <button id="themeToggleBtn" type="button"
+            aria-label="Alternar tema">
+        <svg class="admin-icon">
+            <use href="#i-moon"/>
+        </svg>
+    </button>
+
+</header>
+
+<main class="admin-container">
+
+    <h1 class="admin-title">Admin Panel</h1>
+
+    <p class="admin-subtitle">
+        Gerencia os jogos da Arena Store e gera os códigos JSON.
+    </p>
+
+    <div id="adminMessage" class="admin-message"
+         role="status" aria-live="polite"></div>
+
+    <form id="addGameForm">
+
+        <!-- INFORMAÇÕES DO JOGO -->
+
+        <section class="admin-card">
+
+            <h2>
+                <svg class="admin-icon"><use href="#i-gamepad"/></svg>
+                Informações do jogo
+            </h2>
+
+            <div class="admin-grid">
+
+                <div class="admin-field full">
+                    <label for="title">Título do jogo *</label>
+                    <input id="title" name="title"
+                           type="text"
+                           placeholder="Ex: Resident Evil 6"
+                           required>
+                </div>
+
+                <div class="admin-field">
+                    <label for="category">Categoria *</label>
+                    <select id="category" name="category" required>
+                        <option value="Ports">Ports</option>
+                        <option value="Android">Android</option>
+                        <option value="Winlator">Winlator</option>
+                        <option value="PS2">PS2</option>
+                        <option value="PSP">PSP</option>
+                        <option value="Wii">Wii</option>
+                        <option value="GameCube">GameCube</option>
+                        <option value="Others">Others</option>
+                    </select>
+                </div>
+
+                <div class="admin-field">
+                    <label for="size">Tamanho *</label>
+                    <input id="size" name="size"
+                           type="text"
+                           placeholder="Ex: 2.4 GB"
+                           required>
+                </div>
+
+                <div class="admin-field">
+                    <label for="rating">Rating</label>
+                    <input id="rating" name="rating"
+                           type="number" value="4.9"
+                           min="0" max="5" step="0.1">
+                </div>
+
+                <div class="admin-field">
+                    <label for="icon">URL do ícone *</label>
+                    <input id="icon" name="icon"
+                           type="url"
+                           placeholder="https://..."
+                           required>
+                </div>
+
+                <div class="admin-field full">
+                    <label for="banner">URL do banner / Screenshot *</label>
+                    <input id="banner" name="banner"
+                           type="url"
+                           placeholder="https://..."
+                           required>
+                </div>
+
+                <div class="admin-field full">
+                    <label for="description">Sobre o jogo *</label>
+                    <textarea id="description" name="description"
+                              placeholder="Escreve a descrição do jogo..."
+                              required></textarea>
+                </div>
+
+            </div>
+
+            <label class="admin-check">
+                <input type="checkbox" id="featured" name="featured">
+                <span>Hero Featured — destacar na página inicial</span>
+            </label>
+
+            <div class="admin-field">
+                <label for="shortlink">
+                    Shortlink do ShrinkMe (opcional)
+                </label>
+
+                <input id="shortlink" name="shortlink"
+                       type="url"
+                       placeholder="https://shrinkme.io/...">
+
+                <small class="admin-note">
+                    Um único link de encurtador para este jogo.
+                </small>
+            </div>
+
+        </section>
+
+        <!-- PACOTES -->
+
+        <section class="admin-card">
+
+            <h2>
+                <svg class="admin-icon"><use href="#i-package"/></svg>
+                Pacotes de instalação
+            </h2>
+
+            <div class="admin-tabs">
+
+                <button type="button"
+                        class="admin-tab active"
+                        data-mode="universal">
+                    Universal
+                </button>
+
+                <button type="button"
+                        class="admin-tab"
+                        data-mode="gpu">
+                    Por GPU
+                </button>
+
+            </div>
+
+            <!-- UNIVERSAL -->
+
+            <div id="universalPackages">
+
+                <div class="package-group">
+                    <h3>Pacote Universal</h3>
+
+                    <div class="admin-field">
+                        <label for="universalApk">APK</label>
+                        <input id="universalApk" type="url"
+                               placeholder="Link do APK">
+                    </div>
+
+                    <div class="admin-field">
+                        <label for="universalObb">OBB</label>
+                        <input id="universalObb" type="url"
+                               placeholder="Link do OBB">
+                    </div>
+
+                    <div class="admin-field">
+                        <label for="universalData">DATA</label>
+                        <input id="universalData" type="url"
+                               placeholder="Link do DATA">
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- GPU -->
+
+            <div id="gpuPackages" hidden>
+
+                <div class="package-group">
+                    <h3>Adreno</h3>
+
+                    <div class="admin-field">
+                        <label>APK</label>
+                        <input id="adrenoApk" type="url"
+                               placeholder="Link do APK">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>OBB</label>
+                        <input id="adrenoObb" type="url"
+                               placeholder="Link do OBB">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>DATA</label>
+                        <input id="adrenoData" type="url"
+                               placeholder="Link do DATA">
+                    </div>
+                </div>
+
+                <div class="package-group">
+                    <h3>Mali</h3>
+
+                    <div class="admin-field">
+                        <label>APK</label>
+                        <input id="maliApk" type="url"
+                               placeholder="Link do APK">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>OBB</label>
+                        <input id="maliObb" type="url"
+                               placeholder="Link do OBB">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>DATA</label>
+                        <input id="maliData" type="url"
+                               placeholder="Link do DATA">
+                    </div>
+                </div>
+
+                <div class="package-group">
+                    <h3>PowerVR</h3>
+
+                    <div class="admin-field">
+                        <label>APK</label>
+                        <input id="powervrApk" type="url"
+                               placeholder="Link do APK">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>OBB</label>
+                        <input id="powervrObb" type="url"
+                               placeholder="Link do OBB">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>DATA</label>
+                        <input id="powervrData" type="url"
+                               placeholder="Link do DATA">
+                    </div>
+                </div>
+
+                <div class="package-group">
+                    <h3>Tegra</h3>
+
+                    <div class="admin-field">
+                        <label>APK</label>
+                        <input id="tegraApk" type="url"
+                               placeholder="Link do APK">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>OBB</label>
+                        <input id="tegraObb" type="url"
+                               placeholder="Link do OBB">
+                    </div>
+
+                    <div class="admin-field">
+                        <label>DATA</label>
+                        <input id="tegraData" type="url"
+                               placeholder="Link do DATA">
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- EXTRAS -->
+
+        <section class="admin-card">
+
+            <h2>
+                <svg class="admin-icon"><use href="#i-link"/></svg>
+                Extras / Legendas
+            </h2>
+
+            <p class="admin-note">
+                Adiciona links de legendas, ficheiros ou conteúdos extras.
+            </p>
+
+            <div id="extrasContainer"></div>
+
+            <button type="button" id="addExtraBtn"
+                    class="admin-btn secondary">
+                <svg class="admin-icon"><use href="#i-plus"/></svg>
+                Adicionar Extra
+            </button>
+
+        </section>
+
+        <!-- GERAR -->
+
+        <section class="admin-card">
+
+            <h2>
+                <svg class="admin-icon"><use href="#i-rocket"/></svg>
+                Gerar jogo
+            </h2>
+
+            <div class="admin-actions">
+
+                <button type="submit" class="admin-btn">
+                    <svg class="admin-icon"><use href="#i-rocket"/></svg>
+                    Gerar JSON
+                </button>
+
+                <button type="reset" class="admin-btn secondary">
+                    Limpar formulário
+                </button>
+
+            </div>
+
+        </section>
+
+    </form>
+
+</main>
+
+<!-- A PARTE 2 COMEÇA AQUI -->
+
+<!-- RESULTADOS -->
+
+<section class="admin-container admin-result" id="adminResult">
+
+    <div class="admin-card">
+
+        <h2>
+            <svg class="admin-icon"><use href="#i-link"/></svg>
+            URL de destino — ShrinkMe
+        </h2>
+
+        <div class="admin-field">
+            <label for="destinationUrl">URL automática</label>
+
+            <textarea id="destinationUrl"
+                      class="destination"
+                      readonly></textarea>
+        </div>
+
+        <button type="button" class="admin-btn"
+                id="copyDestinationBtn">
+
+            <svg class="admin-icon"><use href="#i-copy"/></svg>
+            Copiar URL de destino
+
+        </button>
+
+        <p class="admin-note">
+            Copia esta URL e utiliza-a para criar o encurtador no ShrinkMe.
+        </p>
+
+    </div>
+
+    <div class="admin-card">
+
+        <h2>
+            <svg class="admin-icon"><use href="#i-copy"/></svg>
+            Código JSON do jogo
+        </h2>
+
+        <div class="admin-field">
+
+            <label for="jsonOutput">
+                Código pronto para games-data.js
+            </label>
+
+            <textarea id="jsonOutput"
+                      class="json-output"
+                      readonly
+                      spellcheck="false"></textarea>
+
+        </div>
+
+        <div class="admin-actions">
+
+            <button type="button" class="admin-btn"
+                    id="copyJsonBtn">
+
+                <svg class="admin-icon"><use href="#i-copy"/></svg>
+                Copiar Código
+
+            </button>
+
+            <a href="index.html" class="admin-btn secondary">
+
+                <svg class="admin-icon"><use href="#i-home"/></svg>
+                Abrir Arena Store
+
+            </a>
+
+        </div>
+
+        <p class="admin-note">
+            O código inclui uma vírgula final para adicionar diretamente
+            ao array window.ARENA_GAMES.
+        </p>
+
+    </div>
+
+    <div class="admin-card">
+
+        <h2>
+            <svg class="admin-icon"><use href="#i-package"/></svg>
+            Preview local
+        </h2>
+
+        <p id="previewStatus">
+            Nenhum jogo personalizado guardado.
+        </p>
+
+        <div class="admin-actions">
+
+            <button type="button" class="admin-btn secondary"
+                    id="viewPreviewBtn">
+                Ver jogos guardados
+            </button>
+
+            <button type="button" class="admin-btn danger"
+                    id="clearPreviewBtn">
+
+                <svg class="admin-icon"><use href="#i-trash"/></svg>
+                Limpar preview
+
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+<footer style="text-align:center;padding:25px;opacity:.6;">
+    Arena Store Admin Panel
+</footer>
+
+<!-- APP.JS ORIGINAL -->
+
+<script src="app.js"></script>
+
+<!-- ADMIN JAVASCRIPT -->
+
+<script>
+(() => {
+
+    "use strict";
+
+    const form = document.getElementById("addGameForm");
+
+    const result = document.getElementById("adminResult");
+
+    const message = document.getElementById("adminMessage");
+
+    const extrasContainer =
+        document.getElementById("extrasContainer");
+
+    const STORAGE_KEY = "arena_custom_games";
+
+    // URL DA PÁGINA DE DOWNLOAD
+    const DOWNLOAD_BASE =
+        "https://manguidax.github.io/Arena-Store-/download.html";
+
+    let packageMode = "universal";
+
+    // MENSAGENS
+    function showMessage(text) {
+
+        message.textContent = text;
+        message.style.display = "block";
+
+        message.scrollIntoView({
+            behavior: "smooth",
+            block: "nearest"
+        });
+
+    }
+
+    // OBTER VALOR DE INPUT
+    function getValue(id) {
+
+        return document.getElementById(id).value.trim();
+
+    }
+
+    // CRIAR ID AUTOMATICAMENTE
+    function generateId(title) {
+
+        const slug = title
+            .normalize("NFD")
+            .replace(/[\u0300-\u036f]/g, "")
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, "-")
+            .replace(/^-+|-+$/g, "");
+
+        const number = Math.floor(
+            1000 + Math.random() * 9000
+        );
+
+        return `${slug}-${number}`;
+
+    }
+
+    // RECOLHER PACOTES
+    function collectPackage(apkId, obbId, dataId) {
+
+        const pack = {};
+
+        const apk = getValue(apkId);
+        const obb = getValue(obbId);
+        const data = getValue(dataId);
+
+        if (apk) pack.apk = apk;
+        if (obb) pack.obb = obb;
+        if (data) pack.data = data;
+
+        return pack;
+
+    }
+
+    // UNIVERSAL
+    function getUniversalPackages() {
+
+        return collectPackage(
+            "universalApk",
+            "universalObb",
+            "universalData"
+        );
+
+    }
+
+    // GPU
+    function getGpuPackages() {
+
+        const gpuNames = [
+            "adreno",
+            "mali",
+            "powervr",
+            "tegra"
+        ];
+
+        const packages = {};
+
+        gpuNames.forEach(gpu => {
+
+            const pack = collectPackage(
+                gpu + "Apk",
+                gpu + "Obb",
+                gpu + "Data"
+            );
+
+            if (Object.keys(pack).length > 0) {
+                packages[gpu] = pack;
+            }
+
+        });
+
+        return packages;
+
+    }
+
+    // RECOLHER EXTRAS
+    function getExtras() {
+
+        const extras = [];
+
+        const rows = extrasContainer.querySelectorAll(
+            ".extra-row"
+        );
+
+        rows.forEach(row => {
+
+            const label = row.querySelector(
+                ".extra-label"
+            ).value.trim();
+
+            const url = row.querySelector(
+                ".extra-url"
+            ).value.trim();
+
+            if (label && url) {
+
+                extras.push({
+                    label: label,
+                    url: url
+                });
+
+            }
+
+        });
+
+        return extras;
+
+    }
+
+    // ADICIONAR EXTRA
+    function addExtra(label = "", url = "") {
+
+        const row = document.createElement("div");
+
+        row.className = "extra-row";
+
+        const labelInput = document.createElement("input");
+
+        labelInput.type = "text";
+        labelInput.className = "extra-label";
+        labelInput.placeholder = "Nome / Legenda";
+        labelInput.value = label;
+
+        const urlInput = document.createElement("input");
+
+        urlInput.type = "url";
+        urlInput.className = "extra-url";
+        urlInput.placeholder = "URL do ficheiro";
+        urlInput.value = url;
+
+        const removeButton =
+            document.createElement("button");
+
+        removeButton.type = "button";
+        removeButton.className = "remove-extra";
+        removeButton.textContent = "Remover";
+
+        removeButton.addEventListener("click", () => {
+
+            row.remove();
+
+        });
+
+        row.append(
+            labelInput,
+            urlInput,
+            removeButton
+        );
+
+        extrasContainer.appendChild(row);
+
+    }
+
+    // BOTÃO DE EXTRAS
+    document.getElementById("addExtraBtn")
+        .addEventListener("click", () => {
+
+            addExtra();
+
+        });
+
+    // ALTERNAR MODO UNIVERSAL / GPU
+    document.querySelectorAll(".admin-tab")
+        .forEach(tab => {
+
+            tab.addEventListener("click", () => {
+
+                packageMode = tab.dataset.mode;
+
+                document.querySelectorAll(".admin-tab")
+                    .forEach(button => {
+
+                        button.classList.remove("active");
+
+                    });
+
+                tab.classList.add("active");
+
+                document.getElementById(
+                    "universalPackages"
+                ).hidden = packageMode !== "universal";
+
+                document.getElementById(
+                    "gpuPackages"
+                ).hidden = packageMode !== "gpu";
+
+            });
+
+        });
+
+    // GUARDAR JOGO NO LOCALSTORAGE
+    function saveCustomGame(game) {
+
+        let games = [];
+
+        try {
+
+            games = JSON.parse(
+                localStorage.getItem(STORAGE_KEY) || "[]"
+            );
+
+            if (!Array.isArray(games)) {
+                games = [];
+            }
+
+        } catch (error) {
+
+            games = [];
+
+        }
+
+        games = games.filter(item => item.id !== game.id);
+
+        games.push(game);
+
+        localStorage.setItem(
+            STORAGE_KEY,
+            JSON.stringify(games)
+        );
+
+        return games.length;
+
+    }
+
+    // GERAR JSON
+    function formatGameJSON(game) {
+
+        return JSON.stringify(game, null, 4) + ",";
+
+    }
+
+    // GERAR JOGO
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+        if (!form.reportValidity()) return;
+
+        const title = getValue("title");
+
+        const ratingInput = getValue("rating");
+
+        const rating = ratingInput === ""
+            ? 4.9
+            : Number(ratingInput);
+
+        if (
+            !Number.isFinite(rating) ||
+            rating < 0 ||
+            rating > 5
+        ) {
+
+            showMessage("O rating deve estar entre 0 e 5.");
+            return;
+
+        }
+
+        // CRIAR OBJETO PRINCIPAL
+        const game = {
+
+            id: generateId(title),
+
+            title: title,
+
+            category: getValue("category"),
+
+            size: getValue("size"),
+
+            rating: rating,
+
+            featured: document.getElementById(
+                "featured"
+            ).checked,
+
+            icon: getValue("icon"),
+
+            banner: getValue("banner"),
+
+            description: getValue("description")
+
+        };
+
+        // SHORTLINK OPCIONAL
+        const shortlink = getValue("shortlink");
+
+        if (shortlink) {
+
+            game.shortlink = shortlink;
+
+        }
+
+        // PACOTES
+        if (packageMode === "universal") {
+
+            const universal = getUniversalPackages();
+
+            if (Object.keys(universal).length > 0) {
+
+                game.universalPackages = universal;
+
+            }
+
+        } else {
+
+            const gpu = getGpuPackages();
+
+            if (Object.keys(gpu).length > 0) {
+
+                game.gpuPackages = gpu;
+
+            }
+
+        }
+
+        // EXTRAS
+        const extras = getExtras();
+
+        if (extras.length > 0) {
+
+            game.extras = extras;
+
+        }
+
+        // URL DE DESTINO
+        const destination =
+            DOWNLOAD_BASE +
+            "?id=" +
+            encodeURIComponent(game.id);
+
+        // GERAR CÓDIGO
+        const jsonCode = formatGameJSON(game);
+
+        // MOSTRAR RESULTADO
+        document.getElementById(
+            "destinationUrl"
+        ).value = destination;
+
+        document.getElementById(
+            "jsonOutput"
+        ).value = jsonCode;
+
+        // GUARDAR PREVIEW
+        try {
+
+            const total = saveCustomGame(game);
+
+            document.getElementById(
+                "previewStatus"
+            ).textContent =
+                total + " jogo(s) guardado(s) no preview local.";
+
+        } catch (error) {
+
+            showMessage(
+                "JSON gerado, mas não foi possível guardar no navegador."
+            );
+
+        }
+
+        result.style.display = "block";
+
+        showMessage(
+            "Jogo gerado com sucesso! ID: " + game.id
+        );
+
+        result.scrollIntoView({
+            behavior: "smooth",
+            block: "start"
+        });
+
+    });
+
+    // FUNÇÃO DE CÓPIA
+    async function copyText(text, button, successText) {
+
+        if (!text) {
+
+            showMessage("Não existe conteúdo para copiar.");
+            return;
+
+        }
+
+        try {
+
+            if (navigator.clipboard && window.isSecureContext) {
+
+                await navigator.clipboard.writeText(text);
+
+            } else {
+
+                const temporary =
+                    document.createElement("textarea");
+
+                temporary.value = text;
+
+                temporary.style.position = "fixed";
+                temporary.style.opacity = "0";
+
+                document.body.appendChild(temporary);
+
+                temporary.select();
+
+                const copied = document.execCommand("copy");
+
+                temporary.remove();
+
+                if (!copied) {
+                    throw new Error("Copy failed");
+                }
+
+            }
+
+            const originalText = button.textContent;
+
+            button.textContent = successText;
+
+            setTimeout(() => {
+
+                button.textContent = originalText;
+
+            }, 2000);
+
+        } catch (error) {
+
+            showMessage(
+                "Não foi possível copiar. Seleciona o texto manualmente."
+            );
+
+        }
+
+    }
+
+    // COPIAR URL
+    document.getElementById("copyDestinationBtn")
+        .addEventListener("click", function() {
+
+            copyText(
+                document.getElementById("destinationUrl").value,
+                this,
+                "URL Copiada!"
+            );
+
+        });
+
+    // COPIAR JSON
+    document.getElementById("copyJsonBtn")
+        .addEventListener("click", function() {
+
+            copyText(
+                document.getElementById("jsonOutput").value,
+                this,
+                "Código Copiado!"
+            );
+
+        });
+
+    // VER JOGOS GUARDADOS
+    document.getElementById("viewPreviewBtn")
+        .addEventListener("click", () => {
+
+            let games = [];
+
+            try {
+
+                games = JSON.parse(
+                    localStorage.getItem(STORAGE_KEY) || "[]"
+                );
+
+                if (!Array.isArray(games)) games = [];
+
+            } catch (error) {
+
+                games = [];
+
+            }
+
+            if (games.length === 0) {
+
+                showMessage(
+                    "Ainda não existem jogos personalizados guardados."
+                );
+
+                return;
+
+            }
+
+            const list = games.map(game => {
+
+                return game.title + " — " + game.id;
+
+            }).join("\n");
+
+            alert("JOGOS GUARDADOS:\n\n" + list);
+
+        });
+
+    // LIMPAR PREVIEW
+    document.getElementById("clearPreviewBtn")
+        .addEventListener("click", () => {
+
+            const confirmed = confirm(
+                "Tens a certeza que queres apagar todos os jogos personalizados deste navegador?"
+            );
+
+            if (!confirmed) return;
+
+            localStorage.removeItem(STORAGE_KEY);
+
+            document.getElementById(
+                "previewStatus"
+            ).textContent =
+                "Nenhum jogo personalizado guardado.";
+
+            showMessage("Preview local limpo com sucesso.");
+
+        });
+
+    // RESET
+    form.addEventListener("reset", () => {
+
+        setTimeout(() => {
+
+            extrasContainer.innerHTML = "";
+
+            packageMode = "universal";
+
+            document.querySelectorAll(".admin-tab")
+                .forEach(tab => {
+
+                    tab.classList.toggle(
+                        "active",
+                        tab.dataset.mode === "universal"
+                    );
+
+                });
+
+            document.getElementById(
+                "universalPackages"
+            ).hidden = false;
+
+            document.getElementById(
+                "gpuPackages"
+            ).hidden = true;
+
+            document.getElementById(
+                "rating"
+            ).value = "4.9";
+
+            result.style.display = "none";
+
+            message.style.display = "none";
+
+        }, 0);
+
+    });
+
+    // INICIALIZAR ESTADO
+    document.getElementById(
+        "universalPackages"
+    ).hidden = false;
+
+    document.getElementById(
+        "gpuPackages"
+    ).hidden = true;
+
+    // CONTAR JOGOS GUARDADOS
+    try {
+
+        const saved = JSON.parse(
+            localStorage.getItem(STORAGE_KEY) || "[]"
+        );
+
+        document.getElementById(
+            "previewStatus"
+        ).textContent =
+            (Array.isArray(saved) ? saved.length : 0) +
+            " jogo(s) guardado(s) no preview local.";
+
+    } catch (error) {
+
+        document.getElementById(
+            "previewStatus"
+        ).textContent =
+            "Nenhum jogo personalizado guardado.";
+
+    }
+
+})();
+</script>
+
+</body>
+</html>
