@@ -254,21 +254,64 @@
     animation: dlProgress 4.5s infinite ease-in-out;
 }
 
-/* VÍDEO TUTORIAL OBB DENTRO DO SITE */
+/* CARTÃO TUTORIAL EM VÍDEO (ESTILO THUMBNAIL + VER NO YOUTUBE) */
 
-.video-tutorial-wrap {
-    margin-top: 10px;
-    border-radius: 12px;
-    overflow: hidden;
-    border: 1px solid var(--border-color);
-    background: #000000;
-}
-
-.video-tutorial-wrap video {
+.yt-thumb-card {
+    position: relative;
     display: block;
     width: 100%;
-    max-height: 400px;
-    background: #000000;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: #0f131a;
+    text-decoration: none;
+    aspect-ratio: 16 / 9;
+}
+
+.yt-thumb-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.yt-play-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 66px;
+    height: 46px;
+    border-radius: 12px;
+    background: rgba(239, 68, 68, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.yt-play-center::after {
+    content: "";
+    margin-left: 4px;
+    border-style: solid;
+    border-width: 10px 0 10px 18px;
+    border-color: transparent transparent transparent #ffffff;
+}
+
+.yt-watch-badge {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 8px;
+    background: rgba(15, 23, 42, 0.9);
+    color: #ffffff;
+    font-size: .74rem;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.16);
 }
 
 .direct-message {
@@ -666,14 +709,16 @@ body {
         </a>
     </section>
 
-    <section class="direct-card" id="obbCopyVideoSection" hidden>
-        <h3>Vídeo tutorial: como baixar o OBB copiando o link</h3>
-        <p class="direct-hint">
-            Assiste ao vídeo directamente aqui no site a mostrar como copiar o link do OBB e colar no navegador.
-        </p>
-        <div class="video-tutorial-wrap">
-            <video id="obbCopyVideoPlayer" controls playsinline preload="metadata"></video>
-        </div>
+    <section class="direct-card" id="ytTutorialCard" hidden>
+        <h3>Tutorial em vídeo</h3>
+        <a id="ytTutorialLink"
+           class="yt-thumb-card"
+           target="_blank"
+           rel="noopener noreferrer">
+            <img id="ytTutorialThumb" src="" alt="Tutorial em vídeo no YouTube">
+            <span class="yt-play-center" aria-hidden="true"></span>
+            <span class="yt-watch-badge">▶ Ver no YouTube</span>
+        </a>
     </section>
 
     <a href="index.html" class="direct-back">
@@ -1276,23 +1321,37 @@ function googleTranslateElementInit() {
 }
 </script>
 
-<!-- VÍDEO TUTORIAL: COMO BAIXAR O OBB COPIANDO O LINK (EXIBIDO NO SITE, ANTES DE </body>) -->
+<!-- LINK DO VÍDEO DO YOUTUBE (COLAR AQUI ANTES DE </body>) -->
 <script>
 (function () {
     "use strict";
 
-    // Coloca aqui o ficheiro/URL directo do vídeo de como baixar o OBB copiando o link (ex.: "como-baixar-obb.mp4")
-    const OBB_COPY_TUTORIAL_VIDEO_URL = "";
+    // Cole aqui o link do vídeo do YouTube:
+    const YOUTUBE_TUTORIAL_URL = "";
 
-    const section = document.getElementById("obbCopyVideoSection");
-    const player = document.getElementById("obbCopyVideoPlayer");
+    const card = document.getElementById("ytTutorialCard");
+    const link = document.getElementById("ytTutorialLink");
+    const thumb = document.getElementById("ytTutorialThumb");
 
-    if (!section || !player || !OBB_COPY_TUTORIAL_VIDEO_URL.trim()) {
+    if (!card || !link || !thumb || !YOUTUBE_TUTORIAL_URL.trim()) {
         return;
     }
 
-    player.src = OBB_COPY_TUTORIAL_VIDEO_URL.trim();
-    section.hidden = false;
+    const rawUrl = YOUTUBE_TUTORIAL_URL.trim();
+    const match = rawUrl.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+    const videoId = match ? match[1] : "";
+
+    if (!videoId) {
+        return;
+    }
+
+    link.href = rawUrl;
+    thumb.src = "https://i.ytimg.com/vi/" + videoId + "/hqdefault.jpg";
+    thumb.onerror = function () {
+        thumb.src = "https://i.ytimg.com/vi/" + videoId + "/mqdefault.jpg";
+    };
+
+    card.hidden = false;
 })();
 </script>
 
