@@ -396,6 +396,7 @@ window.ARENA_GAMES = [
         "obb": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z"
     }
 },
+
 {
     "id": "gta-4-mobile-1388",
     "title": "GTA 4 Mobile",
@@ -405,7 +406,7 @@ window.ARENA_GAMES = [
     "featured": true,
     "icon": "https://apkvision.org/wp-content/uploads/2019/05/grand_theft_auto_4-square-140x140.png",
     "banner": "https://img.apkvision.org/gta-4-mobile/gta-4-mobile-4.webp",
-    "description": "Update Summary – New Features and Fixes\n\n- Added experimental support for ARM Mali GPUs using the system's Vulkan driver.\n- Fixed black screen issues on Mali GPUs.\n- Restored proper 720p resolution support, improving performance.\n- Fixed audio stuttering by switching to Android's normal audio mode.\n- Fixed pause menu map icons on screens wider than 16:9.\n- Improved Turnip driver compatibility with Android 10.\n- Improved vehicle damage visuals.\n- Fixed several crashes, especially on older devices.\n- Fixed in-game Display settings being overridden by \"args.txt\".\n- Added Sustained Performance Mode, Thermal Guard and Safe Mode.\n- Improved CPU thread management, texture handling and overall performance.\n\nKnown Issues\n\n- Heavy scenes remain CPU-intensive, reaching around 28–31 FPS on Snapdragon 865.\n- Mali GPUs may experience low performance in the city.\n- Audio stuttering may still occur on Mali devices.\n\nImportant: Mali GPU support is highly experimental. Performance, graphics and stability are not guaranteed.\n\nInstallation: Install over the previous version. Your save data will be preserved.",
+    "description": "Update Summary – New Features and Fixes\n\n- Added experimental support for ARM Mali GPUs using the system's Vulkan driver.\n- Fixed black screen issues on Mali GPUs.\n- Restored proper 720p resolution support, improving performance.\n- Fixed audio stuttering by switching to Android's normal audio mode.\n- Fixed pause menu map icons on screens wider than 16:9.\n- Improved Turnip driver compatibility with Android 10.\n- Improved vehicle damage visuals.\n- Fixed several crashes, especially on older devices.\n- Fixed in-game Display settings being overridden by args.txt.\n- Added Sustained Performance Mode, Thermal Guard and Safe Mode.\n- Improved CPU thread management, texture handling and overall performance.\n\nKnown Issues\n\n- Heavy scenes remain CPU-intensive, reaching around 28–31 FPS on Snapdragon 865.\n- Mali GPUs may experience low performance in the city.\n- Audio stuttering may still occur on Mali devices.\n\nImportant: Mali GPU support is highly experimental. Performance, graphics and stability are not guaranteed.\n\nInstallation: Install over the previous version. Your save data will be preserved.",
     "downloadConfig": {
         "provider": "shrinkme",
         "shortlink": "https://shrinki.cc/GTA4Mobile",
@@ -413,7 +414,9 @@ window.ARENA_GAMES = [
     },
     "shortlink": "https://shrinki.cc/GTA4Mobile",
     "universalPackages": {
-    "apk": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
-    "obb": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip"
+        "apk": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
+        "obb": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip"
+    }
 }
+
 ];
