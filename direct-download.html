@@ -182,7 +182,7 @@
     border-color: var(--play-green);
 }
 
-/* AVISO E GUIA VISUAL SVG PARA OBB */
+/* AVISO E GUIA ANIMADO SVG ESTILO CHROME */
 
 .obb-guide-box {
     margin-top: 14px;
@@ -214,13 +214,67 @@
     overflow: hidden;
     border-radius: 12px;
     border: 1px solid var(--border-color);
-    background: #0f131a;
+    background: #0d1117;
 }
 
 .obb-guide-svg-wrap svg {
     display: block;
     width: 100%;
     height: auto;
+}
+
+@keyframes tapPulse {
+    0%, 100% { transform: scale(1); opacity: 0.9; }
+    20% { transform: scale(0.92); opacity: 1; }
+    40% { transform: scale(1); opacity: 0.9; }
+}
+
+@keyframes pasteBlink {
+    0%, 25% { opacity: 0.25; }
+    35%, 85% { opacity: 1; }
+    100% { opacity: 0.25; }
+}
+
+@keyframes dlProgress {
+    0%, 30% { width: 14px; }
+    85%, 100% { width: 118px; }
+}
+
+.svg-tap-btn {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: tapPulse 4.5s infinite ease-in-out;
+}
+
+.svg-pasted-url {
+    animation: pasteBlink 4.5s infinite ease-in-out;
+}
+
+.svg-dl-bar {
+    animation: dlProgress 4.5s infinite ease-in-out;
+}
+
+/* VÍDEO TUTORIAL */
+
+.video-tutorial-wrap {
+    margin-top: 10px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: #000000;
+}
+
+.video-tutorial-wrap video,
+.video-tutorial-wrap iframe {
+    display: block;
+    width: 100%;
+    max-height: 390px;
+    border: 0;
+}
+
+.video-tutorial-wrap iframe {
+    aspect-ratio: 16 / 9;
+    max-height: none;
 }
 
 .direct-message {
@@ -534,63 +588,67 @@ body {
                 <span>Aviso importante sobre o ficheiro OBB / Dados</span>
             </div>
             <p class="obb-guide-text">
-                O servidor bloqueia o clique directo em ficheiros OBB / ZIP / 7Z. Toca em <strong>Copiar link</strong>, abre uma nova aba no <strong>Chrome</strong> e cola o link na barra de endereço para iniciar o download.
+                O clique directo em ficheiros OBB / ZIP / 7Z pode redirecionar para a página inicial. Toca em <strong>Copiar link</strong>, abre o <strong>Google Chrome</strong> e cola na barra de endereço para baixar.
             </p>
-            <div class="obb-guide-svg-wrap" aria-label="Instruções visuais para copiar e colar o link no navegador">
-                <svg viewBox="0 0 680 185" xmlns="http://www.w3.org/2000/svg">
-                    <rect width="680" height="185" rx="12" fill="#111622"/>
+            <div class="obb-guide-svg-wrap" aria-label="Simulação animada estilo Google Chrome para baixar o ficheiro OBB">
+                <svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="680" height="190" rx="12" fill="#0d1117"/>
 
-                    <!-- PASSO 1 -->
-                    <rect x="16" y="18" width="200" height="149" rx="10" fill="#182030" stroke="#2c374f"/>
-                    <circle cx="38" cy="40" r="12" fill="#f59e0b"/>
-                    <text x="38" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">1</text>
-                    <text x="58" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Copia o link OBB</text>
+                    <!-- PASSO 1: COPIAR LINK -->
+                    <rect x="14" y="16" width="204" height="158" rx="10" fill="#161b22" stroke="#30363d"/>
+                    <text x="26" y="36" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f59e0b">1. COPIAR LINK</text>
 
-                    <rect x="32" y="64" width="168" height="44" rx="8" fill="#111622" stroke="#334155"/>
-                    <text x="44" y="84" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#e2e8f0">OBB</text>
-                    <text x="44" y="98" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">Copiar e colar no Chrome</text>
-                    <rect x="122" y="73" width="70" height="24" rx="12" fill="#f59e0b"/>
-                    <text x="157" y="88" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#111827" text-anchor="middle">Copiar link</text>
+                    <rect x="24" y="48" width="184" height="62" rx="8" fill="#0d1117" stroke="#21262d"/>
+                    <text x="34" y="68" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#e6edf3">PACOTE OBB</text>
+                    <text x="34" y="83" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">arquivo-jogo.zip</text>
 
-                    <text x="116" y="134" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">Toca no botão</text>
-                    <text x="116" y="149" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">"Copiar link"</text>
+                    <g class="svg-tap-btn">
+                        <rect x="126" y="64" width="72" height="24" rx="12" fill="#f59e0b"/>
+                        <text x="162" y="80" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0d1117" text-anchor="middle">Copiar link</text>
+                    </g>
+
+                    <text x="116" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Toque em "Copiar link"</text>
+                    <text x="116" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">para guardar o URL</text>
 
                     <!-- SETA 1 -> 2 -->
-                    <path d="M222 92 H236 M231 87 L237 92 L231 97" stroke="#00c88c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M223 95 H235 M231 90 L236 95 L231 100" stroke="#3fb950" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
-                    <!-- PASSO 2 -->
-                    <rect x="240" y="18" width="200" height="149" rx="10" fill="#182030" stroke="#2c374f"/>
-                    <circle cx="262" cy="40" r="12" fill="#00c88c"/>
-                    <text x="262" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#06281e" text-anchor="middle">2</text>
-                    <text x="282" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Cola no navegador</text>
+                    <!-- PASSO 2: JANELA ESTILO CHROME -->
+                    <rect x="238" y="16" width="204" height="158" rx="10" fill="#161b22" stroke="#30363d"/>
+                    <text x="250" y="36" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#58a6ff">2. COLAR NO CHROME</text>
 
-                    <rect x="256" y="64" width="168" height="44" rx="8" fill="#111622" stroke="#334155"/>
-                    <rect x="264" y="73" width="114" height="24" rx="12" fill="#1e293b" stroke="#475569"/>
-                    <text x="274" y="88" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">dl.apkvision.net/...</text>
-                    <rect x="383" y="73" width="34" height="24" rx="12" fill="#00c88c"/>
-                    <text x="400" y="88" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#06281e" text-anchor="middle">Colar</text>
+                    <!-- Barra superior estilo Chrome -->
+                    <rect x="248" y="46" width="184" height="64" rx="8" fill="#202124" stroke="#3c4043"/>
+                    <circle cx="260" cy="57" r="4.5" fill="#ea4335"/>
+                    <circle cx="272" cy="57" r="4.5" fill="#fbbc05"/>
+                    <circle cx="284" cy="57" r="4.5" fill="#34a853"/>
+                    <text x="422" y="60" font-family="Arial, sans-serif" font-size="9" fill="#9aa0a6" text-anchor="end">Chrome</text>
 
-                    <text x="340" y="134" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">Abre uma nova aba</text>
-                    <text x="340" y="149" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">e cola na barra de URL</text>
+                    <!-- Omnibox / Barra de endereço -->
+                    <rect x="256" y="68" width="168" height="24" rx="12" fill="#303134" stroke="#5f6368"/>
+                    <text x="268" y="83" font-family="Arial, sans-serif" font-size="8.5" fill="#e8eaed" class="svg-pasted-url">https://exemplo.com/arquivo-obb.zip</text>
+
+                    <text x="340" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Cole na barra de endereço</text>
+                    <text x="340" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">e toque em Ir / Enter</text>
 
                     <!-- SETA 2 -> 3 -->
-                    <path d="M446 92 H460 M455 87 L461 92 L455 97" stroke="#00c88c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M447 95 H459 M455 90 L460 95 L455 100" stroke="#3fb950" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
 
-                    <!-- PASSO 3 -->
-                    <rect x="464" y="18" width="200" height="149" rx="10" fill="#182030" stroke="#2c374f"/>
-                    <circle cx="486" cy="40" r="12" fill="#00c88c"/>
-                    <text x="486" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#06281e" text-anchor="middle">3</text>
-                    <text x="506" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Download inicia</text>
+                    <!-- PASSO 3: DOWNLOAD INICIA -->
+                    <rect x="462" y="16" width="204" height="158" rx="10" fill="#161b22" stroke="#30363d"/>
+                    <text x="474" y="36" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#3fb950">3. DOWNLOAD INICIA</text>
 
-                    <rect x="480" y="64" width="168" height="44" rx="8" fill="#111622" stroke="#00c88c"/>
-                    <circle cx="502" cy="86" r="11" fill="rgba(0,200,140,0.2)"/>
-                    <path d="M502 80 V90 M498 86 L502 90 L506 86" stroke="#00c88c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-                    <text x="520" y="83" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">Ficheiro OBB (.7z / .zip)</text>
-                    <rect x="520" y="90" width="112" height="5" rx="2.5" fill="#1e293b"/>
-                    <rect x="520" y="90" width="76" height="5" rx="2.5" fill="#00c88c"/>
+                    <rect x="472" y="48" width="184" height="62" rx="8" fill="#0d1117" stroke="#238636"/>
+                    <circle cx="490" cy="70" r="10" fill="rgba(63,185,80,0.18)"/>
+                    <path d="M490 65 V74 M486 70 L490 74 L494 70" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="506" y="69" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#e6edf3">Baixando ficheiro...</text>
+                    <text x="506" y="82" font-family="Arial, sans-serif" font-size="8.5" fill="#8b949e">arquivo-obb.zip</text>
 
-                    <text x="564" y="134" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">Confirma "Ir" no teclado</text>
-                    <text x="564" y="149" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">para baixar o OBB</text>
+                    <rect x="484" y="92" width="118" height="6" rx="3" fill="#21262d"/>
+                    <rect x="484" y="92" width="14" height="6" rx="3" fill="#3fb950" class="svg-dl-bar"/>
+
+                    <text x="564" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">O navegador inicia o</text>
+                    <text x="564" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">download normalmente</text>
                 </svg>
             </div>
         </div>
@@ -614,6 +672,14 @@ body {
            rel="noopener noreferrer">
             Ver tutorial
         </a>
+    </section>
+
+    <section class="direct-card" id="obbVideoSection" hidden>
+        <h3>Vídeo tutorial: como baixar o OBB</h3>
+        <p class="direct-hint">
+            Vê como copiar o link e baixar o ficheiro OBB no navegador.
+        </p>
+        <div id="obbVideoContainer" class="video-tutorial-wrap"></div>
     </section>
 
     <a href="index.html" class="direct-back">
@@ -720,11 +786,11 @@ body {
         }
     }
 
-    function isApkvisionObbOrArchive(key, url) {
+    function isObbOrArchiveKey(key, url) {
         const lowerKey = key.toLowerCase();
         const isNonApkKey = ["obb", "data", "zip", "iso", "rar", "sevenz", "7z"].includes(lowerKey);
-        const isApkvisionUrl = /apkvision\.(net|org)/i.test(url) && !/\.apk(\?|$)/i.test(url);
-        return isNonApkKey && isApkvisionUrl;
+        const isApkFile = /\.apk(\?|$)/i.test(url);
+        return isNonApkKey && !isApkFile;
     }
 
     async function copyUrlToClipboard(text, button) {
@@ -852,7 +918,7 @@ body {
         };
 
         let total = 0;
-        let hasCopyOnlyObb = false;
+        let hasObbOrArchive = false;
 
         Object.entries(packages).forEach(([key, value]) => {
             if (typeof value !== "string" || !value.trim()) return;
@@ -860,8 +926,8 @@ body {
             const url = validUrl(value);
             if (!url) return;
 
-            const copyOnly = isApkvisionObbOrArchive(key, url);
-            if (copyOnly) hasCopyOnlyObb = true;
+            const copyOnly = isObbOrArchiveKey(key, url);
+            if (copyOnly) hasObbOrArchive = true;
 
             const item = document.createElement("div");
             item.className = "package-item";
@@ -875,7 +941,7 @@ body {
 
             const description = document.createElement("small");
             description.textContent = copyOnly
-                ? "Copia o link e cola no navegador (Chrome)"
+                ? "Copia o link e cola na barra do Chrome"
                 : "Ficheiro disponível";
 
             info.append(title, description);
@@ -904,7 +970,7 @@ body {
         });
 
         if (obbGuideBox) {
-            obbGuideBox.hidden = !hasCopyOnlyObb;
+            obbGuideBox.hidden = !hasObbOrArchive;
         }
 
         if (!total) {
@@ -1214,6 +1280,46 @@ function googleTranslateElementInit() {
         autoDisplay: false
     }, "google_translate_element");
 }
+</script>
+
+<!-- CONFIGURAÇÃO DO VÍDEO TUTORIAL OBB (ANTES DE </body>) -->
+<script>
+(function () {
+    "use strict";
+
+    // Coloca aqui o caminho local (ex.: "obb-tutorial.mp4") ou URL do vídeo (.mp4 / .webm / YouTube)
+    const OBB_TUTORIAL_VIDEO_URL = "";
+
+    const section = document.getElementById("obbVideoSection");
+    const container = document.getElementById("obbVideoContainer");
+
+    if (!section || !container || !OBB_TUTORIAL_VIDEO_URL.trim()) {
+        return;
+    }
+
+    const rawUrl = OBB_TUTORIAL_VIDEO_URL.trim();
+    const ytMatch = rawUrl.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+
+    container.replaceChildren();
+
+    if (ytMatch && ytMatch[1]) {
+        const iframe = document.createElement("iframe");
+        iframe.src = "https://www.youtube.com/embed/" + ytMatch[1];
+        iframe.title = "Tutorial de download do OBB";
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
+        iframe.allowFullscreen = true;
+        container.appendChild(iframe);
+    } else {
+        const video = document.createElement("video");
+        video.src = rawUrl;
+        video.controls = true;
+        video.playsInline = true;
+        video.preload = "metadata";
+        container.appendChild(video);
+    }
+
+    section.hidden = false;
+})();
 </script>
 
 </body>
