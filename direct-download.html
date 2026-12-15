@@ -140,6 +140,7 @@
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    gap: 6px;
     padding: 9px 15px;
     border-radius: var(--radius-pill);
     background: var(--play-green-soft);
@@ -148,6 +149,9 @@
     font-weight: 700;
     text-decoration: none;
     white-space: nowrap;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
     transition: .2s;
 }
 
@@ -159,6 +163,64 @@
 
 .package-download:active {
     transform: scale(.96);
+}
+
+.package-download.copy-mode {
+    background: rgba(245, 158, 11, 0.16);
+    color: #f59e0b;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.package-download.copy-mode:hover {
+    background: #f59e0b;
+    color: #111827;
+}
+
+.package-download.copy-mode.copied {
+    background: var(--play-green);
+    color: #ffffff;
+    border-color: var(--play-green);
+}
+
+/* AVISO E GUIA VISUAL SVG PARA OBB */
+
+.obb-guide-box {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+.obb-guide-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #f59e0b;
+    font-size: .82rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.obb-guide-text {
+    color: var(--text-secondary);
+    font-size: .75rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.obb-guide-svg-wrap {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: #0f131a;
+}
+
+.obb-guide-svg-wrap svg {
+    display: block;
+    width: 100%;
+    height: auto;
 }
 
 .direct-message {
@@ -461,6 +523,77 @@ body {
         <div id="packageList" class="package-list">
             <p class="direct-hint">A carregar pacotes...</p>
         </div>
+
+        <div id="obbGuideBox" class="obb-guide-box" hidden>
+            <div class="obb-guide-header">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <span>Aviso importante sobre o ficheiro OBB / Dados</span>
+            </div>
+            <p class="obb-guide-text">
+                O servidor bloqueia o clique directo em ficheiros OBB / ZIP / 7Z. Toca em <strong>Copiar link</strong>, abre uma nova aba no <strong>Chrome</strong> e cola o link na barra de endereço para iniciar o download.
+            </p>
+            <div class="obb-guide-svg-wrap" aria-label="Instruções visuais para copiar e colar o link no navegador">
+                <svg viewBox="0 0 680 185" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="680" height="185" rx="12" fill="#111622"/>
+
+                    <!-- PASSO 1 -->
+                    <rect x="16" y="18" width="200" height="149" rx="10" fill="#182030" stroke="#2c374f"/>
+                    <circle cx="38" cy="40" r="12" fill="#f59e0b"/>
+                    <text x="38" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#111827" text-anchor="middle">1</text>
+                    <text x="58" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Copia o link OBB</text>
+
+                    <rect x="32" y="64" width="168" height="44" rx="8" fill="#111622" stroke="#334155"/>
+                    <text x="44" y="84" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#e2e8f0">OBB</text>
+                    <text x="44" y="98" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">Copiar e colar no Chrome</text>
+                    <rect x="122" y="73" width="70" height="24" rx="12" fill="#f59e0b"/>
+                    <text x="157" y="88" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#111827" text-anchor="middle">Copiar link</text>
+
+                    <text x="116" y="134" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">Toca no botão</text>
+                    <text x="116" y="149" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#fbbf24" text-anchor="middle">"Copiar link"</text>
+
+                    <!-- SETA 1 -> 2 -->
+                    <path d="M222 92 H236 M231 87 L237 92 L231 97" stroke="#00c88c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- PASSO 2 -->
+                    <rect x="240" y="18" width="200" height="149" rx="10" fill="#182030" stroke="#2c374f"/>
+                    <circle cx="262" cy="40" r="12" fill="#00c88c"/>
+                    <text x="262" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#06281e" text-anchor="middle">2</text>
+                    <text x="282" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Cola no navegador</text>
+
+                    <rect x="256" y="64" width="168" height="44" rx="8" fill="#111622" stroke="#334155"/>
+                    <rect x="264" y="73" width="114" height="24" rx="12" fill="#1e293b" stroke="#475569"/>
+                    <text x="274" y="88" font-family="Arial, sans-serif" font-size="9" fill="#94a3b8">dl.apkvision.net/...</text>
+                    <rect x="383" y="73" width="34" height="24" rx="12" fill="#00c88c"/>
+                    <text x="400" y="88" font-family="Arial, sans-serif" font-size="9" font-weight="700" fill="#06281e" text-anchor="middle">Colar</text>
+
+                    <text x="340" y="134" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">Abre uma nova aba</text>
+                    <text x="340" y="149" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">e cola na barra de URL</text>
+
+                    <!-- SETA 2 -> 3 -->
+                    <path d="M446 92 H460 M455 87 L461 92 L455 97" stroke="#00c88c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- PASSO 3 -->
+                    <rect x="464" y="18" width="200" height="149" rx="10" fill="#182030" stroke="#2c374f"/>
+                    <circle cx="486" cy="40" r="12" fill="#00c88c"/>
+                    <text x="486" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#06281e" text-anchor="middle">3</text>
+                    <text x="506" y="44" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#f8fafc">Download inicia</text>
+
+                    <rect x="480" y="64" width="168" height="44" rx="8" fill="#111622" stroke="#00c88c"/>
+                    <circle cx="502" cy="86" r="11" fill="rgba(0,200,140,0.2)"/>
+                    <path d="M502 80 V90 M498 86 L502 90 L506 86" stroke="#00c88c" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="520" y="83" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#f8fafc">Ficheiro OBB (.7z / .zip)</text>
+                    <rect x="520" y="90" width="112" height="5" rx="2.5" fill="#1e293b"/>
+                    <rect x="520" y="90" width="76" height="5" rx="2.5" fill="#00c88c"/>
+
+                    <text x="564" y="134" font-family="Arial, sans-serif" font-size="10.5" fill="#cbd5e1" text-anchor="middle">Confirma "Ir" no teclado</text>
+                    <text x="564" y="149" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#34d399" text-anchor="middle">para baixar o OBB</text>
+                </svg>
+            </div>
+        </div>
     </section>
 
     <section class="direct-card" id="extrasCard" hidden>
@@ -573,6 +706,7 @@ body {
 
     const packageList = document.getElementById("packageList");
     const gpuSelect = document.getElementById("gpuSelect");
+    const obbGuideBox = document.getElementById("obbGuideBox");
 
     function validUrl(value) {
         try {
@@ -586,36 +720,41 @@ body {
         }
     }
 
-    function openWithoutReferer(url) {
-        const tempLink = document.createElement("a");
-        tempLink.href = url;
-        tempLink.target = "_blank";
-        tempLink.rel = "noreferrer noopener";
-        tempLink.referrerPolicy = "no-referrer";
-        document.body.appendChild(tempLink);
-        tempLink.click();
-        tempLink.remove();
+    function isApkvisionObbOrArchive(key, url) {
+        const lowerKey = key.toLowerCase();
+        const isNonApkKey = ["obb", "data", "zip", "iso", "rar", "sevenz", "7z"].includes(lowerKey);
+        const isApkvisionUrl = /apkvision\.(net|org)/i.test(url) && !/\.apk(\?|$)/i.test(url);
+        return isNonApkKey && isApkvisionUrl;
     }
 
-    function configureDownloadLink(link, url) {
-        link.href = url;
-        link.target = "_blank";
-        link.rel = "noreferrer noopener";
-        link.referrerPolicy = "no-referrer";
-        link.addEventListener("click", event => {
-            if (
-                event.defaultPrevented ||
-                event.button !== 0 ||
-                event.metaKey ||
-                event.ctrlKey ||
-                event.shiftKey ||
-                event.altKey
-            ) {
-                return;
+    async function copyUrlToClipboard(text, button) {
+        try {
+            if (navigator.clipboard && window.isSecureContext) {
+                await navigator.clipboard.writeText(text);
+            } else {
+                const temp = document.createElement("textarea");
+                temp.value = text;
+                temp.style.position = "fixed";
+                temp.style.opacity = "0";
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand("copy");
+                temp.remove();
             }
-            event.preventDefault();
-            openWithoutReferer(url);
-        });
+
+            button.classList.add("copied");
+            button.textContent = "Link Copiado!";
+
+            setTimeout(() => {
+                button.classList.remove("copied");
+                button.textContent = "Copiar link";
+            }, 2400);
+        } catch {
+            button.textContent = "Erro ao copiar";
+            setTimeout(() => {
+                button.textContent = "Copiar link";
+            }, 2200);
+        }
     }
 
     function showMessage(message) {
@@ -626,6 +765,7 @@ body {
         element.textContent = message;
 
         packageList.appendChild(element);
+        if (obbGuideBox) obbGuideBox.hidden = true;
     }
 
     if (!gameId || !game) {
@@ -712,12 +852,16 @@ body {
         };
 
         let total = 0;
+        let hasCopyOnlyObb = false;
 
         Object.entries(packages).forEach(([key, value]) => {
             if (typeof value !== "string" || !value.trim()) return;
 
             const url = validUrl(value);
             if (!url) return;
+
+            const copyOnly = isApkvisionObbOrArchive(key, url);
+            if (copyOnly) hasCopyOnlyObb = true;
 
             const item = document.createElement("div");
             item.className = "package-item";
@@ -730,20 +874,38 @@ body {
                 key.toUpperCase();
 
             const description = document.createElement("small");
-            description.textContent = "Ficheiro disponível";
+            description.textContent = copyOnly
+                ? "Copia o link e cola no navegador (Chrome)"
+                : "Ficheiro disponível";
 
             info.append(title, description);
 
-            const link = document.createElement("a");
-            link.className = "package-download";
-            configureDownloadLink(link, url);
-            link.textContent = "Descarregar";
+            if (copyOnly) {
+                const copyBtn = document.createElement("button");
+                copyBtn.type = "button";
+                copyBtn.className = "package-download copy-mode";
+                copyBtn.textContent = "Copiar link";
+                copyBtn.addEventListener("click", () => {
+                    copyUrlToClipboard(url, copyBtn);
+                });
+                item.append(info, copyBtn);
+            } else {
+                const link = document.createElement("a");
+                link.className = "package-download";
+                link.href = url;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = "Descarregar";
+                item.append(info, link);
+            }
 
-            item.append(info, link);
             packageList.appendChild(item);
-
             total++;
         });
+
+        if (obbGuideBox) {
+            obbGuideBox.hidden = !hasCopyOnlyObb;
+        }
 
         if (!total) {
             showMessage(
@@ -780,7 +942,9 @@ body {
 
             const link = document.createElement("a");
             link.className = "package-download";
-            configureDownloadLink(link, url);
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
             link.textContent = "Descarregar";
 
             item.append(title, link);
