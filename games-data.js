@@ -414,7 +414,7 @@ window.ARENA_GAMES = [
     "shortlink": "https://shrinki.cc/GTA4Mobile",
     "universalPackages": {
         "apk": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
-        "obb": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip"
+        "obb": "https://dl.apkvision.org/gta-4-mobile/GTA-IV-apkvision.zip"
     }
 }
 ];
