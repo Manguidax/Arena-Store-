@@ -135,8 +135,7 @@
     margin-top: 4px;
 }
 
-.package-download,
-.direct-tutorial {
+.package-download {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -155,8 +154,7 @@
     transition: .2s;
 }
 
-.package-download:hover,
-.direct-tutorial:hover {
+.package-download:hover {
     background: var(--play-green);
     color: white;
 }
@@ -254,12 +252,13 @@
     animation: dlProgress 4.5s infinite ease-in-out;
 }
 
-/* CARTÃO TUTORIAL EM VÍDEO (ESTILO THUMBNAIL + VER NO YOUTUBE) */
+/* CARTÃO TUTORIAL EM VÍDEO DENTRO DE "PRECISAS DE AJUDA?" */
 
 .yt-thumb-card {
     position: relative;
     display: block;
     width: 100%;
+    margin-top: 10px;
     border-radius: 14px;
     overflow: hidden;
     border: 1px solid var(--border-color);
@@ -307,7 +306,7 @@
     gap: 6px;
     padding: 6px 11px;
     border-radius: 8px;
-    background: rgba(15, 23, 42, 0.9);
+    background: rgba(15, 23, 42, 0.92);
     color: #ffffff;
     font-size: .74rem;
     font-weight: 700;
@@ -322,14 +321,6 @@
     color: var(--text-secondary);
     font-size: .78rem;
     text-align: center;
-}
-
-.direct-tutorial {
-    display: flex;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 12px;
-    margin-top: 12px;
 }
 
 .direct-back {
@@ -694,23 +685,13 @@ body {
         <div id="extrasList" class="package-list"></div>
     </section>
 
-    <section class="direct-card" id="tutorialCard" hidden>
+    <section class="direct-card" id="helpVideoCard" hidden>
         <h3>Precisas de ajuda?</h3>
 
         <p class="direct-hint">
-            Assiste ao tutorial de instalação deste jogo.
+            Assiste ao tutorial em vídeo de como fazer o download e instalação.
         </p>
 
-        <a id="tutorialLink"
-           class="direct-tutorial"
-           target="_blank"
-           rel="noopener noreferrer">
-            Ver tutorial
-        </a>
-    </section>
-
-    <section class="direct-card" id="ytTutorialCard" hidden>
-        <h3>Tutorial em vídeo</h3>
         <a id="ytTutorialLink"
            class="yt-thumb-card"
            target="_blank"
@@ -1059,28 +1040,8 @@ body {
         card.hidden = container.children.length === 0;
     }
 
-    // TUTORIAL
-
-    function renderTutorial() {
-        const tutorial = game.downloadConfig?.tutorial;
-
-        const card = document.getElementById("tutorialCard");
-        const link = document.getElementById("tutorialLink");
-
-        const url = validUrl(tutorial || "");
-
-        if (!url) {
-            card.hidden = true;
-            return;
-        }
-
-        link.href = url;
-        card.hidden = false;
-    }
-
     renderPackages();
     renderExtras();
-    renderTutorial();
 
 })();
 </script>
@@ -1327,9 +1288,9 @@ function googleTranslateElementInit() {
     "use strict";
 
     // Cole aqui o link do vídeo do YouTube:
-    const YOUTUBE_TUTORIAL_URL = "";
+    const YOUTUBE_TUTORIAL_URL = "https://youtu.be/jf4brC-kQ2k?is=AdLdXUcab0BWWE42";
 
-    const card = document.getElementById("ytTutorialCard");
+    const card = document.getElementById("helpVideoCard");
     const link = document.getElementById("ytTutorialLink");
     const thumb = document.getElementById("ytTutorialThumb");
 
