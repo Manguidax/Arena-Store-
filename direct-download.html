@@ -254,7 +254,7 @@
     animation: dlProgress 4.5s infinite ease-in-out;
 }
 
-/* VÍDEO TUTORIAL SHRINKME DENTRO DO SITE */
+/* VÍDEO TUTORIAL OBB DENTRO DO SITE */
 
 .video-tutorial-wrap {
     margin-top: 10px;
@@ -666,13 +666,13 @@ body {
         </a>
     </section>
 
-    <section class="direct-card" id="shrinkmeVideoSection" hidden>
-        <h3>Vídeo tutorial: como passar pelo ShrinkMe e baixar o OBB</h3>
+    <section class="direct-card" id="obbCopyVideoSection" hidden>
+        <h3>Vídeo tutorial: como baixar o OBB copiando o link</h3>
         <p class="direct-hint">
-            Assiste ao vídeo directamente aqui no site para ver o passo a passo no ShrinkMe.
+            Assiste ao vídeo directamente aqui no site a mostrar como copiar o link do OBB e colar no navegador.
         </p>
         <div class="video-tutorial-wrap">
-            <video id="shrinkmeVideoPlayer" controls playsinline preload="metadata"></video>
+            <video id="obbCopyVideoPlayer" controls playsinline preload="metadata"></video>
         </div>
     </section>
 
@@ -1276,22 +1276,22 @@ function googleTranslateElementInit() {
 }
 </script>
 
-<!-- VÍDEO DO TUTORIAL SHRINKME (EXIBIDO NO SITE, ANTES DE </body>) -->
+<!-- VÍDEO TUTORIAL: COMO BAIXAR O OBB COPIANDO O LINK (EXIBIDO NO SITE, ANTES DE </body>) -->
 <script>
 (function () {
     "use strict";
 
-    // Coloca aqui o ficheiro/URL directo do vídeo do tutorial do ShrinkMe (ex.: "shrinkme-tutorial.mp4")
-    const SHRINKME_TUTORIAL_VIDEO_URL = "";
+    // Coloca aqui o ficheiro/URL directo do vídeo de como baixar o OBB copiando o link (ex.: "como-baixar-obb.mp4")
+    const OBB_COPY_TUTORIAL_VIDEO_URL = "";
 
-    const section = document.getElementById("shrinkmeVideoSection");
-    const player = document.getElementById("shrinkmeVideoPlayer");
+    const section = document.getElementById("obbCopyVideoSection");
+    const player = document.getElementById("obbCopyVideoPlayer");
 
-    if (!section || !player || !SHRINKME_TUTORIAL_VIDEO_URL.trim()) {
+    if (!section || !player || !OBB_COPY_TUTORIAL_VIDEO_URL.trim()) {
         return;
     }
 
-    player.src = SHRINKME_TUTORIAL_VIDEO_URL.trim();
+    player.src = OBB_COPY_TUTORIAL_VIDEO_URL.trim();
     section.hidden = false;
 })();
 </script>
