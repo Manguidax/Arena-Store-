@@ -417,6 +417,27 @@ window.ARENA_GAMES = [
         "apk": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
         "obb": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip"
     }
+},
+{
+    "id": "fifa-17-4539",
+    "title": "FIFA 17",
+    "category": "Ports",
+    "size": "6GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/fifa_17-square_1-140x140.jpg",
+    "banner": "https://img.apkvision.org/fifa-17/fifa-17-5.webp",
+    "description": "FIFA 17 is a football simulation game developed by EA Sports, introducing a range of gameplay improvements, new features, and a more immersive presentation powered by the Frostbite engine. For the first time in the series, the game features The Journey, a story-driven mode that follows the career of young footballer Alex Hunter as he strives to make his mark in the Premier League. Players can experience his rise through professional football, making decisions that influence his career both on and off the pitch. On the field, FIFA 17 delivers authentic 11-versus-11 football with improved player movement, physical interactions, ball control, and attacking mechanics, alongside redesigned set pieces and more intelligent defensive AI.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/FIFA17",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+"shortlink": "https://shrinki.cc/FIFA17",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/fifa-17/FIFA17-v1.0-17.12.1020-APKVISION.apk",
+        "obb": "https://dl.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z"
+    }
 }
 
 ];
