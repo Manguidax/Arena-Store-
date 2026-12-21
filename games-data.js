@@ -438,6 +438,27 @@ window.ARENA_GAMES = [
         "apk": "https://dl.apkvision.org/fifa-17/FIFA17-v1.0-17.12.1020-APKVISION.apk",
         "obb": "https://dl.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z"
     }
-}
+},
+{
+    "id": "life-is-strange-4340",
+    "title": "Life is strange",
+    "category": "Android",
+    "size": "6GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://play-lh.googleusercontent.com/BJqst-QSCMI6GxLfYFTfGcamgNFhAnreNF6RVDOANk6E0dgDAUdtSmuV4O0VM1jqH_u-enrY9oVzpZGbLg29Lw",
+    "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgeq91R3Fk3xm1wwEPAatnOW0lA2YZC1xqJPSNMDGy7Q&s=10",
+    "description": "Life is Strange is a five-part episodic game that innovatively blends story-driven gameplay with time manipulation mechanics. Players follow Max Caulfield, a photography student who discovers her ability to rewind time while trying to save her friend Chloe Price. As they investigate the mysterious disappearance of Rachel Amber, they uncover dark secrets in Arcadia Bay. The game features beautiful hand-painted visuals, a licensed indie soundtrack, and multiple endings influenced by player choices, creating a deeply engaging narrative experience. It has received numerous accolades for its innovative storytelling and emotional depth.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/Lifeisstrange",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "https://shrinki.cc/Lifeisstrange",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/life-is-strange/Life-is-Strange-v1.00.318.2-unlocked-apkvision.apk",
+        "data": "https://dl.apkvision.org/life-is-strange/100153-Life-is-Strange-v1.00.318.2-episode-2-5.zip"
+    }
+},
 
 ];
