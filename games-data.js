@@ -460,5 +460,31 @@ window.ARENA_GAMES = [
         "data": "https://dl.apkvision.org/life-is-strange/100153-Life-is-Strange-v1.00.318.2-episode-2-5.zip"
     }
 },
-
+{
+    "id": "mortal-kombat-i-offline-9974",
+    "title": "MORTAL KOMBAT I OFFLINE",
+    "category": "Android",
+    "size": "2GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://static.kinguin.net/media/images/products/000_202605050800_MKMobile-801.jpg",
+    "banner": "https://img.utdstc.com/screen/19e/ce3/19ece3adddd3e8e9ec0655ef5c3039c01ee4687d56630ceba4c311b902d87a1e:600",
+    "description": "🔥 Mortal Kombat Mobile (Offline Version) 🔥\nStep into the arena and experience all the brutal action of the iconic franchise right on your phone—now with no internet connection required! Build your ultimate team of 3 legendary fighters—including Scorpion, Sub-Zero, Raiden, and many more—master devastating combos at your fingertips, and finish off your opponents with classic Fatalities and X-Ray attacks.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/MKMOBILE",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "https://shrinki.cc/MKMOBILE",
+    "gpuPackages": {
+        "mali": {
+            "apk": "https://www.mediafire.com/file/yccl87utd2h0a9l/MK_X_%2528MOD_MK_2023%2529_GPU_MALI_%2528Suporte_Android_13%2529_Canal_%25C3%2581rea_Droid_Oficial.apk/file",
+            "obb": "https://www.mediafire.com/file/l4z5d9qo340kemy/MK_X_OBB_%2528MALI%2529.zip/file?action=check"
+        },
+        "powervr": {
+            "apk": "https://www.mediafire.com/file/ik7m0f1g5so0pmj/MK_X_%2528MOD_MK_2023%2529_GPU_POWERVR_%2528Suporte_Android_13%2529_Canal_%25C3%2581rea_Droid_Oficial.apk/file",
+            "obb": "https://www.mediafire.com/file/xnjyf6xeq1lnmn5/MORTAL_KOMBAT_MODERNO_POWERVR.zip/file?action=check"
+        }
+    }
+},
 ];
