@@ -443,7 +443,7 @@ window.ARENA_GAMES = [
     "id": "life-is-strange-4340",
     "title": "Life is strange",
     "category": "Android",
-    "size": "6GB",
+    "size": "5GB",
     "rating": 4.9,
     "featured": true,
     "icon": "https://play-lh.googleusercontent.com/BJqst-QSCMI6GxLfYFTfGcamgNFhAnreNF6RVDOANk6E0dgDAUdtSmuV4O0VM1jqH_u-enrY9oVzpZGbLg29Lw",
