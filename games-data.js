@@ -507,4 +507,24 @@ window.ARENA_GAMES = [
         "apk": "https://cfgz1-resource.favoritetop.cc/prd/159/20231204/2857b98f-24e0-49c0-90bb-40a7d3b2f111-001.apk"
     }
 },
+{
+    "id": "gta-san-andreas-definitive-edition-8444",
+    "title": "GTA: San Andreas Definitive Edition",
+    "category": "Android",
+    "size": "7.3GB",
+    "rating": 5,
+    "featured": false,
+    "icon": "https://apkvision.org/wp-content/uploads/2023/12/gta-san-andreas-definitive-1-140x140.png",
+    "banner": "https://img.apkvision.org/gta-san-andreas-definitive/gta-san-andreas-definitive-5.webp",
+    "description": "GTA: San Andreas – The Definitive Edition – the iconic classic game is set to delight its numerous fans with its revamped edition. This project introduces a plethora of innovations, encompassing improvements in graphics, such as a sophisticated lighting system, heightened detail, and enhanced textures. The overall gameplay undergoes a transformation, immersing players once again in the dynamically evolving events of the criminal underworld.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/Gtasade",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "https://shrinki.cc/Gtasade",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/gta-san-andreas-definitive/GTA-SA-Definitive-v1.87.0-full-apkvision.apks"
+    }
+},
 ];
