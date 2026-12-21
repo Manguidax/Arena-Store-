@@ -487,4 +487,24 @@ window.ARENA_GAMES = [
         }
     }
 },
+{
+    "id": "nba-2k20-4298",
+    "title": "NBA 2K20",
+    "category": "Android",
+    "size": "3.1GB",
+    "rating": 5,
+    "featured": false,
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGBJUohxJEtSDyJ1wiRFVB7_YhnLZC-nT3Uudho_Q4AA&s=10",
+    "banner": "https://img.tapimg.net/market/images/ed0755b165339b507f859ae4de6ee706.jpg?imageView2/2/w/720/h/720/q/80/format/jpg/interlace/1/ignore-error/1&t=1",
+    "description": "NBA 2K20 is a basketball simulation game developed by Visual Concepts and published by 2K. Experience the excitement of professional basketball with realistic gameplay, detailed player animations, impressive graphics, and authentic NBA teams.\nPlay as your favorite basketball stars, compete against rival teams, perform spectacular dunks, score three-pointers, and dominate the court.\nKey Features:\nRealistic basketball gameplay.\nAuthentic NBA teams and players.\nExciting basketball matches.\nSmooth touch controls.\nImpressive graphics and animations.\nMultiple game modes.\nMobile basketball experience.\nDownload NBA 2K20 for Android and experience the ultimate basketball competition on your mobile device.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "https://shrinki.cc/NBA2K20",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "https://shrinki.cc/NBA2K20",
+    "universalPackages": {
+        "apk": "https://cfgz1-resource.favoritetop.cc/prd/159/20231204/2857b98f-24e0-49c0-90bb-40a7d3b2f111-001.apk"
+    }
+},
 ];
