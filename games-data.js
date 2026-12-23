@@ -527,4 +527,25 @@ window.ARENA_GAMES = [
         "apk": "https://dl.apkvision.org/gta-san-andreas-definitive/GTA-SA-Definitive-v1.87.0-full-apkvision.apks"
     }
 },
+{
+    "id": "spider-man-web-of-shadows-6599",
+    "title": "Spider-Man: Web of Shadows",
+    "category": "Ports",
+    "size": "7GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/spider-man_web_of_shadows-square-140x140.jpg",
+    "banner": "https://img.apkvision.org/spider-man-web-of-shadows/spider-man-web-of-shadows-7.webp",
+    "description": "Spider-Man: Web of Shadows is an action-packed open-world adventure that throws New York City into chaos as a terrifying symbiote invasion threatens to consume the entire metropolis. After a confrontation with Venom leaves a piece of the alien symbiote attached to Spider-Man, Peter Parker finds himself wielding incredible new powers while facing an unprecedented threat spreading through the streets. Swing freely across the city, leap between skyscrapers, battle street gangs, and take on hordes of symbiote-infected enemies in a fast-paced combat system that seamlessly blends acrobatic moves, web-slinging, and devastating attacks.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "shrinkme.click/Spidermanwebofshador",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "shrinkme.click/Spidermanwebofshador",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/spider-man-web-of-shadows/Web-of-Shadows-vmain.81-full-apkvision.apk",
+        "obb": "https://dl.apkvision.net/spider-man-web-of-shadows/Spider-Man-Web-of-Shadows-apkvision.iso"
+    }
+},
 ];
