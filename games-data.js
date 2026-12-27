@@ -569,4 +569,24 @@ window.ARENA_GAMES = [
         "obb": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z"
     }
 },
+{
+    "id": "gta-iii-definitive-edition-9641",
+    "title": "GTA III – Definitive Edition",
+    "category": "Ports",
+    "size": "1.30GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2023/12/gta-iii-definitive-140x140.png",
+    "banner": "https://img.apkvision.org/gta-iii-definitive/gta-iii-definitive-5.webp",
+    "description": "GTA III – The Definitive Edition – a legendary game series catapults us once again into an expansive, open, and vastly improved world of crime. Notable innovations are skillfully integrated into the graphics, elevating detail significantly, introducing a completely revamped lighting system, expanding the drawing range, and overhauling overall control and aiming mechanisms. The world, cherished by many fans, now exudes a vibrant and realistic atmosphere, inviting everyone to immerse themselves fully.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "shrinkme.click/GTA3definitive",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "shrinkme.click/GTA3definitive",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/gta-iii-definitive/GTA-III-Definitive-v1.84.3-full-apkvision.apk"
+    }
+},
 ];
