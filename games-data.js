@@ -548,4 +548,25 @@ window.ARENA_GAMES = [
         "obb": "https://dl.apkvision.net/spider-man-web-of-shadows/Spider-Man-Web-of-Shadows-apkvision.iso"
     }
 },
+{
+    "id": "resident-evil-3-1541",
+    "title": "Resident Evil 3",
+    "category": "Ports",
+    "size": "19.31GB",
+    "rating": 4.8,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/resident-evil-3-140x140.webp",
+    "banner": "https://img.apkvision.org/resident-evil-3/resident-evil-3-3.webp",
+    "description": "Resident Evil 3 is a survival horror action game that follows Jill Valentine as she struggles to escape Raccoon City during a deadly zombie outbreak. Explore dangerous streets, abandoned buildings, and underground facilities while fighting terrifying creatures infected by the T-virus. Face the relentless Nemesis, a powerful bioweapon determined to eliminate Jill at any cost. Solve puzzles, collect weapons, manage limited resources, and uncover the secrets behind the Umbrella Corporation’s experiments in this intense remake of the classic horror adventure.",
+    "downloadConfig": {
+        "provider": "shrinkme",
+        "shortlink": "shrinkme.click/RE3",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+    },
+    "shortlink": "shrinkme.click/RE3",
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.4-APKVISION.apk?v=af0deeee98c65ad4",
+        "obb": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z"
+    }
+},
 ];
