@@ -20,7 +20,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/TASM2",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -43,7 +44,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/PES18",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "https://shrinki.cc/PES18",
     "universalPackages": {
@@ -67,7 +69,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/ModernCombat3",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -90,7 +93,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/Tdws2",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "https://shrinki.cc/Tdws2",
     "gpuPackages": {
@@ -131,7 +135,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/RE6",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -155,7 +160,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/Callofduty",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -179,7 +185,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/GodOfWarcollection",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -203,7 +210,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/RE5",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -228,7 +236,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/Xman",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -252,7 +261,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "none",
       "shortlink": "",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -276,7 +286,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "none",
       "shortlink": "",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -299,7 +310,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "none",
       "shortlink": "",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -322,7 +334,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/TASM2PC",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -346,7 +359,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/Nfshpr",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "",
     "universalPackages": {
@@ -367,7 +381,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
       "provider": "shrinkme",
       "shortlink": "https://shrinki.cc/FlatoutII",
-      "tutorial": "https://youtu.be/ZbHJG_iFre8"
+      "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "https://shrinki.cc/FlatoutII",
     "universalPackages": {
@@ -388,7 +403,8 @@ window.ARENA_GAMES = [
     "downloadConfig": {
         "provider": "shrinkme",
         "shortlink": "https://shrinki.cc/NfsTheRuner",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+        "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "https://shrinki.cc/NfsTheRuner",
     "universalPackages": {
@@ -396,7 +412,6 @@ window.ARENA_GAMES = [
         "obb": "https://dl.apkvision.net/need-for-speed-the-run/NFSTheRun-apkvision.7z"
     }
 },
-
 {
     "id": "gta-4-mobile-1388",
     "title": "GTA 4 Mobile",
@@ -406,187 +421,16 @@ window.ARENA_GAMES = [
     "featured": true,
     "icon": "https://apkvision.org/wp-content/uploads/2019/05/grand_theft_auto_4-square-140x140.png",
     "banner": "https://img.apkvision.org/gta-4-mobile/gta-4-mobile-4.webp",
-    "description": "Update Summary – New Features and Fixes\n\n- Added experimental support for ARM Mali GPUs using the system's Vulkan driver.\n- Fixed black screen issues on Mali GPUs.\n- Restored proper 720p resolution support, improving performance.\n- Fixed audio stuttering by switching to Android's normal audio mode.\n- Fixed pause menu map icons on screens wider than 16:9.\n- Improved Turnip driver compatibility with Android 10.\n- Improved vehicle damage visuals.\n- Fixed several crashes, especially on older devices.\n- Fixed in-game Display settings being overridden by args.txt.\n- Added Sustained Performance Mode, Thermal Guard and Safe Mode.\n- Improved CPU thread management, texture handling and overall performance.\n\nKnown Issues\n\n- Heavy scenes remain CPU-intensive, reaching around 28–31 FPS on Snapdragon 865.\n- Mali GPUs may experience low performance in the city.\n- Audio stuttering may still occur on Mali devices.\n\nImportant: Mali GPU support is highly experimental. Performance, graphics and stability are not guaranteed.\n\nInstallation: Install over the previous version. Your save data will be preserved.",
+    "description": "Update Summary – New Features and Fixes\n\n- Added experimental support for ARM Mali GPUs using the system's Vulkan driver.\n- Fixed black screen issues on Mali GPUs.\n- Restored proper 720p resolution support, improving performance.\n- Fixed audio stuttering by switching to Android's normal audio mode.\n- Fixed pause menu map icons on screens wider than 16:9.\n- Improved Turnip driver compatibility with Android 10.\n- Improved vehicle damage visuals.\n- Fixed several crashes, especially on older devices.\n- Fixed in-game Display settings being overridden by \"args.txt\".\n- Added Sustained Performance Mode, Thermal Guard and Safe Mode.\n- Improved CPU thread management, texture handling and overall performance.\n\nKnown Issues\n\n- Heavy scenes remain CPU-intensive, reaching around 28–31 FPS on Snapdragon 865.\n- Mali GPUs may experience low performance in the city.\n- Audio stuttering may still occur on Mali devices.\n\nImportant: Mali GPU support is highly experimental. Performance, graphics and stability are not guaranteed.\n\nInstallation: Install over the previous version. Your save data will be preserved.",
     "downloadConfig": {
         "provider": "shrinkme",
         "shortlink": "https://shrinki.cc/GTA4Mobile",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
+        "tutorial": "https://youtu.be/ZbHJG_iFre8",
+      "linkvertise": ""
     },
     "shortlink": "https://shrinki.cc/GTA4Mobile",
     "universalPackages": {
-        "apk": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
-        "obb": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip"
-    }
-},
-{
-    "id": "fifa-17-4539",
-    "title": "FIFA 17",
-    "category": "Ports",
-    "size": "6GB",
-    "rating": 4.9,
-    "featured": true,
-    "icon": "https://apkvision.org/wp-content/uploads/2026/12/fifa_17-square_1-140x140.jpg",
-    "banner": "https://img.apkvision.org/fifa-17/fifa-17-5.webp",
-    "description": "FIFA 17 is a football simulation game developed by EA Sports, introducing a range of gameplay improvements, new features, and a more immersive presentation powered by the Frostbite engine. For the first time in the series, the game features The Journey, a story-driven mode that follows the career of young footballer Alex Hunter as he strives to make his mark in the Premier League. Players can experience his rise through professional football, making decisions that influence his career both on and off the pitch. On the field, FIFA 17 delivers authentic 11-versus-11 football with improved player movement, physical interactions, ball control, and attacking mechanics, alongside redesigned set pieces and more intelligent defensive AI.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/FIFA17",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-"shortlink": "https://shrinki.cc/FIFA17",
-    "universalPackages": {
-        "apk": "https://dl.apkvision.org/fifa-17/FIFA17-v1.0-17.12.1020-APKVISION.apk",
-        "obb": "https://dl.apkvision.net/fifa-17/FIFA-17-X360-apkvision.7z"
-    }
-},
-{
-    "id": "life-is-strange-4340",
-    "title": "Life is strange",
-    "category": "Android",
-    "size": "5GB",
-    "rating": 4.9,
-    "featured": true,
-    "icon": "https://play-lh.googleusercontent.com/BJqst-QSCMI6GxLfYFTfGcamgNFhAnreNF6RVDOANk6E0dgDAUdtSmuV4O0VM1jqH_u-enrY9oVzpZGbLg29Lw",
-    "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSgeq91R3Fk3xm1wwEPAatnOW0lA2YZC1xqJPSNMDGy7Q&s=10",
-    "description": "Life is Strange is a five-part episodic game that innovatively blends story-driven gameplay with time manipulation mechanics. Players follow Max Caulfield, a photography student who discovers her ability to rewind time while trying to save her friend Chloe Price. As they investigate the mysterious disappearance of Rachel Amber, they uncover dark secrets in Arcadia Bay. The game features beautiful hand-painted visuals, a licensed indie soundtrack, and multiple endings influenced by player choices, creating a deeply engaging narrative experience. It has received numerous accolades for its innovative storytelling and emotional depth.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/Lifeisstrange",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "https://shrinki.cc/Lifeisstrange",
-    "universalPackages": {
-        "apk": "https://dl.apkvision.org/life-is-strange/Life-is-Strange-v1.00.318.2-unlocked-apkvision.apk",
-        "data": "https://dl.apkvision.org/life-is-strange/100153-Life-is-Strange-v1.00.318.2-episode-2-5.zip"
-    }
-},
-{
-    "id": "mortal-kombat-i-offline-9974",
-    "title": "MORTAL KOMBAT I OFFLINE",
-    "category": "Android",
-    "size": "2GB",
-    "rating": 4.9,
-    "featured": true,
-    "icon": "https://static.kinguin.net/media/images/products/000_202605050800_MKMobile-801.jpg",
-    "banner": "https://img.utdstc.com/screen/19e/ce3/19ece3adddd3e8e9ec0655ef5c3039c01ee4687d56630ceba4c311b902d87a1e:600",
-    "description": "🔥 Mortal Kombat Mobile (Offline Version) 🔥\nStep into the arena and experience all the brutal action of the iconic franchise right on your phone—now with no internet connection required! Build your ultimate team of 3 legendary fighters—including Scorpion, Sub-Zero, Raiden, and many more—master devastating combos at your fingertips, and finish off your opponents with classic Fatalities and X-Ray attacks.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/MKMOBILE",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "https://shrinki.cc/MKMOBILE",
-    "gpuPackages": {
-        "mali": {
-            "apk": "https://www.mediafire.com/file/yccl87utd2h0a9l/MK_X_%2528MOD_MK_2023%2529_GPU_MALI_%2528Suporte_Android_13%2529_Canal_%25C3%2581rea_Droid_Oficial.apk/file",
-            "obb": "https://www.mediafire.com/file/l4z5d9qo340kemy/MK_X_OBB_%2528MALI%2529.zip/file?action=check"
-        },
-        "powervr": {
-            "apk": "https://www.mediafire.com/file/ik7m0f1g5so0pmj/MK_X_%2528MOD_MK_2023%2529_GPU_POWERVR_%2528Suporte_Android_13%2529_Canal_%25C3%2581rea_Droid_Oficial.apk/file",
-            "obb": "https://www.mediafire.com/file/xnjyf6xeq1lnmn5/MORTAL_KOMBAT_MODERNO_POWERVR.zip/file?action=check"
-        }
-    }
-},
-{
-    "id": "nba-2k20-4298",
-    "title": "NBA 2K20",
-    "category": "Android",
-    "size": "3.1GB",
-    "rating": 5,
-    "featured": false,
-    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSGBJUohxJEtSDyJ1wiRFVB7_YhnLZC-nT3Uudho_Q4AA&s=10",
-    "banner": "https://img.tapimg.net/market/images/ed0755b165339b507f859ae4de6ee706.jpg?imageView2/2/w/720/h/720/q/80/format/jpg/interlace/1/ignore-error/1&t=1",
-    "description": "NBA 2K20 is a basketball simulation game developed by Visual Concepts and published by 2K. Experience the excitement of professional basketball with realistic gameplay, detailed player animations, impressive graphics, and authentic NBA teams.\nPlay as your favorite basketball stars, compete against rival teams, perform spectacular dunks, score three-pointers, and dominate the court.\nKey Features:\nRealistic basketball gameplay.\nAuthentic NBA teams and players.\nExciting basketball matches.\nSmooth touch controls.\nImpressive graphics and animations.\nMultiple game modes.\nMobile basketball experience.\nDownload NBA 2K20 for Android and experience the ultimate basketball competition on your mobile device.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/NBA2K20",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "https://shrinki.cc/NBA2K20",
-    "universalPackages": {
-        "apk": "https://cfgz1-resource.favoritetop.cc/prd/159/20231204/2857b98f-24e0-49c0-90bb-40a7d3b2f111-001.apk"
-    }
-},
-{
-    "id": "gta-san-andreas-definitive-edition-8444",
-    "title": "GTA: San Andreas Definitive Edition",
-    "category": "Android",
-    "size": "7.3GB",
-    "rating": 5,
-    "featured": false,
-    "icon": "https://apkvision.org/wp-content/uploads/2023/12/gta-san-andreas-definitive-1-140x140.png",
-    "banner": "https://img.apkvision.org/gta-san-andreas-definitive/gta-san-andreas-definitive-5.webp",
-    "description": "GTA: San Andreas – The Definitive Edition – the iconic classic game is set to delight its numerous fans with its revamped edition. This project introduces a plethora of innovations, encompassing improvements in graphics, such as a sophisticated lighting system, heightened detail, and enhanced textures. The overall gameplay undergoes a transformation, immersing players once again in the dynamically evolving events of the criminal underworld.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "https://shrinki.cc/Gtasade",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "https://shrinki.cc/Gtasade",
-    "universalPackages": {
-        "apk": "https://dl.apkvision.org/gta-san-andreas-definitive/GTA-SA-Definitive-v1.87.0-full-apkvision.apks"
-    }
-},
-{
-    "id": "spider-man-web-of-shadows-6599",
-    "title": "Spider-Man: Web of Shadows",
-    "category": "Ports",
-    "size": "7GB",
-    "rating": 4.9,
-    "featured": true,
-    "icon": "https://apkvision.org/wp-content/uploads/2026/12/spider-man_web_of_shadows-square-140x140.jpg",
-    "banner": "https://img.apkvision.org/spider-man-web-of-shadows/spider-man-web-of-shadows-7.webp",
-    "description": "Spider-Man: Web of Shadows is an action-packed open-world adventure that throws New York City into chaos as a terrifying symbiote invasion threatens to consume the entire metropolis. After a confrontation with Venom leaves a piece of the alien symbiote attached to Spider-Man, Peter Parker finds himself wielding incredible new powers while facing an unprecedented threat spreading through the streets. Swing freely across the city, leap between skyscrapers, battle street gangs, and take on hordes of symbiote-infected enemies in a fast-paced combat system that seamlessly blends acrobatic moves, web-slinging, and devastating attacks.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "shrinkme.click/Spidermanwebofshador",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "shrinkme.click/Spidermanwebofshador",
-    "universalPackages": {
-        "apk": "https://dl.apkvision.org/spider-man-web-of-shadows/Web-of-Shadows-vmain.81-full-apkvision.apk",
-        "obb": "https://dl.apkvision.net/spider-man-web-of-shadows/Spider-Man-Web-of-Shadows-apkvision.iso"
-    }
-},
-{
-    "id": "resident-evil-3-1541",
-    "title": "Resident Evil 3",
-    "category": "Ports",
-    "size": "19.31GB",
-    "rating": 4.8,
-    "featured": true,
-    "icon": "https://apkvision.org/wp-content/uploads/2026/12/resident-evil-3-140x140.webp",
-    "banner": "https://img.apkvision.org/resident-evil-3/resident-evil-3-3.webp",
-    "description": "Resident Evil 3 is a survival horror action game that follows Jill Valentine as she struggles to escape Raccoon City during a deadly zombie outbreak. Explore dangerous streets, abandoned buildings, and underground facilities while fighting terrifying creatures infected by the T-virus. Face the relentless Nemesis, a powerful bioweapon determined to eliminate Jill at any cost. Solve puzzles, collect weapons, manage limited resources, and uncover the secrets behind the Umbrella Corporation’s experiments in this intense remake of the classic horror adventure.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "shrinkme.click/RE3",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "shrinkme.click/RE3",
-    "universalPackages": {
-        "apk": "https://dl.apkvision.org/resident-evil-3/Project-Nemesis-v0.1.4-APKVISION.apk?v=af0deeee98c65ad4",
-        "obb": "https://dl.apkvision.net/resident-evil-3/Project-Nemesis-apkvision.7z"
-    }
-},
-{
-    "id": "gta-iii-definitive-edition-9641",
-    "title": "GTA III – Definitive Edition",
-    "category": "Ports",
-    "size": "1.30GB",
-    "rating": 4.9,
-    "featured": true,
-    "icon": "https://apkvision.org/wp-content/uploads/2023/12/gta-iii-definitive-140x140.png",
-    "banner": "https://img.apkvision.org/gta-iii-definitive/gta-iii-definitive-5.webp",
-    "description": "GTA III – The Definitive Edition – a legendary game series catapults us once again into an expansive, open, and vastly improved world of crime. Notable innovations are skillfully integrated into the graphics, elevating detail significantly, introducing a completely revamped lighting system, expanding the drawing range, and overhauling overall control and aiming mechanisms. The world, cherished by many fans, now exudes a vibrant and realistic atmosphere, inviting everyone to immerse themselves fully.",
-    "downloadConfig": {
-        "provider": "shrinkme",
-        "shortlink": "shrinkme.click/GTA3definitive",
-        "tutorial": "https://youtu.be/ZbHJG_iFre8"
-    },
-    "shortlink": "shrinkme.click/GTA3definitive",
-    "universalPackages": {
-        "apk": "https://dl.apkvision.org/gta-iii-definitive/GTA-III-Definitive-v1.84.3-full-apkvision.apk"
-    }
-},
+    "apk": "https://dl.apkvision.org/gta-4-mobile/Liberty-Recompiled-v0.5.9.3-full-apkvision.apk",
+    "obb": "https://dl.apkvision.net/gta-4-mobile/GTA-IV-apkvision.zip"
+}
 ];

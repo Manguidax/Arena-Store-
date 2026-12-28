@@ -1,309 +1,166 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-
 <title>Verification | Arena Store</title>
-
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
-
 <link rel="stylesheet" href="style.css">
-
 <style>
-/* VERIFICATION PAGE */
-.verification-container {
-    width: min(100% - 24px, 650px);
-    margin: 24px auto 50px;
-}
+.verification-container { width: min(100% - 24px, 650px); margin: 24px auto 50px; }
+.verify-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: var(--radius-lg); padding: 20px; margin-bottom: 16px; box-shadow: var(--shadow-sm); }
+.verify-heading { text-align: center; margin-bottom: 22px; }
+.verify-heading h1 { color: var(--text-primary); font-size: 1.35rem; margin-bottom: 7px; }
+.verify-heading p { color: var(--text-secondary); font-size: .85rem; }
+.verify-game { display: flex; align-items: center; gap: 14px; padding: 13px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-md); margin-bottom: 22px; }
+.verify-game img { width: 68px; height: 68px; object-fit: cover; border-radius: 12px; background: var(--bg-chip); flex-shrink: 0; }
+.verify-game h2 { color: var(--text-primary); font-size: 1rem; margin-bottom: 5px; }
+.verify-game p { color: var(--text-secondary); font-size: .78rem; }
+.verify-card h3 { color: var(--text-primary); font-size: .95rem; margin-bottom: 12px; }
+.verify-tutorial { position: relative; width: 100%; aspect-ratio: 16 / 9; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: var(--radius-md); overflow: hidden; }
+.verify-tutorial iframe { width: 100%; height: 100%; border: 0; }
+.verify-placeholder { display: flex; align-items: center; justify-content: center; height: 100%; color: var(--text-secondary); font-size: .8rem; padding: 15px; text-align: center; }
+.verify-btn { width: 100%; display: flex; align-items: center; justify-content: center; gap: 9px; padding: 14px; border: 0; border-radius: var(--radius-md); background: var(--play-green); color: white; font-size: .9rem; font-weight: 700; cursor: pointer; margin-top: 18px; transition: .2s ease; }
+.verify-btn:hover:not(:disabled) { background: var(--play-green-hover); }
+.verify-btn:active:not(:disabled) { transform: scale(.98); }
+.verify-btn:disabled { opacity: .5; cursor: not-allowed; }
+.verify-note { font-size: .73rem; color: var(--text-secondary); text-align: center; margin-top: 12px; line-height: 1.5; }
+.verify-error { color: #dc2626; text-align: center; font-size: .82rem; padding: 12px; }
+.verify-back { display: block; text-align: center; margin-top: 19px; color: var(--play-green); font-size: .82rem; font-weight: 500; text-decoration: none; }
+#google_translate_element { position: absolute; left: -9999px; top: -9999px; }
+.goog-te-banner-frame, .goog-te-banner-frame.skiptranslate, iframe.goog-te-banner-frame { display: none !important; }
+.goog-tooltip, .goog-tooltip:hover { display: none !important; }
+.goog-text-highlight { background: transparent !important; box-shadow: none !important; }
+body { top: 0 !important; }
+body.google-traduzindo .play-header, html.translated-ltr .play-header, html.translated-rtl .play-header { margin-top: 42px; transition: margin-top .2s ease; }
+#arenaLanguagePopup { position: fixed; inset: 0; z-index: 999999; display: flex; align-items: center; justify-content: center; padding: 12px; background: rgba(0,0,0,.65); backdrop-filter: blur(5px); }
+#arenaLanguagePopup.hidden { display: none; }
+.arena-lang-card { width: 100%; max-width: 340px; padding: 17px; border-radius: 17px; background: #151515; color: white; border: 1px solid #333; box-shadow: 0 15px 45px rgba(0,0,0,.35); }
+.arena-lang-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px; }
+.arena-lang-header h3 { font-size: 16px; margin: 0; }
+#arenaLangClose { background: none; border: 0; color: white; font-size: 24px; cursor: pointer; }
+.arena-lang-desc { color: #aaa; font-size: 12px; margin-bottom: 13px; }
+.arena-lang-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.arena-lang-btn { display: flex; align-items: center; gap: 7px; padding: 10px 8px; min-width: 0; border-radius: 9px; border: 1px solid #444; background: #242424; color: white; font-size: 12px; cursor: pointer; }
+.arena-lang-btn img { width: 20px; height: 14px; object-fit: cover; }
+.arena-lang-btn:active { transform: scale(.97); }
+#arenaLangStatus { text-align: center; color: #aaa; font-size: 11px; margin-top: 12px; }
+@media(max-width: 500px) { .verify-card { padding: 15px; } .verify-heading h1 { font-size: 1.2rem; } }
 
-.verify-card {
-    background: var(--bg-card);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-lg);
-    padding: 20px;
-    margin-bottom: 16px;
-    box-shadow: var(--shadow-sm);
-}
-
-.verify-heading {
-    text-align: center;
-    margin-bottom: 22px;
-}
-
-.verify-heading h1 {
-    color: var(--text-primary);
-    font-size: 1.35rem;
-    margin-bottom: 7px;
-}
-
-.verify-heading p {
-    color: var(--text-secondary);
-    font-size: .85rem;
-}
-
-.verify-game {
-    display: flex;
+.yt-subscribe-btn {
+    display: inline-flex;
     align-items: center;
-    gap: 14px;
-    padding: 13px;
-    background: var(--bg-secondary);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-md);
-    margin-bottom: 22px;
+    gap: 6px;
+    padding: 7px 12px;
+    border-radius: 999px;
+    background: #ff0000;
+    color: #ffffff;
+    font-size: .78rem;
+    font-weight: 700;
+    text-decoration: none;
+    line-height: 1;
+    box-shadow: 0 2px 8px rgba(255, 0, 0, .28);
+    transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
+    white-space: nowrap;
 }
-
-.verify-game img {
-    width: 68px;
-    height: 68px;
-    object-fit: cover;
-    border-radius: 12px;
-    background: var(--bg-chip);
+.yt-subscribe-btn:hover {
+    background: #d90000;
+    box-shadow: 0 4px 12px rgba(255, 0, 0, .38);
+}
+.yt-subscribe-btn:active {
+    transform: scale(.96);
+}
+.yt-subscribe-btn svg {
+    width: 17px;
+    height: 17px;
     flex-shrink: 0;
 }
-
-.verify-game h2 {
-    color: var(--text-primary);
-    font-size: 1rem;
-    margin-bottom: 5px;
+body.google-traduzindo .play-header,
+html.translated-ltr .play-header,
+html.translated-rtl .play-header {
+    margin-top: 42px;
+    transition: margin-top .2s ease;
 }
 
-.verify-game p {
-    color: var(--text-secondary);
-    font-size: .78rem;
+
+
+@keyframes arenaNeonCycle {
+    0%   { color: #00b894; text-shadow: 0 0 6px rgba(0,184,148,.55), 0 0 14px rgba(0,184,148,.28); }
+    25%  { color: #0984e3; text-shadow: 0 0 6px rgba(9,132,227,.55), 0 0 14px rgba(9,132,227,.28); }
+    50%  { color: #d63384; text-shadow: 0 0 6px rgba(214,51,132,.55), 0 0 14px rgba(214,51,132,.28); }
+    75%  { color: #e67e22; text-shadow: 0 0 6px rgba(230,126,34,.55), 0 0 14px rgba(230,126,34,.28); }
+    100% { color: #00b894; text-shadow: 0 0 6px rgba(0,184,148,.55), 0 0 14px rgba(0,184,148,.28); }
 }
 
-.verify-card h3 {
-    color: var(--text-primary);
-    font-size: .95rem;
-    margin-bottom: 12px;
+body.dark-theme @keyframes arenaNeonCycle,
+.dark-theme .arenaNeonCycle {
+    0%   { color: #00f5d4; text-shadow: 0 0 10px rgba(0,245,212,.85), 0 0 24px rgba(0,245,212,.45); }
 }
 
-.verify-tutorial {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    background: var(--bg-secondary);
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-md);
-    overflow: hidden;
+.brand-logo .brand-title,
+.header-title strong,
+.arena-neon-title,
+header .brand-title,
+header strong {
+    display: inline-block !important;
+    font-size: clamp(1.3rem, 2.8vw, 1.82rem) !important;
+    font-weight: 900 !important;
+    letter-spacing: 0.4px !important;
+    -webkit-text-fill-color: currentColor !important;
+    background: none !important;
+    animation: arenaNeonCycle 4.5s linear infinite !important;
 }
 
-.verify-tutorial iframe {
-    width: 100%;
-    height: 100%;
-    border: 0;
+body.dark-theme .brand-logo .brand-title,
+body.dark-theme .header-title strong,
+body.dark-theme .arena-neon-title {
+    filter: drop-shadow(0 0 8px rgba(0, 245, 212, .45));
 }
 
-.verify-placeholder {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    height: 100%;
-    color: var(--text-secondary);
-    font-size: .8rem;
-    padding: 15px;
-    text-align: center;
+body.light-theme .brand-logo .brand-title,
+body.light-theme .header-title strong,
+body.light-theme .arena-neon-title {
+    filter: drop-shadow(0 1px 1px rgba(15, 23, 42, .25));
 }
 
-.verify-btn {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 9px;
-    padding: 14px;
-    border: 0;
-    border-radius: var(--radius-md);
-    background: var(--play-green);
-    color: white;
-    font-size: .9rem;
-    font-weight: 700;
-    cursor: pointer;
-    margin-top: 18px;
-    transition: .2s ease;
+
+body.dark-theme,
+.dark-theme {
+    --bg-primary: #090c12;
+    --bg-card: #121722;
+    --bg-secondary: #192030;
+    --bg-chip: #212a3d;
+    --text-primary: #f4f7fb;
+    --text-secondary: #9aa7bd;
+    --border-color: #293347;
+    --shadow-sm: 0 2px 10px rgba(0, 0, 0, .45);
+    background-color: #090c12 !important;
+    color: #f4f7fb !important;
 }
 
-.verify-btn:hover:not(:disabled) {
-    background: var(--play-green-hover);
+body.light-theme,
+.light-theme {
+    --bg-primary: #f5f7fb;
+    --bg-card: #ffffff;
+    --bg-secondary: #eef2f7;
+    --bg-chip: #e2e8f0;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --border-color: #cbd5e1;
+    --shadow-sm: 0 2px 10px rgba(15, 23, 42, .08);
+    background-color: #f5f7fb !important;
+    color: #0f172a !important;
 }
 
-.verify-btn:active:not(:disabled) {
-    transform: scale(.98);
-}
-
-.verify-btn:disabled {
-    opacity: .5;
-    cursor: not-allowed;
-}
-
-.verify-note {
-    font-size: .73rem;
-    color: var(--text-secondary);
-    text-align: center;
-    margin-top: 12px;
-    line-height: 1.5;
-}
-
-.verify-error {
-    color: #dc2626;
-    text-align: center;
-    font-size: .82rem;
-    padding: 12px;
-}
-
-.verify-back {
-    display: block;
-    text-align: center;
-    margin-top: 19px;
-    color: var(--play-green);
-    font-size: .82rem;
-    font-weight: 500;
-    text-decoration: none;
-}
-
-/* GOOGLE TRANSLATE */
-#google_translate_element {
-    position: absolute;
-    left: -9999px;
-    top: -9999px;
-}
-
-.goog-te-banner-frame,
-.goog-te-banner-frame.skiptranslate,
-iframe.goog-te-banner-frame {
-    display: none !important;
-}
-
-.goog-tooltip,
-.goog-tooltip:hover {
-    display: none !important;
-}
-
-.goog-text-highlight {
-    background: transparent !important;
-    box-shadow: none !important;
-}
-
-body {
-    top: 0 !important;
-}
-
-/* COMPACT LANGUAGE POPUP */
-#arenaLanguagePopup {
-    position: fixed;
-    inset: 0;
-    z-index: 999999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 12px;
-    background: rgba(0,0,0,.65);
-    backdrop-filter: blur(5px);
-}
-
-#arenaLanguagePopup.hidden {
-    display: none;
-}
-
-.arena-lang-card {
-    width: 100%;
-    max-width: 340px;
-    padding: 17px;
-    border-radius: 17px;
-    background: #151515;
-    color: white;
-    border: 1px solid #333;
-    box-shadow: 0 15px 45px rgba(0,0,0,.35);
-}
-
-.arena-lang-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 8px;
-}
-
-.arena-lang-header h3 {
-    font-size: 16px;
-    margin: 0;
-}
-
-#arenaLangClose {
-    background: none;
-    border: 0;
-    color: white;
-    font-size: 24px;
-    cursor: pointer;
-}
-
-.arena-lang-desc {
-    color: #aaa;
-    font-size: 12px;
-    margin-bottom: 13px;
-}
-
-.arena-lang-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
-}
-
-.arena-lang-btn {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    padding: 10px 8px;
-    min-width: 0;
-    border-radius: 9px;
-    border: 1px solid #444;
-    background: #242424;
-    color: white;
-    font-size: 12px;
-    cursor: pointer;
-}
-
-.arena-lang-btn img {
-    width: 20px;
-    height: 14px;
-    object-fit: cover;
-}
-
-.arena-lang-btn:active {
-    transform: scale(.97);
-}
-
-#arenaLangStatus {
-    text-align: center;
-    color: #aaa;
-    font-size: 11px;
-    margin-top: 12px;
-}
-
-@media(max-width: 500px) {
-    .verify-card {
-        padding: 15px;
-    }
-
-    .verify-heading h1 {
-        font-size: 1.2rem;
-    }
-}
 </style>
 </head>
-
 <body class="light-theme">
-
 <div id="google_translate_element"></div>
-
-<!-- HEADER - INDEX LAYOUT -->
 <header class="play-header">
     <div class="header-top-row">
-
         <a href="index.html" class="brand-logo" aria-label="Arena Store Home">
             <svg class="mdx-logo-svg" viewBox="0 0 64 64" width="34" height="34">
                 <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z" fill="#01875f"/>
@@ -313,390 +170,303 @@ body {
             </svg>
             <span class="brand-title">Arena Store</span>
         </a>
-
         <div class="header-actions">
-
             <button id="openLangModalBtn" class="icon-pill-btn" title="Change Language" aria-label="Language">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="10"/>
-                    <line x1="2" y1="12" x2="22" y2="12"/>
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-                </svg>
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
                 <span id="currentLangLabel">EN</span>
             </button>
-
             <button id="themeToggleBtn" class="icon-circle-btn" title="Toggle Dark Mode" aria-label="Theme">
-                <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-                </svg>
+                <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
             </button>
-
+            <a href="https://youtube.com/@manguidx" target="_blank" rel="noopener noreferrer" class="yt-subscribe-btn" aria-label="YouTube @manguidx">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="vertical-align:middle;margin-right:5px;"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+                <span>Subscribe</span>
+            </a>
         </div>
     </div>
 </header>
-
-<!-- VERIFICATION CONTENT -->
 <main class="verification-container">
-
     <section class="verify-card">
-
-        <div class="verify-heading">
-            <h1>Download Verification</h1>
-            <p>Follow the steps below to access your files.</p>
-        </div>
-
-        <div class="verify-game">
-            <img id="gameIcon" src="" alt="">
-
-            <div>
-                <h2 id="gameTitle">Loading game...</h2>
-                <p id="gameCategory">Arena Store</p>
-            </div>
-        </div>
-
+        <div class="verify-heading"><h1>Download Verification</h1><p>Follow the steps below to access your files.</p></div>
+        <div class="verify-game"><img id="gameIcon" src="" alt=""><div><h2 id="gameTitle">Loading game...</h2><p id="gameCategory">Arena Store</p></div></div>
         <h3>Video Tutorial</h3>
-
-        <div class="verify-tutorial" id="tutorialContainer">
-            <div class="verify-placeholder">
-                Loading tutorial...
-            </div>
-        </div>
-
-        <button id="continueBtn" class="verify-btn" disabled>
-            Preparing...
-        </button>
-
-        <p class="verify-note">
-            When you continue, you may be redirected to the verification
-            service selected for this game.
-        </p>
-
+        <div class="verify-tutorial" id="tutorialContainer"><div class="verify-placeholder">Loading tutorial...</div></div>
+        <button id="continueBtn" class="verify-btn" disabled>Preparing...</button>
+        <p class="verify-note">When you continue, you may be redirected to the verification service selected for this game.</p>
         <div id="verifyMessage" class="verify-error" hidden></div>
-
-        <a href="index.html" class="verify-back">
-            ← Back to Arena Store
-        </a>
-
+        <a href="index.html" class="verify-back">← Back to Arena Store</a>
     </section>
-
 </main>
-
-<!-- LANGUAGE POPUP -->
 <div id="arenaLanguagePopup" class="hidden">
     <div class="arena-lang-card">
-
-        <div class="arena-lang-header">
-            <h3>Choose your language</h3>
-            <button id="arenaLangClose" type="button">&times;</button>
-        </div>
-
+        <div class="arena-lang-header"><h3>Choose your language</h3><button id="arenaLangClose" type="button">&times;</button></div>
         <p class="arena-lang-desc">Translate Arena Store automatically</p>
-
         <div class="arena-lang-grid">
-
-            <button class="arena-lang-btn" data-lang="en">
-                <img src="https://flagcdn.com/us.svg" alt=""> English
-            </button>
-
-            <button class="arena-lang-btn" data-lang="pt">
-                <img src="https://flagcdn.com/br.svg" alt=""> Português
-            </button>
-
-            <button class="arena-lang-btn" data-lang="es">
-                <img src="https://flagcdn.com/es.svg" alt=""> Español
-            </button>
-
-            <button class="arena-lang-btn" data-lang="ru">
-                <img src="https://flagcdn.com/ru.svg" alt=""> Русский
-            </button>
-
-            <button class="arena-lang-btn" data-lang="ar">
-                <img src="https://flagcdn.com/sa.svg" alt=""> العربية
-            </button>
-
-            <button class="arena-lang-btn" data-lang="hi">
-                <img src="https://flagcdn.com/in.svg" alt=""> हिन्दी
-            </button>
-
-            <button class="arena-lang-btn" data-lang="id">
-                <img src="https://flagcdn.com/id.svg" alt=""> Indonesia
-            </button>
-
-            <button class="arena-lang-btn" data-lang="fr">
-                <img src="https://flagcdn.com/fr.svg" alt=""> Français
-            </button>
-
+            <button class="arena-lang-btn" data-lang="en"><img src="https://flagcdn.com/us.svg" alt=""> English</button>
+            <button class="arena-lang-btn" data-lang="pt"><img src="https://flagcdn.com/br.svg" alt=""> Português</button>
+            <button class="arena-lang-btn" data-lang="es"><img src="https://flagcdn.com/es.svg" alt=""> Español</button>
+            <button class="arena-lang-btn" data-lang="ru"><img src="https://flagcdn.com/ru.svg" alt=""> Русский</button>
+            <button class="arena-lang-btn" data-lang="ar"><img src="https://flagcdn.com/sa.svg" alt=""> العربية</button>
+            <button class="arena-lang-btn" data-lang="hi"><img src="https://flagcdn.com/in.svg" alt=""> हिन्दी</button>
+            <button class="arena-lang-btn" data-lang="id"><img src="https://flagcdn.com/id.svg" alt=""> Indonesia</button>
+            <button class="arena-lang-btn" data-lang="fr"><img src="https://flagcdn.com/fr.svg" alt=""> Français</button>
         </div>
-
         <div id="arenaLangStatus">Select your preferred language</div>
     </div>
 </div>
-
 <script src="games-data.js"></script>
-
 <script>
 (() => {
     "use strict";
-
     const params = new URLSearchParams(location.search);
     const gameId = params.get("id");
-
     const button = document.getElementById("continueBtn");
     const message = document.getElementById("verifyMessage");
     const games = window.ARENA_GAMES || [];
     const game = games.find(item => item.id === gameId);
-
-    function showError(text) {
-        message.textContent = text;
-        message.hidden = false;
-        button.disabled = true;
-        button.textContent = "Unavailable";
-    }
-
+    function showError(text) { message.textContent = text; message.hidden = false; button.disabled = true; button.textContent = "Unavailable"; }
     function getYoutubeEmbed(url) {
         if (!url) return null;
-
         try {
             const parsed = new URL(url);
             let id = "";
-
-            if (parsed.hostname.includes("youtu.be")) {
-                id = parsed.pathname.split("/")[1];
-            } else if (
-                parsed.hostname.includes("youtube.com") ||
-                parsed.hostname.includes("youtube-nocookie.com")
-            ) {
-                id = parsed.searchParams.get("v") ||
-                     parsed.pathname.split("/").filter(Boolean).pop();
-
-                if (parsed.pathname.includes("/embed/")) {
-                    id = parsed.pathname.split("/embed/")[1];
-                }
+            if (parsed.hostname.includes("youtu.be")) id = parsed.pathname.split("/")[1];
+            else if (parsed.hostname.includes("youtube.com") || parsed.hostname.includes("youtube-nocookie.com")) {
+                id = parsed.searchParams.get("v") || parsed.pathname.split("/").filter(Boolean).pop();
+                if (parsed.pathname.includes("/embed/")) id = parsed.pathname.split("/embed/")[1];
             }
-
-            if (!id || !/^[a-zA-Z0-9_-]{11}$/.test(id)) {
-                return null;
-            }
-
+            if (!id || !/^[a-zA-Z0-9_-]{11}$/.test(id)) return null;
             return "https://www.youtube-nocookie.com/embed/" + id;
-
-        } catch (error) {
-            return null;
-        }
+        } catch { return null; }
     }
-
-    if (!gameId || !game) {
-        showError("Could not find this game.");
-        return;
-    }
-
+    if (!gameId || !game) { showError("Could not find this game."); return; }
     const config = game.downloadConfig || {};
-
     document.title = game.title + " | Verification";
-
     document.getElementById("gameTitle").textContent = game.title;
-    document.getElementById("gameCategory").textContent =
-        game.category || "Arena Store";
-
-    const icon = document.getElementById("gameIcon");
-    icon.src = game.icon || "";
-    icon.alt = game.title;
-
-    // TUTORIAL
+    document.getElementById("gameCategory").textContent = game.category || "Arena Store";
+    const icon = document.getElementById("gameIcon"); icon.src = game.icon || ""; icon.alt = game.title;
     const tutorialUrl = getYoutubeEmbed(config.tutorial);
     const tutorialContainer = document.getElementById("tutorialContainer");
-
     if (tutorialUrl) {
         const iframe = document.createElement("iframe");
-
-        iframe.src = tutorialUrl;
-        iframe.title = "Installation Tutorial - " + game.title;
-        iframe.allow =
-            "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
-        iframe.allowFullscreen = true;
-        iframe.loading = "lazy";
-
+        iframe.src = tutorialUrl; iframe.title = "Installation Tutorial - " + game.title;
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.allowFullscreen = true; iframe.loading = "lazy";
         tutorialContainer.replaceChildren(iframe);
-    } else {
-        tutorialContainer.innerHTML =
-            '<div class="verify-placeholder">Tutorial not available yet.</div>';
-    }
-
-    // SHORTENER CONFIGURATION
+    } else tutorialContainer.innerHTML = '<div class="verify-placeholder">Tutorial not available yet.</div>';
     const provider = config.provider || "none";
     const shortlink = (config.shortlink || "").trim();
-
-    if (provider === "none") {
-        button.textContent = "Access Downloads";
-        button.disabled = false;
-
-    } else if (
-        ["shrinkme", "linkvertise", "directlink"].includes(provider) &&
-        shortlink
-    ) {
-        button.textContent = "Verify and Continue";
-        button.disabled = false;
-
-    } else {
-        showError("The shortener for this game is not configured correctly.");
-        return;
-    }
-
-    // CONTINUE
+    if (provider === "none") { button.textContent = "Access Downloads"; button.disabled = false; }
+    else if (["shrinkme", "linkvertise", "directlink"].includes(provider) && shortlink) { button.textContent = "Verify and Continue"; button.disabled = false; }
+    else { showError("The shortener for this game is not configured correctly."); return; }
     button.addEventListener("click", () => {
-        const destination =
-            "direct-download.html?id=" + encodeURIComponent(game.id);
-
-        if (provider === "none") {
-            location.href = destination;
-            return;
-        }
-
+        const destination = "direct-download.html?id=" + encodeURIComponent(game.id);
+        if (provider === "none") { location.href = destination; return; }
         try {
             const shortUrl = new URL(shortlink);
-
-            if (!["http:", "https:"].includes(shortUrl.protocol)) {
-                throw new Error("Invalid URL");
-            }
-
+            if (!["http:", "https:"].includes(shortUrl.protocol)) throw new Error("Invalid URL");
             location.href = shortUrl.href;
-
-        } catch (error) {
-            showError("The verification link is invalid.");
-        }
+        } catch { showError("The verification link is invalid."); }
     });
-
 })();
 </script>
-
-<!-- THEME TOGGLE -->
 <script>
 (() => {
-    const body = document.body;
-    const toggle = document.getElementById("themeToggleBtn");
-    const icon = document.getElementById("themeIcon");
+    const body = document.body, toggle = document.getElementById("themeToggleBtn"), icon = document.getElementById("themeIcon");
     const THEME_KEY = "arena_store_theme";
-
     function applyTheme(theme) {
         body.classList.toggle("dark-theme", theme === "dark");
         body.classList.toggle("light-theme", theme !== "dark");
-
-        if (icon) {
-            icon.innerHTML = theme === "dark"
-                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
-                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
-        }
-
+        if (icon) icon.innerHTML = theme === "dark"
+            ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
+            : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
         localStorage.setItem(THEME_KEY, theme);
     }
-
     applyTheme(localStorage.getItem(THEME_KEY) || "light");
-
-    toggle.addEventListener("click", () => {
-        applyTheme(body.classList.contains("dark-theme") ? "light" : "dark");
-    });
+    toggle.addEventListener("click", () => applyTheme(body.classList.contains("dark-theme") ? "light" : "dark"));
 })();
 </script>
-
-<!-- GOOGLE TRANSLATE -->
 <script>
 const LANG_KEY = "arena_store_language";
-
 function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-        pageLanguage: "en",
-        includedLanguages: "en,pt,es,ru,ar,hi,id,fr",
-        autoDisplay: false
-    }, "google_translate_element");
-
-    const savedLanguage = localStorage.getItem(LANG_KEY);
-    if (savedLanguage) {
-        applySavedLanguage(savedLanguage);
-    }
+    new google.translate.TranslateElement({ pageLanguage: "en", includedLanguages: "en,pt,es,ru,ar,hi,id,fr", autoDisplay: false }, "google_translate_element");
+    const saved = localStorage.getItem(LANG_KEY);
+    if (saved) applySavedLanguage(saved);
 }
-
 function waitForTranslate() {
     return new Promise((resolve, reject) => {
         let attempts = 0;
-
         const timer = setInterval(() => {
             const select = document.querySelector(".goog-te-combo");
-
-            if (select) {
-                clearInterval(timer);
-                resolve(select);
-            }
-
-            if (++attempts >= 60) {
-                clearInterval(timer);
-                reject(new Error("Google Translate unavailable"));
-            }
+            if (select) { clearInterval(timer); resolve(select); }
+            if (++attempts >= 60) { clearInterval(timer); reject(new Error("Google Translate unavailable")); }
         }, 250);
     });
 }
-
 async function applySavedLanguage(language) {
     try {
         const select = await waitForTranslate();
-        select.value = language;
-        select.dispatchEvent(new Event("change", { bubbles: true }));
-
+        select.value = language; select.dispatchEvent(new Event("change", { bubbles: true }));
         const label = document.getElementById("currentLangLabel");
         if (label) label.textContent = language.toUpperCase();
-
-    } catch (error) {
-        console.warn("Google Translate unavailable.");
-    }
+        document.body.classList.toggle("google-traduzindo", language !== "en");
+    } catch {}
 }
-
 document.querySelectorAll(".arena-lang-btn").forEach(btn => {
     btn.addEventListener("click", async () => {
-        const language = btn.dataset.lang;
-        const status = document.getElementById("arenaLangStatus");
-
+        const language = btn.dataset.lang, status = document.getElementById("arenaLangStatus");
         status.textContent = "Applying translation...";
-
-        document.querySelectorAll(".arena-lang-btn").forEach(item => {
-            item.disabled = true;
-        });
-
+        document.querySelectorAll(".arena-lang-btn").forEach(i => i.disabled = true);
         try {
             const select = await waitForTranslate();
-
-            select.value = language;
-            select.dispatchEvent(new Event("change", { bubbles: true }));
-
+            select.value = language; select.dispatchEvent(new Event("change", { bubbles: true }));
             localStorage.setItem(LANG_KEY, language);
-
             const label = document.getElementById("currentLangLabel");
             if (label) label.textContent = language.toUpperCase();
-
+            document.body.classList.toggle("google-traduzindo", language !== "en");
             status.textContent = "Language selected!";
-
-            setTimeout(() => {
-                document.getElementById("arenaLanguagePopup").classList.add("hidden");
-            }, 500);
-
-        } catch (error) {
-            status.textContent = "Translation unavailable. Try again.";
-        } finally {
-            document.querySelectorAll(".arena-lang-btn").forEach(item => {
-                item.disabled = false;
-            });
-        }
+            setTimeout(() => document.getElementById("arenaLanguagePopup").classList.add("hidden"), 500);
+        } catch { status.textContent = "Translation unavailable. Try again."; }
+        finally { document.querySelectorAll(".arena-lang-btn").forEach(i => i.disabled = false); }
     });
 });
-
-document.getElementById("openLangModalBtn").addEventListener("click", () => {
-    document.getElementById("arenaLanguagePopup").classList.remove("hidden");
-});
-
-document.getElementById("arenaLangClose").addEventListener("click", () => {
-    document.getElementById("arenaLanguagePopup").classList.add("hidden");
-});
+document.getElementById("openLangModalBtn").addEventListener("click", () => document.getElementById("arenaLanguagePopup").classList.remove("hidden"));
+document.getElementById("arenaLangClose").addEventListener("click", () => document.getElementById("arenaLanguagePopup").classList.add("hidden"));
+</script>
+<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script>
+(function () {
+    function adjustTranslate() {
+        const translated =
+            document.documentElement.classList.contains("translated-ltr") ||
+            document.documentElement.classList.contains("translated-rtl");
+        document.body.classList.toggle("google-traduzindo", translated);
+    }
+    new MutationObserver(adjustTranslate).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+    adjustTranslate();
+})();
 </script>
 
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script>
+(function () {
+    const THEME_KEY = "arena_store_theme";
+    const body = document.body;
+    const btn = document.getElementById("themeToggleBtn");
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+    function applyArenaTheme(theme) {
+        const isDark = theme === "dark";
+        body.classList.remove("dark-theme", "light-theme");
+        body.classList.add(isDark ? "dark-theme" : "light-theme");
+        body.setAttribute("data-theme", isDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#090c12" : "#f5f7fb");
+        const icon = document.getElementById("themeIcon");
+        if (icon) {
+            icon.innerHTML = isDark
+                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
+                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+        try { localStorage.setItem(THEME_KEY, isDark ? "dark" : "light"); } catch {}
+    }
+
+    let saved = "light";
+    try { saved = localStorage.getItem(THEME_KEY) || localStorage.getItem("arenaTheme") || "light"; } catch {}
+    applyArenaTheme(saved === "dark" ? "dark" : "light");
+
+    if (btn) {
+        btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            const next = body.classList.contains("dark-theme") ? "light" : "dark";
+            applyArenaTheme(next);
+        }, true);
+    }
+})();
+</script>
+
+
+<script>
+(function () {
+    const THEME_KEY = "arena_store_theme";
+    const body = document.body;
+    const btn = document.getElementById("themeToggleBtn");
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+    function applyArenaTheme(theme) {
+        const isDark = theme === "dark";
+        body.classList.remove("dark-theme", "light-theme");
+        body.classList.add(isDark ? "dark-theme" : "light-theme");
+        body.setAttribute("data-theme", isDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#090c12" : "#f5f7fb");
+        const icon = document.getElementById("themeIcon");
+        if (icon) {
+            icon.innerHTML = isDark
+                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
+                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+        try { localStorage.setItem(THEME_KEY, isDark ? "dark" : "light"); } catch {}
+    }
+
+    // Padrão sempre modo claro, exceto se já houver escolha salva
+    let saved = "light";
+    try {
+        const raw = localStorage.getItem(THEME_KEY) || localStorage.getItem("arenaTheme");
+        if (raw === "dark" || raw === "light") saved = raw;
+    } catch {}
+    applyArenaTheme(saved);
+
+    if (btn) {
+        btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            const next = body.classList.contains("dark-theme") ? "light" : "dark";
+            applyArenaTheme(next);
+        }, true);
+    }
+})();
+</script>
+
+
+<script>
+(function () {
+    const THEME_KEY = "arena_store_theme";
+    const body = document.body;
+    const btn = document.getElementById("themeToggleBtn");
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+
+    function applyArenaTheme(theme, persist) {
+        const isDark = theme === "dark";
+        body.classList.remove("dark-theme", "light-theme");
+        body.classList.add(isDark ? "dark-theme" : "light-theme");
+        body.setAttribute("data-theme", isDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#090c12" : "#f5f7fb");
+        const icon = document.getElementById("themeIcon");
+        if (icon) {
+            icon.innerHTML = isDark
+                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
+                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
+        }
+        if (persist) {
+            try { localStorage.setItem(THEME_KEY, isDark ? "dark" : "light"); } catch {}
+        }
+    }
+
+    // Sempre inicia no modo claro por padrão; só vai para escuro se o utilizador clicar no botão
+    applyArenaTheme("light", false);
+
+    if (btn) {
+        btn.addEventListener("click", function (e) {
+            e.preventDefault();
+            e.stopImmediatePropagation();
+            const next = body.classList.contains("dark-theme") ? "light" : "dark";
+            applyArenaTheme(next, true);
+        }, true);
+    }
+})();
+</script>
 
 </body>
 </html>
