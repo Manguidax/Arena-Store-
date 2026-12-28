@@ -11,6 +11,8 @@
 <link rel="stylesheet" href="style.css">
 
 <style>
+/* DIRECT DOWNLOAD - ARENA STORE */
+
 .direct-container {
     width: min(100% - 24px, 760px);
     margin: 24px auto 45px;
@@ -25,288 +27,456 @@
     box-shadow: var(--shadow-sm);
 }
 
-.direct-heading { margin-bottom: 20px; }
-.direct-heading h1 { font-size: 1.2rem; color: var(--text-primary); margin-bottom: 6px; }
-.direct-heading p, .direct-hint { color: var(--text-secondary); font-size: .78rem; line-height: 1.5; }
-
-.direct-game { display: flex; align-items: center; gap: 14px; }
-.direct-game img {
-    width: 76px; height: 76px; object-fit: cover; border-radius: 15px;
-    background: var(--bg-secondary); flex-shrink: 0;
-}
-.direct-game h2 { font-size: 1.05rem; color: var(--text-primary); margin-bottom: 5px; }
-.direct-game p { font-size: .75rem; color: var(--text-secondary); margin-top: 3px; }
-.direct-card h3 { font-size: .96rem; color: var(--text-primary); margin-bottom: 14px; }
-
-.direct-field { display: flex; flex-direction: column; gap: 8px; margin-bottom: 12px; }
-.direct-field label { font-size: .78rem; font-weight: 600; color: var(--text-primary); }
-.direct-field select {
-    width: 100%; box-sizing: border-box; padding: 12px;
-    border-radius: var(--radius-md); border: 1px solid var(--border-color);
-    background: var(--bg-secondary); color: var(--text-primary); font: inherit; font-size: .82rem;
-}
-.direct-field select:focus { border-color: var(--play-green); outline: none; }
-
-.detected-bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 11px 13px;
-    border-radius: var(--radius-md);
-    background: var(--bg-secondary);
-    border: 1px solid var(--border-color);
-    margin-bottom: 12px;
-    font-size: .78rem;
+.direct-heading {
+    margin-bottom: 20px;
 }
 
-.detected-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 4px 10px;
-    border-radius: var(--radius-pill);
-    background: var(--play-green-soft);
-    color: var(--play-green);
-    font-weight: 700;
-    font-size: .72rem;
-}
-
-.toggle-others-btn {
-    padding: 7px 12px;
-    border-radius: var(--radius-pill);
-    border: 1px solid var(--border-color);
-    background: var(--bg-card);
+.direct-heading h1 {
+    font-size: 1.2rem;
     color: var(--text-primary);
-    font-size: .74rem;
-    font-weight: 600;
-    cursor: pointer;
-}
-.toggle-others-btn:hover { border-color: var(--play-green); }
-
-.gpu-groups-grid {
-    display: grid;
-    gap: 12px;
-    margin-top: 10px;
+    margin-bottom: 6px;
 }
 
-.gpu-group-box {
-    border: 1px solid var(--border-color);
-    border-radius: var(--radius-md);
-    padding: 13px;
-    background: var(--bg-secondary);
-    transition: filter .2s ease, opacity .2s ease, border-color .2s ease;
-}
-
-.gpu-group-box.is-recommended {
-    order: -1;
-    border-color: var(--play-green);
-    box-shadow: 0 0 0 1px rgba(1, 135, 95, .25);
-}
-
-.gpu-group-box.is-blurred {
-    filter: blur(4.5px);
-    opacity: .52;
-}
-
-.gpu-group-box.is-blurred .package-download {
-    pointer-events: none;
-}
-
-.gpu-groups-grid[data-show-others="true"] .gpu-group-box.is-blurred {
-    filter: none;
-    opacity: .95;
-}
-
-.gpu-groups-grid[data-show-others="true"] .gpu-group-box.is-blurred .package-download {
-    pointer-events: auto;
-}
-
-.gpu-group-header {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 8px;
-    margin-bottom: 10px;
-}
-
-.gpu-group-header strong {
-    font-size: .86rem;
-    color: var(--text-primary);
-}
-
-.gpu-tag {
-    font-size: .68rem;
-    font-weight: 700;
-    padding: 3px 8px;
-    border-radius: var(--radius-pill);
-    background: var(--bg-card);
+.direct-heading p,
+.direct-hint {
     color: var(--text-secondary);
-    border: 1px solid var(--border-color);
-}
-
-.gpu-group-box.is-recommended .gpu-tag {
-    background: var(--play-green-soft);
-    color: var(--play-green);
-    border-color: transparent;
-}
-
-.package-list { display: grid; gap: 10px; }
-
-.package-item {
-    display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    padding: 13px; border: 1px solid var(--border-color); border-radius: var(--radius-md);
-    background: var(--bg-card);
-}
-.package-item strong { color: var(--text-primary); font-size: .82rem; }
-.package-item small { display: block; color: var(--text-secondary); font-size: .68rem; margin-top: 4px; }
-
-.package-download, .direct-tutorial {
-    display: inline-flex; align-items: center; justify-content: center;
-    padding: 9px 15px; border-radius: var(--radius-pill);
-    background: var(--play-green-soft); color: var(--play-green);
-    font-size: .75rem; font-weight: 700; text-decoration: none; white-space: nowrap; transition: .2s;
-}
-.package-download:hover, .direct-tutorial:hover { background: var(--play-green); color: white; }
-.package-download:active { transform: scale(.96); }
-
-.direct-message {
-    padding: 13px; border-radius: var(--radius-md);
-    background: var(--bg-secondary); border: 1px solid var(--border-color);
-    color: var(--text-secondary); font-size: .78rem; text-align: center;
-}
-
-.direct-tutorial { display: flex; width: 100%; box-sizing: border-box; padding: 12px; margin-top: 12px; }
-.direct-back { display: block; text-align: center; margin-top: 20px; color: var(--play-green); font-size: .8rem; font-weight: 600; text-decoration: none; }
-
-[hidden] { display: none !important; }
-
-#arenaLanguagePopup {
-    position: fixed; inset: 0; z-index: 999999; background: rgba(0,0,0,.78);
-    display: flex; align-items: center; justify-content: center; padding: 14px;
-}
-#arenaLanguagePopup.hidden { display: none !important; }
-.arena-lang-card {
-    background: var(--bg-card, #151515); color: var(--text-primary, white);
-    width: 100%; max-width: 390px; padding: 20px; border-radius: 16px; border: 1px solid var(--border-color, #333);
-}
-.arena-lang-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 7px; }
-.arena-lang-header h3 { font-size: 17px; margin: 0; }
-#arenaLangClose { background: none; border: none; color: var(--text-primary); font-size: 26px; cursor: pointer; }
-.arena-lang-desc { color: var(--text-secondary); font-size: 12px; margin-bottom: 16px; }
-.arena-lang-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 9px; }
-.arena-lang-btn {
-    background: var(--bg-secondary); color: var(--text-primary); border: 1px solid var(--border-color);
-    border-radius: 9px; padding: 11px 8px; cursor: pointer; display: flex; align-items: center; gap: 9px; font-size: 12px;
-}
-.arena-lang-btn:hover { border-color: var(--play-green); }
-.arena-lang-btn img { width: 22px; height: 15px; object-fit: cover; }
-.arena-lang-btn:disabled { opacity: .5; }
-#arenaLangStatus { text-align: center; color: var(--text-secondary); font-size: 11px; margin-top: 14px; }
-
-#google_translate_element { position: absolute; left: -9999px; top: -9999px; }
-.goog-te-banner-frame, .goog-te-banner-frame.skiptranslate, iframe.goog-te-banner-frame { display: none !important; }
-.goog-tooltip, .goog-tooltip:hover { display: none !important; }
-.goog-text-highlight { background: transparent !important; box-shadow: none !important; }
-body { top: 0 !important; }
-
-body.google-traduzindo .play-header,
-html.translated-ltr .play-header,
-html.translated-rtl .play-header {
-    margin-top: 42px;
-    transition: margin-top .2s ease;
-}
-
-
-@media(max-width:450px) {
-    .direct-card { padding: 14px; }
-    .direct-game img { width: 68px; height: 68px; }
-    .package-item { gap: 8px; }
-    .package-download { padding: 9px 10px; font-size: .70rem; }
-}
-
-.yt-subscribe-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 7px 12px;
-    border-radius: 999px;
-    background: #ff0000;
-    color: #ffffff;
     font-size: .78rem;
-    font-weight: 700;
-    text-decoration: none;
-    line-height: 1;
-    box-shadow: 0 2px 8px rgba(255, 0, 0, .28);
-    transition: transform .15s ease, background .15s ease, box-shadow .15s ease;
-    white-space: nowrap;
+    line-height: 1.5;
 }
-.yt-subscribe-btn:hover {
-    background: #d90000;
-    box-shadow: 0 4px 12px rgba(255, 0, 0, .38);
+
+.direct-game {
+    display: flex;
+    align-items: center;
+    gap: 14px;
 }
-.yt-subscribe-btn:active {
-    transform: scale(.96);
-}
-.yt-subscribe-btn svg {
-    width: 17px;
-    height: 17px;
+
+.direct-game img {
+    width: 76px;
+    height: 76px;
+    object-fit: cover;
+    border-radius: 15px;
+    background: var(--bg-secondary);
     flex-shrink: 0;
 }
-body.google-traduzindo .play-header,
-html.translated-ltr .play-header,
-html.translated-rtl .play-header {
-    margin-top: 42px;
-    transition: margin-top .2s ease;
+
+.direct-game h2 {
+    font-size: 1.05rem;
+    color: var(--text-primary);
+    margin-bottom: 5px;
 }
 
-
-@keyframes arenaNeonCycle {
-    0%   { color: #00f5d4; text-shadow: 0 0 8px rgba(0,245,212,.65), 0 0 22px rgba(0,245,212,.35); }
-    25%  { color: #00bbf9; text-shadow: 0 0 8px rgba(0,187,249,.65), 0 0 22px rgba(0,187,249,.35); }
-    50%  { color: #f15bb5; text-shadow: 0 0 8px rgba(241,91,181,.65), 0 0 22px rgba(241,91,181,.35); }
-    75%  { color: #fee440; text-shadow: 0 0 8px rgba(254,228,64,.65), 0 0 22px rgba(254,228,64,.35); }
-    100% { color: #00f5d4; text-shadow: 0 0 8px rgba(0,245,212,.65), 0 0 22px rgba(0,245,212,.35); }
+.direct-game p {
+    font-size: .75rem;
+    color: var(--text-secondary);
+    margin-top: 3px;
 }
 
-.brand-logo .brand-title,
-.header-title strong,
-.arena-neon-title {
-    font-size: clamp(1.22rem, 2.5vw, 1.68rem) !important;
-    font-weight: 900 !important;
-    letter-spacing: 0.4px;
-    animation: arenaNeonCycle 5s linear infinite !important;
+.direct-card h3 {
+    font-size: .96rem;
+    color: var(--text-primary);
+    margin-bottom: 14px;
 }
 
-body.dark-theme,
-.dark-theme {
-    --bg-primary: #090c12;
-    --bg-card: #121722;
-    --bg-secondary: #192030;
-    --bg-chip: #212a3d;
-    --text-primary: #f4f7fb;
-    --text-secondary: #9aa7bd;
-    --border-color: #293347;
-    --shadow-sm: 0 2px 10px rgba(0, 0, 0, .45);
-    background-color: #090c12 !important;
-    color: #f4f7fb !important;
+.direct-field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 12px;
 }
 
-body.light-theme,
-.light-theme {
-    --bg-primary: #f5f7fb;
-    --bg-card: #ffffff;
-    --bg-secondary: #eef2f7;
-    --bg-chip: #e2e8f0;
-    --text-primary: #0f172a;
-    --text-secondary: #475569;
-    --border-color: #cbd5e1;
-    --shadow-sm: 0 2px 10px rgba(15, 23, 42, .08);
-    background-color: #f5f7fb !important;
-    color: #0f172a !important;
+.direct-field label {
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--text-primary);
 }
 
+.direct-field select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    border: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    font: inherit;
+    font-size: .82rem;
+}
+
+.direct-field select:focus {
+    border-color: var(--play-green);
+    outline: none;
+}
+
+.package-list {
+    display: grid;
+    gap: 10px;
+}
+
+.package-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 13px;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+}
+
+.package-item strong {
+    color: var(--text-primary);
+    font-size: .82rem;
+}
+
+.package-item small {
+    display: block;
+    color: var(--text-secondary);
+    font-size: .68rem;
+    margin-top: 4px;
+}
+
+.package-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 9px 15px;
+    border-radius: var(--radius-pill);
+    background: var(--play-green-soft);
+    color: var(--play-green);
+    font-size: .75rem;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .2s;
+}
+
+.package-download:hover {
+    background: var(--play-green);
+    color: white;
+}
+
+.package-download:active {
+    transform: scale(.96);
+}
+
+.package-download.copy-mode {
+    background: rgba(245, 158, 11, 0.16);
+    color: #f59e0b;
+    border: 1px solid rgba(245, 158, 11, 0.4);
+}
+
+.package-download.copy-mode:hover {
+    background: #f59e0b;
+    color: #111827;
+}
+
+.package-download.copy-mode.copied {
+    background: var(--play-green);
+    color: #ffffff;
+    border-color: var(--play-green);
+}
+
+/* AVISO E GUIA ANIMADO SVG ESTILO CHROME */
+
+.obb-guide-box {
+    margin-top: 14px;
+    padding: 14px;
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+.obb-guide-header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #f59e0b;
+    font-size: .82rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.obb-guide-text {
+    color: var(--text-secondary);
+    font-size: .75rem;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.obb-guide-svg-wrap {
+    width: 100%;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 1px solid var(--border-color);
+    background: #0d1117;
+}
+
+.obb-guide-svg-wrap svg {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+@keyframes tapPulse {
+    0%, 100% { transform: scale(1); opacity: 0.9; }
+    20% { transform: scale(0.92); opacity: 1; }
+    40% { transform: scale(1); opacity: 0.9; }
+}
+
+@keyframes pasteBlink {
+    0%, 25% { opacity: 0.25; }
+    35%, 85% { opacity: 1; }
+    100% { opacity: 0.25; }
+}
+
+@keyframes dlProgress {
+    0%, 30% { width: 14px; }
+    85%, 100% { width: 118px; }
+}
+
+.svg-tap-btn {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: tapPulse 4.5s infinite ease-in-out;
+}
+
+.svg-pasted-url {
+    animation: pasteBlink 4.5s infinite ease-in-out;
+}
+
+.svg-dl-bar {
+    animation: dlProgress 4.5s infinite ease-in-out;
+}
+
+/* CARTÃO TUTORIAL EM VÍDEO DENTRO DE "PRECISAS DE AJUDA?" */
+
+.yt-thumb-card {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: #0f131a;
+    text-decoration: none;
+    aspect-ratio: 16 / 9;
+}
+
+.yt-thumb-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.yt-play-center {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 66px;
+    height: 46px;
+    border-radius: 12px;
+    background: rgba(239, 68, 68, 0.95);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+.yt-play-center::after {
+    content: "";
+    margin-left: 4px;
+    border-style: solid;
+    border-width: 10px 0 10px 18px;
+    border-color: transparent transparent transparent #ffffff;
+}
+
+.yt-watch-badge {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 11px;
+    border-radius: 8px;
+    background: rgba(15, 23, 42, 0.92);
+    color: #ffffff;
+    font-size: .74rem;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.direct-message {
+    padding: 13px;
+    border-radius: var(--radius-md);
+    background: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    color: var(--text-secondary);
+    font-size: .78rem;
+    text-align: center;
+}
+
+.direct-back {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    color: var(--play-green);
+    font-size: .8rem;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+/* LANGUAGE POPUP */
+
+#arenaLanguagePopup {
+    position: fixed;
+    inset: 0;
+    z-index: 999999;
+    background: rgba(0,0,0,.78);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+}
+
+#arenaLanguagePopup.hidden {
+    display: none !important;
+}
+
+.arena-lang-card {
+    background: var(--bg-card, #151515);
+    color: var(--text-primary, white);
+    width: 100%;
+    max-width: 390px;
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color, #333);
+}
+
+.arena-lang-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.arena-lang-header h3 {
+    font-size: 17px;
+    margin: 0;
+}
+
+#arenaLangClose {
+    background: none;
+    border: none;
+    color: var(--text-primary);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+.arena-lang-desc {
+    color: var(--text-secondary);
+    font-size: 12px;
+    margin-bottom: 16px;
+}
+
+.arena-lang-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 9px;
+}
+
+.arena-lang-btn {
+    background: var(--bg-secondary);
+    color: var(--text-primary);
+    border: 1px solid var(--border-color);
+    border-radius: 9px;
+    padding: 11px 8px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+}
+
+.arena-lang-btn:hover {
+    border-color: var(--play-green);
+}
+
+.arena-lang-btn img {
+    width: 22px;
+    height: 15px;
+    object-fit: cover;
+}
+
+.arena-lang-btn:disabled {
+    opacity: .5;
+}
+
+#arenaLangStatus {
+    text-align: center;
+    color: var(--text-secondary);
+    font-size: 11px;
+    margin-top: 14px;
+}
+
+/* GOOGLE TRANSLATE */
+
+#google_translate_element {
+    position: absolute;
+    left: -9999px;
+    top: -9999px;
+}
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+}
+
+.goog-tooltip,
+.goog-tooltip:hover {
+    display: none !important;
+}
+
+.goog-text-highlight {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+body {
+    top: 0 !important;
+}
+
+@media(max-width:450px) {
+    .direct-card {
+        padding: 14px;
+    }
+
+    .direct-game img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .package-item {
+        gap: 8px;
+    }
+
+    .package-download {
+        padding: 9px 10px;
+        font-size: .70rem;
+    }
+}
 </style>
 </head>
 
@@ -316,38 +486,73 @@ body.light-theme,
 
 <header class="play-header">
     <div class="header-top-row">
+
         <a href="index.html" class="brand-logo">
-            <svg class="mdx-logo-svg" viewBox="0 0 64 64" width="34" height="34" xmlns="http://www.w3.org/2000/svg">
-                <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z" fill="#01875f"/>
-                <path d="M22 39H42L46 47H18L22 39Z" fill="#00a876"/>
-                <rect x="8" y="45" width="48" height="14" rx="3" fill="#181a1f"/>
-                <text x="32" y="55" font-family="Arial" font-weight="800" font-size="10.5" fill="#ffffff" text-anchor="middle">MDX</text>
+            <svg class="mdx-logo-svg"
+                 viewBox="0 0 64 64"
+                 width="34"
+                 height="34"
+                 xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z"
+                      fill="#01875f"/>
+                <path d="M22 39H42L46 47H18L22 39Z"
+                      fill="#00a876"/>
+                <rect x="8" y="45" width="48" height="14"
+                      rx="3" fill="#181a1f"/>
+                <text x="32" y="55"
+                      font-family="Arial"
+                      font-weight="800"
+                      font-size="10.5"
+                      fill="#ffffff"
+                      text-anchor="middle">MDX</text>
             </svg>
+
             <span class="brand-title">Arena Store</span>
         </a>
 
         <div class="header-actions">
-            <button id="openLangModalBtn" class="icon-pill-btn" type="button" aria-label="Change language">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+
+            <button id="openLangModalBtn"
+                    class="icon-pill-btn"
+                    type="button"
+                    aria-label="Change language">
+                <svg viewBox="0 0 24 24"
+                     width="18" height="18"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2">
                     <circle cx="12" cy="12" r="10"/>
                     <line x1="2" y1="12" x2="22" y2="12"/>
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                    <path d="M12 2a15.3 15.3 0 0 1 4 10
+                    15.3 15.3 0 0 1-4 10
+                    15.3 15.3 0 0 1-4-10
+                    15.3 15.3 0 0 1 4-10z"/>
                 </svg>
                 <span id="currentLangLabel">EN</span>
             </button>
 
-            <button id="themeToggleBtn" class="icon-circle-btn" type="button" aria-label="Toggle theme">
-                <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            <button id="themeToggleBtn"
+                    class="icon-circle-btn"
+                    type="button"
+                    aria-label="Toggle theme">
+                <svg id="themeIcon"
+                     viewBox="0 0 24 24"
+                     width="18" height="18"
+                     fill="none"
+                     stroke="currentColor"
+                     stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1
+                    11.21 3 7 7 0 0 0 21 12.79z"/>
                 </svg>
             </button>
 
-            <a href="https://youtube.com/@manguidx" target="_blank" rel="noopener noreferrer" class="yt-subscribe-btn" aria-label="YouTube @manguidx">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                    <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/>
-                </svg>
-                <span>Subscribe</span>
+            <a href="https://youtube.com/@manguidx"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="yt-subscribe-btn">
+                Subscribe
             </a>
+
         </div>
     </div>
 </header>
@@ -362,6 +567,7 @@ body.light-theme,
 
         <div class="direct-game">
             <img id="gameIcon" src="" alt="Game icon">
+
             <div>
                 <h2 id="gameTitle">A carregar...</h2>
                 <p id="gameCategory"></p>
@@ -373,21 +579,12 @@ body.light-theme,
     <section class="direct-card" id="compatibilityCard">
         <h3>Compatibilidade</h3>
 
-        <div class="detected-bar">
-            <div>
-                <strong>GPU detectada:</strong>
-                <span id="detectedGpuLabel">A detectar...</span>
-                <span class="detected-badge" id="detectedGpuBadge">AUTO</span>
-            </div>
-            <button type="button" class="toggle-others-btn" id="toggleOthersBtn" aria-expanded="false">
-                Mostrar outras GPUs
-            </button>
-        </div>
-
         <div class="direct-field">
-            <label for="gpuSelect">Selecciona a GPU do teu dispositivo (ou manter automático)</label>
+            <label for="gpuSelect">
+                Selecciona a GPU do teu dispositivo
+            </label>
+
             <select id="gpuSelect">
-                <option value="auto">Automático (Recomendado pela GPU detectada)</option>
                 <option value="universal">Pacote Universal</option>
                 <option value="adreno">Qualcomm Adreno</option>
                 <option value="mali">ARM Mali</option>
@@ -397,14 +594,89 @@ body.light-theme,
         </div>
 
         <p class="direct-hint">
-            As GPUs diferentes do teu dispositivo ficam desfocadas por segurança. Usa <strong>Mostrar outras GPUs</strong> ou o seletor manual para baixar para outro aparelho.
+            Se não souberes qual é a tua GPU, consulta as
+            especificações do teu processador.
         </p>
     </section>
 
     <section class="direct-card">
         <h3>Ficheiros disponíveis</h3>
+
         <div id="packageList" class="package-list">
             <p class="direct-hint">A carregar pacotes...</p>
+        </div>
+
+        <div id="obbGuideBox" class="obb-guide-box" hidden>
+            <div class="obb-guide-header">
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="8" x2="12" y2="12"></line>
+                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+                <span>Aviso importante sobre o ficheiro OBB / Dados</span>
+            </div>
+            <p class="obb-guide-text">
+                O clique directo em ficheiros OBB / ZIP / 7Z pode redirecionar para a página inicial. Toca em <strong>Copiar link</strong>, abre o <strong>Google Chrome</strong> e cola na barra de endereço para baixar.
+            </p>
+            <div class="obb-guide-svg-wrap" aria-label="Simulação animada estilo Google Chrome para baixar o ficheiro OBB">
+                <svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="680" height="190" rx="12" fill="#0d1117"/>
+
+                    <!-- PASSO 1: COPIAR LINK -->
+                    <rect x="14" y="16" width="204" height="158" rx="10" fill="#161b22" stroke="#30363d"/>
+                    <text x="26" y="36" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#f59e0b">1. COPIAR LINK</text>
+
+                    <rect x="24" y="48" width="184" height="62" rx="8" fill="#0d1117" stroke="#21262d"/>
+                    <text x="34" y="68" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#e6edf3">PACOTE OBB</text>
+                    <text x="34" y="83" font-family="Arial, sans-serif" font-size="9" fill="#8b949e">arquivo-jogo.zip</text>
+
+                    <g class="svg-tap-btn">
+                        <rect x="126" y="64" width="72" height="24" rx="12" fill="#f59e0b"/>
+                        <text x="162" y="80" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0d1117" text-anchor="middle">Copiar link</text>
+                    </g>
+
+                    <text x="116" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Toque em "Copiar link"</text>
+                    <text x="116" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">para guardar o URL</text>
+
+                    <!-- SETA 1 -> 2 -->
+                    <path d="M223 95 H235 M231 90 L236 95 L231 100" stroke="#3fb950" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- PASSO 2: JANELA ESTILO CHROME -->
+                    <rect x="238" y="16" width="204" height="158" rx="10" fill="#161b22" stroke="#30363d"/>
+                    <text x="250" y="36" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#58a6ff">2. COLAR NO CHROME</text>
+
+                    <rect x="248" y="46" width="184" height="64" rx="8" fill="#202124" stroke="#3c4043"/>
+                    <circle cx="260" cy="57" r="4.5" fill="#ea4335"/>
+                    <circle cx="272" cy="57" r="4.5" fill="#fbbc05"/>
+                    <circle cx="284" cy="57" r="4.5" fill="#34a853"/>
+                    <text x="422" y="60" font-family="Arial, sans-serif" font-size="9" fill="#9aa0a6" text-anchor="end">Chrome</text>
+
+                    <rect x="256" y="68" width="168" height="24" rx="12" fill="#303134" stroke="#5f6368"/>
+                    <text x="268" y="83" font-family="Arial, sans-serif" font-size="8.5" fill="#e8eaed" class="svg-pasted-url">https://exemplo.com/arquivo-obb.zip</text>
+
+                    <text x="340" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Cole na barra de endereço</text>
+                    <text x="340" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">e toque em Ir / Enter</text>
+
+                    <!-- SETA 2 -> 3 -->
+                    <path d="M447 95 H459 M455 90 L460 95 L455 100" stroke="#3fb950" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+                    <!-- PASSO 3: DOWNLOAD INICIA -->
+                    <rect x="462" y="16" width="204" height="158" rx="10" fill="#161b22" stroke="#30363d"/>
+                    <text x="474" y="36" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#3fb950">3. DOWNLOAD INICIA</text>
+
+                    <rect x="472" y="48" width="184" height="62" rx="8" fill="#0d1117" stroke="#238636"/>
+                    <circle cx="490" cy="70" r="10" fill="rgba(63,185,80,0.18)"/>
+                    <path d="M490 65 V74 M486 70 L490 74 L494 70" stroke="#3fb950" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="506" y="69" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#e6edf3">Baixando ficheiro...</text>
+                    <text x="506" y="82" font-family="Arial, sans-serif" font-size="8.5" fill="#8b949e">arquivo-obb.zip</text>
+
+                    <rect x="484" y="92" width="118" height="6" rx="3" fill="#21262d"/>
+                    <rect x="484" y="92" width="14" height="6" rx="3" fill="#3fb950" class="svg-dl-bar"/>
+
+                    <text x="564" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">O navegador inicia o</text>
+                    <text x="564" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">download normalmente</text>
+                </svg>
+            </div>
         </div>
     </section>
 
@@ -413,36 +685,95 @@ body.light-theme,
         <div id="extrasList" class="package-list"></div>
     </section>
 
-    <section class="direct-card" id="tutorialCard" hidden>
+    <section class="direct-card" id="helpVideoCard" hidden>
         <h3>Precisas de ajuda?</h3>
-        <p class="direct-hint">Assiste ao tutorial de instalação deste jogo.</p>
-        <a id="tutorialLink" class="direct-tutorial" target="_blank" rel="noopener noreferrer">Ver tutorial</a>
+
+        <p class="direct-hint">
+            Assiste ao tutorial em vídeo de como fazer o download e instalação.
+        </p>
+
+        <a id="ytTutorialLink"
+           class="yt-thumb-card"
+           target="_blank"
+           rel="noopener noreferrer">
+            <img id="ytTutorialThumb" src="" alt="Tutorial em vídeo no YouTube">
+            <span class="yt-play-center" aria-hidden="true"></span>
+            <span class="yt-watch-badge">▶ Ver no YouTube</span>
+        </a>
     </section>
 
-    <a href="index.html" class="direct-back">← Voltar à Arena Store</a>
+    <a href="index.html" class="direct-back">
+        ← Voltar à Arena Store
+    </a>
 
 </main>
+<!-- LANGUAGE POPUP -->
 
 <div id="arenaLanguagePopup" class="hidden">
+
     <div class="arena-lang-card">
+
         <div class="arena-lang-header">
             <h3>🌍 Choose your language</h3>
             <button id="arenaLangClose" type="button">&times;</button>
         </div>
-        <p class="arena-lang-desc">Translate Arena Store automatically</p>
+
+        <p class="arena-lang-desc">
+            Translate Arena Store automatically
+        </p>
+
         <div class="arena-lang-grid">
-            <button class="arena-lang-btn" data-lang="en"><img src="https://flagcdn.com/us.svg" alt="USA"> English</button>
-            <button class="arena-lang-btn" data-lang="pt"><img src="https://flagcdn.com/br.svg" alt="Brasil"> Português</button>
-            <button class="arena-lang-btn" data-lang="es"><img src="https://flagcdn.com/es.svg" alt="España"> Español</button>
-            <button class="arena-lang-btn" data-lang="ru"><img src="https://flagcdn.com/ru.svg" alt="Russia"> Русский</button>
-            <button class="arena-lang-btn" data-lang="ar"><img src="https://flagcdn.com/sa.svg" alt="Saudi Arabia"> العربية</button>
-            <button class="arena-lang-btn" data-lang="hi"><img src="https://flagcdn.com/in.svg" alt="India"> हिन्दी</button>
-            <button class="arena-lang-btn" data-lang="id"><img src="https://flagcdn.com/id.svg" alt="Indonesia"> Indonesia</button>
-            <button class="arena-lang-btn" data-lang="fr"><img src="https://flagcdn.com/fr.svg" alt="France"> Français</button>
+
+            <button class="arena-lang-btn" data-lang="en">
+                <img src="https://flagcdn.com/us.svg" alt="USA">
+                English
+            </button>
+
+            <button class="arena-lang-btn" data-lang="pt">
+                <img src="https://flagcdn.com/br.svg" alt="Brasil">
+                Português
+            </button>
+
+            <button class="arena-lang-btn" data-lang="es">
+                <img src="https://flagcdn.com/es.svg" alt="España">
+                Español
+            </button>
+
+            <button class="arena-lang-btn" data-lang="ru">
+                <img src="https://flagcdn.com/ru.svg" alt="Russia">
+                Русский
+            </button>
+
+            <button class="arena-lang-btn" data-lang="ar">
+                <img src="https://flagcdn.com/sa.svg" alt="Saudi Arabia">
+                العربية
+            </button>
+
+            <button class="arena-lang-btn" data-lang="hi">
+                <img src="https://flagcdn.com/in.svg" alt="India">
+                हिन्दी
+            </button>
+
+            <button class="arena-lang-btn" data-lang="id">
+                <img src="https://flagcdn.com/id.svg" alt="Indonesia">
+                Indonesia
+            </button>
+
+            <button class="arena-lang-btn" data-lang="fr">
+                <img src="https://flagcdn.com/fr.svg" alt="France">
+                Français
+            </button>
+
         </div>
-        <div id="arenaLangStatus">Select your preferred language</div>
+
+        <div id="arenaLangStatus">
+            Select your preferred language
+        </div>
+
     </div>
 </div>
+
+<!-- GAME DATA -->
 
 <script src="games-data.js"></script>
 
@@ -452,105 +783,248 @@ body.light-theme,
 
     const params = new URLSearchParams(location.search);
     const gameId = params.get("id");
-    const games = Array.isArray(window.ARENA_GAMES) ? window.ARENA_GAMES : [];
+
+    const games = Array.isArray(window.ARENA_GAMES)
+        ? window.ARENA_GAMES
+        : [];
+
     const game = games.find(item => item.id === gameId);
 
     const packageList = document.getElementById("packageList");
     const gpuSelect = document.getElementById("gpuSelect");
-    const toggleOthersBtn = document.getElementById("toggleOthersBtn");
-    const detectedGpuLabel = document.getElementById("detectedGpuLabel");
-    const detectedGpuBadge = document.getElementById("detectedGpuBadge");
-
-    let showOthers = false;
-
-    const GPU_LABELS = {
-        adreno: "Qualcomm Adreno",
-        mali: "ARM Mali",
-        powervr: "PowerVR",
-        tegra: "NVIDIA Tegra",
-        universal: "Pacote Universal"
-    };
-
-    const FILE_LABELS = {
-        apk: "APK", obb: "OBB", data: "DATA", zip: "ZIP", iso: "ISO", rar: "RAR", sevenz: "7Z"
-    };
+    const obbGuideBox = document.getElementById("obbGuideBox");
 
     function validUrl(value) {
         try {
             const url = new URL(value);
-            return ["http:", "https:"].includes(url.protocol) ? url.href : null;
-        } catch { return null; }
-    }
 
-    function detectDeviceGpu() {
-        try {
-            const canvas = document.createElement("canvas");
-            const gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
-            if (!gl) return { gpu: null, raw: "WebGL indisponível" };
-
-            const ext = gl.getExtension("WEBGL_debug_renderer_info");
-            const renderer = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) || "") : "";
-            const lower = renderer.toLowerCase();
-
-            if (lower.includes("adreno")) return { gpu: "adreno", raw: renderer };
-            if (lower.includes("mali") || lower.includes("immortalis")) return { gpu: "mali", raw: renderer };
-            if (lower.includes("powervr") || lower.includes("img")) return { gpu: "powervr", raw: renderer };
-            if (lower.includes("tegra") || lower.includes("nvidia")) return { gpu: "tegra", raw: renderer };
-
-            return { gpu: null, raw: renderer || "Não identificada" };
+            return ["http:", "https:"].includes(url.protocol)
+                ? url.href
+                : null;
         } catch {
-            return { gpu: null, raw: "Bloqueada pelo navegador" };
+            return null;
         }
     }
 
-    const detected = detectDeviceGpu();
-    detectedGpuLabel.textContent = detected.raw;
-    detectedGpuBadge.textContent = detected.gpu ? GPU_LABELS[detected.gpu] : "MANUAL";
+    function isObbOrArchiveKey(key, url) {
+        const lowerKey = key.toLowerCase();
+        const isNonApkKey = ["obb", "data", "zip", "iso", "rar", "sevenz", "7z"].includes(lowerKey);
+        const isApkFile = /\.apk(\?|$)/i.test(url);
+        return isNonApkKey && !isApkFile;
+    }
+
+    async function copyUrlToClipboard(text, button) {
+        try {
+            if (navigator.clipboard && window.isSecureContext) {
+                await navigator.clipboard.writeText(text);
+            } else {
+                const temp = document.createElement("textarea");
+                temp.value = text;
+                temp.style.position = "fixed";
+                temp.style.opacity = "0";
+                document.body.appendChild(temp);
+                temp.select();
+                document.execCommand("copy");
+                temp.remove();
+            }
+
+            button.classList.add("copied");
+            button.textContent = "Link Copiado!";
+
+            setTimeout(() => {
+                button.classList.remove("copied");
+                button.textContent = "Copiar link";
+            }, 2400);
+        } catch {
+            button.textContent = "Erro ao copiar";
+            setTimeout(() => {
+                button.textContent = "Copiar link";
+            }, 2200);
+        }
+    }
 
     function showMessage(message) {
         packageList.replaceChildren();
-        const el = document.createElement("div");
-        el.className = "direct-message";
-        el.textContent = message;
-        packageList.appendChild(el);
+
+        const element = document.createElement("div");
+        element.className = "direct-message";
+        element.textContent = message;
+
+        packageList.appendChild(element);
+        if (obbGuideBox) obbGuideBox.hidden = true;
     }
 
     if (!gameId || !game) {
-        document.getElementById("gameTitle").textContent = "Jogo não encontrado";
-        showMessage("Não foi possível encontrar este jogo. Verifica o link de download.");
+        document.getElementById("gameTitle").textContent =
+            "Jogo não encontrado";
+
+        showMessage(
+            "Não foi possível encontrar este jogo. Verifica o link de download."
+        );
+
         document.getElementById("compatibilityCard").hidden = true;
         return;
     }
 
     document.title = game.title + " | Arena Store";
+
     document.getElementById("gameTitle").textContent = game.title;
-    document.getElementById("gameCategory").textContent = game.category || "";
-    document.getElementById("gameSize").textContent = game.size || "";
+
+    document.getElementById("gameCategory").textContent =
+        game.category || "";
+
+    document.getElementById("gameSize").textContent =
+        game.size || "";
 
     const gameIcon = document.getElementById("gameIcon");
+
     gameIcon.src = validUrl(game.icon || "") || "";
     gameIcon.alt = game.title;
-    gameIcon.onerror = () => gameIcon.removeAttribute("src");
 
-    function buildFilesList(packObj) {
-        const list = document.createElement("div");
-        list.className = "package-list";
-        let count = 0;
+    gameIcon.onerror = () => {
+        gameIcon.removeAttribute("src");
+    };
 
-        Object.entries(packObj || {}).forEach(([key, value]) => {
+    // PACOTES
+
+    function getPackages(gpu) {
+        const config = game.downloadConfig || {};
+        const direct = config.directPackages;
+
+        if (direct && Object.keys(direct).length) {
+            return direct;
+        }
+
+        const gpuPackages = game.gpuPackages || {};
+        const universal = game.universalPackages || {};
+
+        if (Object.keys(gpuPackages).length) {
+            if (gpu !== "universal" && gpuPackages[gpu]) {
+                return gpuPackages[gpu];
+            }
+
+            return Object.keys(universal).length
+                ? universal
+                : null;
+        }
+
+        return Object.keys(universal).length
+            ? universal
+            : null;
+    }
+
+    // RENDERIZAR DOWNLOADS
+
+    function renderPackages() {
+        const packages = getPackages(gpuSelect.value);
+
+        packageList.replaceChildren();
+
+        if (!packages || typeof packages !== "object") {
+            showMessage(
+                "Não existem ficheiros configurados para esta GPU."
+            );
+            return;
+        }
+
+        const labels = {
+            apk: "APK",
+            obb: "OBB",
+            data: "DATA",
+            zip: "ZIP",
+            iso: "ISO",
+            rar: "RAR",
+            sevenz: "7Z"
+        };
+
+        let total = 0;
+        let hasObbOrArchive = false;
+
+        Object.entries(packages).forEach(([key, value]) => {
             if (typeof value !== "string" || !value.trim()) return;
+
             const url = validUrl(value);
             if (!url) return;
+
+            const copyOnly = isObbOrArchiveKey(key, url);
+            if (copyOnly) hasObbOrArchive = true;
 
             const item = document.createElement("div");
             item.className = "package-item";
 
             const info = document.createElement("div");
+
             const title = document.createElement("strong");
-            title.textContent = FILE_LABELS[key.toLowerCase()] || key.toUpperCase();
-            const desc = document.createElement("small");
-            desc.textContent = "Ficheiro disponível";
-            info.append(title, desc);
+            title.textContent =
+                labels[key.toLowerCase()] ||
+                key.toUpperCase();
+
+            const description = document.createElement("small");
+            description.textContent = copyOnly
+                ? "Copia o link e cola na barra do Chrome"
+                : "Ficheiro disponível";
+
+            info.append(title, description);
+
+            if (copyOnly) {
+                const copyBtn = document.createElement("button");
+                copyBtn.type = "button";
+                copyBtn.className = "package-download copy-mode";
+                copyBtn.textContent = "Copiar link";
+                copyBtn.addEventListener("click", () => {
+                    copyUrlToClipboard(url, copyBtn);
+                });
+                item.append(info, copyBtn);
+            } else {
+                const link = document.createElement("a");
+                link.className = "package-download";
+                link.href = url;
+                link.target = "_blank";
+                link.rel = "noopener noreferrer";
+                link.textContent = "Descarregar";
+                item.append(info, link);
+            }
+
+            packageList.appendChild(item);
+            total++;
+        });
+
+        if (obbGuideBox) {
+            obbGuideBox.hidden = !hasObbOrArchive;
+        }
+
+        if (!total) {
+            showMessage(
+                "Não existem links válidos configurados para este pacote."
+            );
+        }
+    }
+
+    gpuSelect.addEventListener("change", renderPackages);
+
+    // EXTRAS / LEGENDAS
+
+    function renderExtras() {
+        const extras = Array.isArray(game.extras)
+            ? game.extras
+            : [];
+
+        const card = document.getElementById("extrasCard");
+        const container = document.getElementById("extrasList");
+
+        container.replaceChildren();
+
+        extras.forEach(extra => {
+            if (!extra.label || !extra.url) return;
+
+            const url = validUrl(extra.url);
+            if (!url) return;
+
+            const item = document.createElement("div");
+            item.className = "package-item";
+
+            const title = document.createElement("strong");
+            title.textContent = extra.label;
 
             const link = document.createElement("a");
             link.className = "package-download";
@@ -559,120 +1033,6 @@ body.light-theme,
             link.rel = "noopener noreferrer";
             link.textContent = "Descarregar";
 
-            item.append(info, link);
-            list.appendChild(item);
-            count++;
-        });
-
-        return count ? list : null;
-    }
-
-    function renderPackages() {
-        const config = game.downloadConfig || {};
-        const direct = config.directPackages;
-        const gpuPackages = game.gpuPackages || {};
-        const universal = game.universalPackages || {};
-        const hasGpu = Object.keys(gpuPackages).length > 0;
-        const hasUniversal = Object.keys(universal).length > 0;
-
-        packageList.replaceChildren();
-
-        if (direct && Object.keys(direct).length) {
-            const files = buildFilesList(direct);
-            if (files) packageList.appendChild(files);
-            else showMessage("Não existem links válidos configurados.");
-            return;
-        }
-
-        if (!hasGpu) {
-            if (!hasUniversal) {
-                showMessage("Não existem ficheiros configurados para este jogo.");
-                return;
-            }
-            const files = buildFilesList(universal);
-            if (files) packageList.appendChild(files);
-            else showMessage("Não existem links válidos configurados.");
-            return;
-        }
-
-        const mode = gpuSelect.value;
-        const activeGpu = mode === "auto" ? detected.gpu : mode;
-
-        const grid = document.createElement("div");
-        grid.className = "gpu-groups-grid";
-        grid.dataset.showOthers = String(showOthers);
-
-        const entries = Object.entries(gpuPackages);
-        if (hasUniversal) entries.push(["universal", universal]);
-
-        let renderedGroups = 0;
-
-        entries.forEach(([key, pack]) => {
-            const files = buildFilesList(pack);
-            if (!files) return;
-
-            const isMatch = Boolean(activeGpu && key === activeGpu);
-            const shouldBlur = Boolean(activeGpu && !isMatch);
-
-            const box = document.createElement("div");
-            box.className = "gpu-group-box";
-            if (isMatch) box.classList.add("is-recommended");
-            if (shouldBlur) box.classList.add("is-blurred");
-
-            const header = document.createElement("div");
-            header.className = "gpu-group-header";
-
-            const title = document.createElement("strong");
-            title.textContent = GPU_LABELS[key] || key.toUpperCase();
-
-            const tag = document.createElement("span");
-            tag.className = "gpu-tag";
-            tag.textContent = isMatch
-                ? (mode === "auto" ? "Recomendado (detectado)" : "Selecionado")
-                : "Outra GPU";
-
-            header.append(title, tag);
-            box.append(header, files);
-            grid.appendChild(box);
-            renderedGroups++;
-        });
-
-        if (!renderedGroups) {
-            showMessage("Não existem links válidos configurados para este pacote.");
-            return;
-        }
-
-        packageList.appendChild(grid);
-    }
-
-    toggleOthersBtn.addEventListener("click", () => {
-        showOthers = !showOthers;
-        toggleOthersBtn.setAttribute("aria-expanded", String(showOthers));
-        toggleOthersBtn.textContent = showOthers ? "Desfocar outras GPUs" : "Mostrar outras GPUs";
-        renderPackages();
-    });
-
-    gpuSelect.addEventListener("change", renderPackages);
-
-    function renderExtras() {
-        const extras = Array.isArray(game.extras) ? game.extras : [];
-        const card = document.getElementById("extrasCard");
-        const container = document.getElementById("extrasList");
-        container.replaceChildren();
-
-        extras.forEach(extra => {
-            if (!extra.label || !extra.url) return;
-            const url = validUrl(extra.url);
-            if (!url) return;
-
-            const item = document.createElement("div");
-            item.className = "package-item";
-            const title = document.createElement("strong");
-            title.textContent = extra.label;
-            const link = document.createElement("a");
-            link.className = "package-download";
-            link.href = url; link.target = "_blank"; link.rel = "noopener noreferrer";
-            link.textContent = "Descarregar";
             item.append(title, link);
             container.appendChild(item);
         });
@@ -680,146 +1040,279 @@ body.light-theme,
         card.hidden = container.children.length === 0;
     }
 
-    function renderTutorial() {
-        const tutorial = game.downloadConfig?.tutorial;
-        const card = document.getElementById("tutorialCard");
-        const link = document.getElementById("tutorialLink");
-        const url = validUrl(tutorial || "");
-        if (!url) { card.hidden = true; return; }
-        link.href = url;
-        card.hidden = false;
-    }
-
     renderPackages();
     renderExtras();
-    renderTutorial();
+
 })();
 </script>
-
+<!-- APP SCRIPT -->
 <script src="app.js"></script>
+
+<!-- GOOGLE TRANSLATE -->
 
 <script>
 (function () {
     "use strict";
+
     const STORAGE_KEY = "arenaLanguage";
+
     const popup = document.getElementById("arenaLanguagePopup");
     const openButton = document.getElementById("openLangModalBtn");
     const closeButton = document.getElementById("arenaLangClose");
     const status = document.getElementById("arenaLangStatus");
     const langLabel = document.getElementById("currentLangLabel");
-    const supportedLanguages = ["en", "pt", "es", "ru", "ar", "hi", "id", "fr"];
-    const labels = { en: "EN", pt: "PT", es: "ES", ru: "RU", ar: "AR", hi: "HI", id: "ID", fr: "FR" };
+
+    const supportedLanguages = [
+        "en", "pt", "es", "ru", "ar", "hi", "id", "fr"
+    ];
+
+    const labels = {
+        en: "EN",
+        pt: "PT",
+        es: "ES",
+        ru: "RU",
+        ar: "AR",
+        hi: "HI",
+        id: "ID",
+        fr: "FR"
+    };
+
     let selectedLanguage = null;
 
-    try { selectedLanguage = localStorage.getItem(STORAGE_KEY); } catch { selectedLanguage = null; }
-    if (!supportedLanguages.includes(selectedLanguage)) selectedLanguage = null;
+    try {
+        selectedLanguage = localStorage.getItem(STORAGE_KEY);
+    } catch (error) {
+        selectedLanguage = null;
+    }
+
+    if (!supportedLanguages.includes(selectedLanguage)) {
+        selectedLanguage = null;
+    }
 
     function setLanguageCookie(language) {
         const cookieValue = "/en/" + language;
-        document.cookie = "googtrans=" + cookieValue + ";path=/;max-age=31536000;SameSite=Lax";
-        document.cookie = "googtrans=" + cookieValue + ";path=/;domain=" + location.hostname + ";max-age=31536000;SameSite=Lax";
-    }
-    function updateLanguageLabel(language) { if (langLabel) langLabel.textContent = labels[language] || "EN"; }
-    function openPopup() { popup.classList.remove("hidden"); }
-    function closePopup() { popup.classList.add("hidden"); }
 
-    if (openButton) openButton.addEventListener("click", openPopup);
-    if (closeButton) closeButton.addEventListener("click", closePopup);
+        document.cookie =
+            "googtrans=" + cookieValue + ";path=/;max-age=31536000;SameSite=Lax";
+
+        document.cookie =
+            "googtrans=" + cookieValue +
+            ";path=/;domain=" + location.hostname +
+            ";max-age=31536000;SameSite=Lax";
+    }
+
+    function updateLanguageLabel(language) {
+        if (langLabel) {
+            langLabel.textContent = labels[language] || "EN";
+        }
+    }
+
+    function openPopup() {
+        popup.classList.remove("hidden");
+    }
+
+    function closePopup() {
+        popup.classList.add("hidden");
+    }
+
+    if (openButton) {
+        openButton.addEventListener("click", openPopup);
+    }
+
+    if (closeButton) {
+        closeButton.addEventListener("click", closePopup);
+    }
+
+    // RESTAURAR IDIOMA GUARDADO
+
     updateLanguageLabel(selectedLanguage || "en");
-    if (!selectedLanguage) setTimeout(openPopup, 1500);
+
+    // MOSTRAR POPUP APENAS NA PRIMEIRA VISITA
+
+    if (!selectedLanguage) {
+        setTimeout(openPopup, 1500);
+    }
+
+    // ESPERAR GOOGLE TRANSLATE
 
     function waitForGoogleTranslate() {
         return new Promise((resolve, reject) => {
             let attempts = 0;
+
             const timer = setInterval(() => {
                 const select = document.querySelector(".goog-te-combo");
-                if (select) { clearInterval(timer); resolve(select); return; }
-                if (++attempts >= 100) { clearInterval(timer); reject(new Error("Google Translate unavailable")); }
+
+                if (select) {
+                    clearInterval(timer);
+                    resolve(select);
+                    return;
+                }
+
+                attempts++;
+
+                if (attempts >= 100) {
+                    clearInterval(timer);
+                    reject(new Error("Google Translate unavailable"));
+                }
+
             }, 200);
         });
     }
 
+    // APLICAR IDIOMA
+
     async function applyLanguage(language, save = true) {
         if (!supportedLanguages.includes(language)) return;
+
         status.textContent = "Loading translation...";
+
         const buttons = document.querySelectorAll(".arena-lang-btn");
-        buttons.forEach(b => b.disabled = true);
+
+        buttons.forEach(button => {
+            button.disabled = true;
+        });
+
         try {
             const select = await waitForGoogleTranslate();
-            if (save) { try { localStorage.setItem(STORAGE_KEY, language); } catch {} }
+
+            if (save) {
+                try {
+                    localStorage.setItem(STORAGE_KEY, language);
+                } catch (error) {
+                    console.warn("Could not save language.", error);
+                }
+            }
+
             selectedLanguage = language;
+
             setLanguageCookie(language);
             updateLanguageLabel(language);
+
             select.value = language;
-            select.dispatchEvent(new Event("change", { bubbles: true }));
+
+            select.dispatchEvent(new Event("change", {
+                bubbles: true
+            }));
+
             status.textContent = "Translation selected!";
+
             setTimeout(closePopup, 700);
-        } catch {
-            status.textContent = "Translation unavailable. Try again.";
+
+        } catch (error) {
+            status.textContent =
+                "Translation unavailable. Try again.";
+
+            console.error(error);
+
         } finally {
-            buttons.forEach(b => b.disabled = false);
+            buttons.forEach(button => {
+                button.disabled = false;
+            });
         }
     }
 
-    document.querySelectorAll(".arena-lang-btn").forEach(b => b.addEventListener("click", function () { applyLanguage(this.dataset.lang, true); }));
-    if (selectedLanguage) window.addEventListener("load", () => applyLanguage(selectedLanguage, false));
-    popup.addEventListener("click", function (e) { if (e.target === popup) closePopup(); });
-    window.ArenaChangeLanguage = openPopup;
+    // BOTÕES DE IDIOMA
+
+    document.querySelectorAll(".arena-lang-btn").forEach(button => {
+        button.addEventListener("click", function () {
+            applyLanguage(this.dataset.lang, true);
+        });
+    });
+
+    // RESTAURAR AUTOMATICAMENTE O IDIOMA NAS OUTRAS PÁGINAS
+
+    if (selectedLanguage) {
+        window.addEventListener("load", () => {
+            applyLanguage(selectedLanguage, false);
+        });
+    }
+
+    // FECHAR POPUP AO CLICAR FORA
+
+    popup.addEventListener("click", function (event) {
+        if (event.target === popup) {
+            closePopup();
+        }
+    });
+
+    // EXPOR FUNÇÃO PARA ALTERAÇÃO MANUAL
+
+    window.ArenaChangeLanguage = function () {
+        openPopup();
+    };
+
 })();
+
+// ESCONDER BARRA DO GOOGLE
 
 (function () {
     function adjustTranslate() {
-        const translated = document.documentElement.classList.contains("translated-ltr") || document.documentElement.classList.contains("translated-rtl");
+        const translated =
+            document.documentElement.classList.contains("translated-ltr") ||
+            document.documentElement.classList.contains("translated-rtl");
+
         document.body.classList.toggle("google-traduzindo", translated);
     }
-    new MutationObserver(adjustTranslate).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
+
+    new MutationObserver(adjustTranslate).observe(
+        document.documentElement,
+        {
+            attributes: true,
+            attributeFilter: ["class"]
+        }
+    );
+
     adjustTranslate();
 })();
 </script>
 
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<!-- LOAD GOOGLE TRANSLATE -->
+
+<script
+src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
+</script>
+
 <script>
 function googleTranslateElementInit() {
-    new google.translate.TranslateElement({ pageLanguage: "en", includedLanguages: "en,pt,es,ru,ar,hi,id,fr", autoDisplay: false }, "google_translate_element");
+    new google.translate.TranslateElement({
+        pageLanguage: "en",
+        includedLanguages: "en,pt,es,ru,ar,hi,id,fr",
+        autoDisplay: false
+    }, "google_translate_element");
 }
 </script>
 
-
+<!-- LINK DO VÍDEO DO YOUTUBE (COLAR AQUI ANTES DE </body>) -->
 <script>
 (function () {
-    const THEME_KEY = "arena_store_theme";
-    const body = document.body;
-    const btn = document.getElementById("themeToggleBtn");
-    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    "use strict";
 
-    function applyArenaTheme(theme) {
-        const isDark = theme === "dark";
-        body.classList.remove("dark-theme", "light-theme");
-        body.classList.add(isDark ? "dark-theme" : "light-theme");
-        body.setAttribute("data-theme", isDark ? "dark" : "light");
-        document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
-        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#090c12" : "#f5f7fb");
-        const icon = document.getElementById("themeIcon");
-        if (icon) {
-            icon.innerHTML = isDark
-                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
-                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
-        }
-        try { localStorage.setItem(THEME_KEY, isDark ? "dark" : "light"); } catch {}
+    // Cole aqui o link do vídeo do YouTube:
+    const YOUTUBE_TUTORIAL_URL = "https://youtu.be/jf4brC-kQ2k?is=AdLdXUcab0BWWE42";
+
+    const card = document.getElementById("helpVideoCard");
+    const link = document.getElementById("ytTutorialLink");
+    const thumb = document.getElementById("ytTutorialThumb");
+
+    if (!card || !link || !thumb || !YOUTUBE_TUTORIAL_URL.trim()) {
+        return;
     }
 
-    let saved = "light";
-    try { saved = localStorage.getItem(THEME_KEY) || localStorage.getItem("arenaTheme") || "light"; } catch {}
-    applyArenaTheme(saved === "dark" ? "dark" : "light");
+    const rawUrl = YOUTUBE_TUTORIAL_URL.trim();
+    const match = rawUrl.match(/(?:youtube\.com\/(?:watch\?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,})/);
+    const videoId = match ? match[1] : "";
 
-    if (btn) {
-        btn.addEventListener("click", function (e) {
-            e.preventDefault();
-            e.stopImmediatePropagation();
-            const next = body.classList.contains("dark-theme") ? "light" : "dark";
-            applyArenaTheme(next);
-        }, true);
+    if (!videoId) {
+        return;
     }
+
+    link.href = rawUrl;
+    thumb.src = "https://i.ytimg.com/vi/" + videoId + "/hqdefault.jpg";
+    thumb.onerror = function () {
+        thumb.src = "https://i.ytimg.com/vi/" + videoId + "/mqdefault.jpg";
+    };
+
+    card.hidden = false;
 })();
 </script>
 
