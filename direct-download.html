@@ -3,12 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0a0d14" id="themeColor">
+<meta name="theme-color" content="#ffffff" id="themeColor">
 
 <title>Direct Download | Arena Store</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="seasonal.css">
 
 <style>
 /* DIRECT DOWNLOAD - ARENA STORE */
@@ -179,6 +180,58 @@
     color: #ffffff;
     border-color: var(--play-green);
 }
+
+
+/* SMART GPU RECOMMENDATION */
+.gpu-detection-status {
+    display:flex;
+    align-items:center;
+    gap:9px;
+    margin:12px 0 8px;
+    padding:11px 12px;
+    border:1px solid rgba(22,163,74,.24);
+    border-radius:12px;
+    background:rgba(22,163,74,.07);
+    color:var(--text-primary);
+    font-size:.78rem;
+    line-height:1.45;
+}
+.gpu-status-dot {
+    width:9px;height:9px;flex:0 0 9px;border-radius:50%;
+    background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.12);
+}
+.gpu-status-dot.is-unknown {background:#d97706;box-shadow:0 0 0 4px rgba(217,119,6,.12)}
+.gpu-recommended-banner {
+    display:flex;align-items:flex-start;gap:10px;
+    padding:12px;margin:0 0 12px;border-radius:12px;
+    background:rgba(22,163,74,.08);
+    border:1px solid rgba(22,163,74,.28);
+}
+.gpu-recommended-banner strong {display:block;color:var(--text-primary);font-size:.82rem}
+.gpu-recommended-banner small {display:block;color:var(--text-secondary);font-size:.7rem;margin-top:3px;line-height:1.45}
+.gpu-recommended-icon {color:#16a34a;font-size:1.15rem;line-height:1}
+.gpu-alternatives-toggle {
+    width:100%;margin-top:12px;padding:11px 13px;border-radius:11px;
+    border:1px solid var(--border-color);background:var(--bg-secondary);
+    color:var(--text-primary);font:inherit;font-size:.78rem;font-weight:700;
+    cursor:pointer;text-align:left;display:flex;justify-content:space-between;align-items:center;
+}
+.gpu-alternatives {display:grid;gap:9px;margin-top:10px}
+.gpu-alternatives[hidden] {display:none}
+.gpu-alternative-card {
+    pointer-events:none;
+    padding:11px;border:1px solid var(--border-color);border-radius:11px;
+    background:var(--bg-secondary);opacity:.62;filter:blur(1.1px);
+    transition:opacity .2s,filter .2s;
+}
+.gpu-alternative-card.is-revealed {opacity:1;filter:none;pointer-events:auto}
+.gpu-alternative-card strong {display:block;color:var(--text-primary);font-size:.78rem}
+.gpu-alternative-card small {display:block;color:var(--text-secondary);font-size:.68rem;margin:4px 0 9px}
+.gpu-alternative-card .package-list {margin-top:8px}
+.gpu-alternative-card .package-item {background:var(--bg-card);padding:9px}
+.gpu-alternative-card .package-item strong {font-size:.75rem}
+.gpu-alternative-card .package-download {padding:8px 11px;font-size:.7rem}
+.gpu-alternative-overlay-note {font-size:.68rem;color:var(--text-secondary);margin:7px 1px 0}
 
 /* AVISO E GUIA ANIMADO SVG ESTILO CHROME */
 
@@ -484,77 +537,26 @@ body {
 
 <div id="google_translate_element"></div>
 
-<header class="play-header">
-    <div class="header-top-row">
-
-        <a href="index.html" class="brand-logo">
-            <svg class="mdx-logo-svg"
-                 viewBox="0 0 64 64"
-                 width="34"
-                 height="34"
-                 xmlns="http://www.w3.org/2000/svg">
-                <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z"
-                      fill="#01875f"/>
-                <path d="M22 39H42L46 47H18L22 39Z"
-                      fill="#00a876"/>
-                <rect x="8" y="45" width="48" height="14"
-                      rx="3" fill="#181a1f"/>
-                <text x="32" y="55"
-                      font-family="Arial"
-                      font-weight="800"
-                      font-size="10.5"
-                      fill="#ffffff"
-                      text-anchor="middle">MDX</text>
-            </svg>
-
-            <span class="brand-title">Arena Store</span>
-        </a>
-
-        <div class="header-actions">
-
-            <button id="openLangModalBtn"
-                    class="icon-pill-btn"
-                    type="button"
-                    aria-label="Change language">
-                <svg viewBox="0 0 24 24"
-                     width="18" height="18"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="2">
-                    <circle cx="12" cy="12" r="10"/>
-                    <line x1="2" y1="12" x2="22" y2="12"/>
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10
-                    15.3 15.3 0 0 1-4 10
-                    15.3 15.3 0 0 1-4-10
-                    15.3 15.3 0 0 1 4-10z"/>
-                </svg>
-                <span id="currentLangLabel">EN</span>
-            </button>
-
-            <button id="themeToggleBtn"
-                    class="icon-circle-btn"
-                    type="button"
-                    aria-label="Toggle theme">
-                <svg id="themeIcon"
-                     viewBox="0 0 24 24"
-                     width="18" height="18"
-                     fill="none"
-                     stroke="currentColor"
-                     stroke-width="2">
-                    <path d="M21 12.79A9 9 0 1 1
-                    11.21 3 7 7 0 0 0 21 12.79z"/>
-                </svg>
-            </button>
-
-            <a href="https://youtube.com/@manguidx"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="yt-subscribe-btn">
-                Subscribe
-            </a>
-
-        </div>
+<header class="play-header festive-header">
+  <div class="header-top-row">
+    <a href="index.html" class="brand-logo" aria-label="Back to Arena Store">
+      <svg class="arena-wordmark" viewBox="0 0 300 58" role="img" aria-labelledby="arenaLogoTitle" xmlns="http://www.w3.org/2000/svg">
+        <title id="arenaLogoTitle">Arena Store</title>
+        <defs><linearGradient id="arenaMarkGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a878"/><stop offset="1" stop-color="#006b4d"/></linearGradient></defs>
+        <path d="M8 48 27 8h12l19 40H44l-3.5-8H25l-3.5 8H8Zm21-18h7L32.5 21 29 30Z" fill="url(#arenaMarkGradient)"/>
+        <text x="66" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#17211d">ARENA</text>
+        <text x="178" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#00865f">STORE</text>
+        <path d="M271 9l2.2 6.2 6.3 2.2-6.3 2.2-2.2 6.2-2.2-6.2-6.3-2.2 6.3-2.2L271 9Z" fill="#d5a12b"/>
+      </svg>
+      <svg class="header-holly" viewBox="0 0 42 38" aria-hidden="true"><path d="M5 25C3 12 12 5 22 10c-1 10-7 17-17 15Zm14 5c1-13 9-19 18-14-2 10-8 15-18 14Z" fill="#18834e"/><circle cx="20" cy="18" r="4" fill="#d83a42"/><circle cx="26" cy="22" r="3.5" fill="#d83a42"/><path d="M20 18 26 22" stroke="#a51f2b" stroke-width="1.5"/></svg>
+    </a>
+    <div class="header-actions">
+      <button id="openLangModalBtn" class="icon-pill-btn" type="button" title="Choose language" aria-label="Choose language"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.8 12h18.4M12 2.5c2.4 2.6 3.5 5.8 3.5 9.5s-1.1 6.9-3.5 9.5c-2.4-2.6-3.5-5.8-3.5-9.5S9.6 5.1 12 2.5Z"/></svg><span id="currentLangLabel">EN</span></button>
+      <button id="themeToggleBtn" class="icon-circle-btn" type="button" title="Switch theme" aria-label="Switch theme"><svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/></svg></button>
+      <a href="https://youtube.com/@manguidx?si=G9i-g0zNnvqpaInv" target="_blank" rel="noopener noreferrer" class="yt-subscribe-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.5 15.6V8.4L15.8 12l-6.3 3.6Z"/></svg><span>Subscribe</span></a>
     </div>
+  </div>
+  <svg class="header-snowline" viewBox="0 0 1200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 Q40 12 80 5T160 5T240 5T320 5T400 5T480 5T560 5T640 5T720 5T800 5T880 5T960 5T1040 5T1120 5T1200 5" fill="none" stroke="#d7e9df" stroke-width="2"/><g fill="#d5a12b"><circle cx="120" cy="4" r="2"/><circle cx="600" cy="4" r="2"/><circle cx="1080" cy="4" r="2"/></g></svg>
 </header>
 
 <main class="direct-container">
@@ -562,7 +564,7 @@ body {
     <section class="direct-card">
         <div class="direct-heading">
             <h1>Download dos Ficheiros</h1>
-            <p>Selecciona o pacote compatível com o teu dispositivo.</p>
+            <p>Choose the package compatible with your device.</p>
         </div>
 
         <div class="direct-game">
@@ -593,14 +595,19 @@ body {
             </select>
         </div>
 
+        <div id="gpuDetectionStatus" class="gpu-detection-status" role="status" aria-live="polite">
+            <span class="gpu-status-dot" aria-hidden="true"></span>
+            <span id="gpuDetectionText">Detecting your device GPU…</span>
+        </div>
+
         <p class="direct-hint">
-            Se não souberes qual é a tua GPU, consulta as
-            especificações do teu processador.
+            Your device's GPU is detected automatically when the browser exposes this information.
+            You can still choose another GPU manually.
         </p>
     </section>
 
     <section class="direct-card">
-        <h3>Ficheiros disponíveis</h3>
+        <h3>Available files</h3>
 
         <div id="packageList" class="package-list">
             <p class="direct-hint">A carregar pacotes...</p>
@@ -616,7 +623,7 @@ body {
                 <span>Aviso importante sobre o ficheiro OBB / Dados</span>
             </div>
             <p class="obb-guide-text">
-                O clique directo em ficheiros OBB / ZIP / 7Z pode redirecionar para a página inicial. Toca em <strong>Copiar link</strong>, abre o <strong>Google Chrome</strong> e cola na barra de endereço para baixar.
+                Opening OBB / ZIP / 7Z files directly may redirect you to the home page. Select <strong>Copy link</strong>, open <strong>Google Chrome</strong> and paste it into the address bar to download.
             </p>
             <div class="obb-guide-svg-wrap" aria-label="Simulação animada estilo Google Chrome para baixar o ficheiro OBB">
                 <svg viewBox="0 0 680 190" xmlns="http://www.w3.org/2000/svg">
@@ -632,10 +639,10 @@ body {
 
                     <g class="svg-tap-btn">
                         <rect x="126" y="64" width="72" height="24" rx="12" fill="#f59e0b"/>
-                        <text x="162" y="80" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0d1117" text-anchor="middle">Copiar link</text>
+                        <text x="162" y="80" font-family="Arial, sans-serif" font-size="9.5" font-weight="700" fill="#0d1117" text-anchor="middle">Copy link</text>
                     </g>
 
-                    <text x="116" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Toque em "Copiar link"</text>
+                    <text x="116" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Toque em "Copy link"</text>
                     <text x="116" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">para guardar o URL</text>
 
                     <!-- SETA 1 -> 2 -->
@@ -654,7 +661,7 @@ body {
                     <rect x="256" y="68" width="168" height="24" rx="12" fill="#303134" stroke="#5f6368"/>
                     <text x="268" y="83" font-family="Arial, sans-serif" font-size="8.5" fill="#e8eaed" class="svg-pasted-url">https://exemplo.com/arquivo-obb.zip</text>
 
-                    <text x="340" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Cole na barra de endereço</text>
+                    <text x="340" y="133" font-family="Arial, sans-serif" font-size="10" fill="#c9d1d9" text-anchor="middle">Paste into the address bar</text>
                     <text x="340" y="148" font-family="Arial, sans-serif" font-size="10" fill="#8b949e" text-anchor="middle">e toque em Ir / Enter</text>
 
                     <!-- SETA 2 -> 3 -->
@@ -689,90 +696,24 @@ body {
         <h3>Precisas de ajuda?</h3>
 
         <p class="direct-hint">
-            Assiste ao tutorial em vídeo de como fazer o download e instalação.
+            Watch the video tutorial to learn how to download and install.
         </p>
 
         <a id="ytTutorialLink"
            class="yt-thumb-card"
            target="_blank"
            rel="noopener noreferrer">
-            <img id="ytTutorialThumb" src="" alt="Tutorial em vídeo no YouTube">
+            <img id="ytTutorialThumb" src="" alt="YouTube video tutorial">
             <span class="yt-play-center" aria-hidden="true"></span>
-            <span class="yt-watch-badge">▶ Ver no YouTube</span>
+            <span class="yt-watch-badge">▶ Watch on YouTube</span>
         </a>
     </section>
 
     <a href="index.html" class="direct-back">
-        ← Voltar à Arena Store
+        ← Back to Arena Store
     </a>
 
 </main>
-<!-- LANGUAGE POPUP -->
-
-<div id="arenaLanguagePopup" class="hidden">
-
-    <div class="arena-lang-card">
-
-        <div class="arena-lang-header">
-            <h3>🌍 Choose your language</h3>
-            <button id="arenaLangClose" type="button">&times;</button>
-        </div>
-
-        <p class="arena-lang-desc">
-            Translate Arena Store automatically
-        </p>
-
-        <div class="arena-lang-grid">
-
-            <button class="arena-lang-btn" data-lang="en">
-                <img src="https://flagcdn.com/us.svg" alt="USA">
-                English
-            </button>
-
-            <button class="arena-lang-btn" data-lang="pt">
-                <img src="https://flagcdn.com/br.svg" alt="Brasil">
-                Português
-            </button>
-
-            <button class="arena-lang-btn" data-lang="es">
-                <img src="https://flagcdn.com/es.svg" alt="España">
-                Español
-            </button>
-
-            <button class="arena-lang-btn" data-lang="ru">
-                <img src="https://flagcdn.com/ru.svg" alt="Russia">
-                Русский
-            </button>
-
-            <button class="arena-lang-btn" data-lang="ar">
-                <img src="https://flagcdn.com/sa.svg" alt="Saudi Arabia">
-                العربية
-            </button>
-
-            <button class="arena-lang-btn" data-lang="hi">
-                <img src="https://flagcdn.com/in.svg" alt="India">
-                हिन्दी
-            </button>
-
-            <button class="arena-lang-btn" data-lang="id">
-                <img src="https://flagcdn.com/id.svg" alt="Indonesia">
-                Indonesia
-            </button>
-
-            <button class="arena-lang-btn" data-lang="fr">
-                <img src="https://flagcdn.com/fr.svg" alt="France">
-                Français
-            </button>
-
-        </div>
-
-        <div id="arenaLangStatus">
-            Select your preferred language
-        </div>
-
-    </div>
-</div>
-
 <!-- GAME DATA -->
 
 <script src="games-data.js"></script>
@@ -783,37 +724,70 @@ body {
 
     const params = new URLSearchParams(location.search);
     const gameId = params.get("id");
-
-    const games = Array.isArray(window.ARENA_GAMES)
-        ? window.ARENA_GAMES
-        : [];
-
-    const game = games.find(item => item.id === gameId);
+    const games = Array.isArray(window.ARENA_GAMES) ? window.ARENA_GAMES : [];
+    const game = games.find(item => String(item.id) === String(gameId));
 
     const packageList = document.getElementById("packageList");
     const gpuSelect = document.getElementById("gpuSelect");
     const obbGuideBox = document.getElementById("obbGuideBox");
+    const detectionText = document.getElementById("gpuDetectionText");
+    const detectionDot = document.querySelector(".gpu-status-dot");
+    const gpuStatus = document.getElementById("gpuDetectionStatus");
+
+    const GPU_NAMES = {
+        adreno: "Qualcomm Adreno",
+        mali: "ARM Mali",
+        powervr: "PowerVR",
+        tegra: "NVIDIA Tegra"
+    };
+    const FILE_LABELS = {
+        apk: "APK installer", obb: "OBB data", data: "DATA files",
+        zip: "ZIP archive", iso: "ISO image", rar: "RAR archive",
+        sevenz: "7Z archive", "7z": "7Z archive"
+    };
+
+    let detectedGpu = "universal";
+    let detectedGpuLabel = "GPU could not be identified";
+    let selectedManually = false;
+    let alternativesExpanded = false;
 
     function validUrl(value) {
         try {
             const url = new URL(value);
+            return ["http:", "https:"].includes(url.protocol) ? url.href : null;
+        } catch { return null; }
+    }
 
-            return ["http:", "https:"].includes(url.protocol)
-                ? url.href
-                : null;
-        } catch {
-            return null;
-        }
+    function detectGpu() {
+        let renderer = "";
+        try {
+            const canvas = document.createElement("canvas");
+            const gl = canvas.getContext("webgl") || canvas.getContext("experimental-webgl");
+            if (gl) {
+                const ext = gl.getExtension("WEBGL_debug_renderer_info");
+                renderer = ext
+                    ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)
+                    : gl.getParameter(gl.RENDERER);
+                const lose = gl.getExtension("WEBGL_lose_context");
+                if (lose) lose.loseContext();
+            }
+        } catch (_) {}
+
+        const value = String(renderer || "");
+        if (/adreno|qualcomm/i.test(value)) return { key: "adreno", label: value || GPU_NAMES.adreno, exposed: true };
+        if (/\bmali\b|arm.*mali/i.test(value)) return { key: "mali", label: value || GPU_NAMES.mali, exposed: true };
+        if (/powervr|rogue|sgx/i.test(value)) return { key: "powervr", label: value || GPU_NAMES.powervr, exposed: true };
+        if (/tegra|nvidia/i.test(value)) return { key: "tegra", label: value || GPU_NAMES.tegra, exposed: true };
+        return { key: "universal", label: value ? "Unrecognized GPU: " + value : "Browser does not expose GPU details", exposed: false };
     }
 
     function isObbOrArchiveKey(key, url) {
-        const lowerKey = key.toLowerCase();
-        const isNonApkKey = ["obb", "data", "zip", "iso", "rar", "sevenz", "7z"].includes(lowerKey);
-        const isApkFile = /\.apk(\?|$)/i.test(url);
-        return isNonApkKey && !isApkFile;
+        const nonApk = ["obb", "data", "zip", "iso", "rar", "sevenz", "7z"].includes(String(key).toLowerCase());
+        return nonApk && !/\.apk(\?|$)/i.test(url);
     }
 
     async function copyUrlToClipboard(text, button) {
+        const original = button.textContent;
         try {
             if (navigator.clipboard && window.isSecureContext) {
                 await navigator.clipboard.writeText(text);
@@ -824,470 +798,283 @@ body {
                 temp.style.opacity = "0";
                 document.body.appendChild(temp);
                 temp.select();
-                document.execCommand("copy");
+                if (!document.execCommand("copy")) throw new Error("Copy failed");
                 temp.remove();
             }
-
             button.classList.add("copied");
-            button.textContent = "Link Copiado!";
-
+            button.textContent = "Link copied!";
             setTimeout(() => {
                 button.classList.remove("copied");
-                button.textContent = "Copiar link";
-            }, 2400);
-        } catch {
-            button.textContent = "Erro ao copiar";
-            setTimeout(() => {
-                button.textContent = "Copiar link";
+                button.textContent = original;
             }, 2200);
+        } catch {
+            button.textContent = "Copy failed";
+            setTimeout(() => button.textContent = original, 2200);
         }
     }
 
     function showMessage(message) {
         packageList.replaceChildren();
-
         const element = document.createElement("div");
         element.className = "direct-message";
         element.textContent = message;
-
         packageList.appendChild(element);
         if (obbGuideBox) obbGuideBox.hidden = true;
     }
 
-    if (!gameId || !game) {
-        document.getElementById("gameTitle").textContent =
-            "Jogo não encontrado";
+    function makePackageItem(key, value) {
+        const url = validUrl(value);
+        if (!url) return null;
+        const copyOnly = isObbOrArchiveKey(key, url);
+        const item = document.createElement("div");
+        item.className = "package-item";
+        const info = document.createElement("div");
+        const title = document.createElement("strong");
+        title.textContent = FILE_LABELS[String(key).toLowerCase()] || String(key).toUpperCase();
+        const description = document.createElement("small");
+        description.textContent = copyOnly
+            ? "Copy the link and paste it into your browser"
+            : "Ready-to-download file";
+        info.append(title, description);
 
-        showMessage(
-            "Não foi possível encontrar este jogo. Verifica o link de download."
-        );
-
-        document.getElementById("compatibilityCard").hidden = true;
-        return;
-    }
-
-    document.title = game.title + " | Arena Store";
-
-    document.getElementById("gameTitle").textContent = game.title;
-
-    document.getElementById("gameCategory").textContent =
-        game.category || "";
-
-    document.getElementById("gameSize").textContent =
-        game.size || "";
-
-    const gameIcon = document.getElementById("gameIcon");
-
-    gameIcon.src = validUrl(game.icon || "") || "";
-    gameIcon.alt = game.title;
-
-    gameIcon.onerror = () => {
-        gameIcon.removeAttribute("src");
-    };
-
-    // PACOTES
-
-    function getPackages(gpu) {
-        const config = game.downloadConfig || {};
-        const direct = config.directPackages;
-
-        if (direct && Object.keys(direct).length) {
-            return direct;
-        }
-
-        const gpuPackages = game.gpuPackages || {};
-        const universal = game.universalPackages || {};
-
-        if (Object.keys(gpuPackages).length) {
-            if (gpu !== "universal" && gpuPackages[gpu]) {
-                return gpuPackages[gpu];
-            }
-
-            return Object.keys(universal).length
-                ? universal
-                : null;
-        }
-
-        return Object.keys(universal).length
-            ? universal
-            : null;
-    }
-
-    // RENDERIZAR DOWNLOADS
-
-    function renderPackages() {
-        const packages = getPackages(gpuSelect.value);
-
-        packageList.replaceChildren();
-
-        if (!packages || typeof packages !== "object") {
-            showMessage(
-                "Não existem ficheiros configurados para esta GPU."
-            );
-            return;
-        }
-
-        const labels = {
-            apk: "APK",
-            obb: "OBB",
-            data: "DATA",
-            zip: "ZIP",
-            iso: "ISO",
-            rar: "RAR",
-            sevenz: "7Z"
-        };
-
-        let total = 0;
-        let hasObbOrArchive = false;
-
-        Object.entries(packages).forEach(([key, value]) => {
-            if (typeof value !== "string" || !value.trim()) return;
-
-            const url = validUrl(value);
-            if (!url) return;
-
-            const copyOnly = isObbOrArchiveKey(key, url);
-            if (copyOnly) hasObbOrArchive = true;
-
-            const item = document.createElement("div");
-            item.className = "package-item";
-
-            const info = document.createElement("div");
-
-            const title = document.createElement("strong");
-            title.textContent =
-                labels[key.toLowerCase()] ||
-                key.toUpperCase();
-
-            const description = document.createElement("small");
-            description.textContent = copyOnly
-                ? "Copia o link e cola na barra do Chrome"
-                : "Ficheiro disponível";
-
-            info.append(title, description);
-
-            if (copyOnly) {
-                const copyBtn = document.createElement("button");
-                copyBtn.type = "button";
-                copyBtn.className = "package-download copy-mode";
-                copyBtn.textContent = "Copiar link";
-                copyBtn.addEventListener("click", () => {
-                    copyUrlToClipboard(url, copyBtn);
-                });
-                item.append(info, copyBtn);
-            } else {
-                const link = document.createElement("a");
-                link.className = "package-download";
-                link.href = url;
-                link.target = "_blank";
-                link.rel = "noopener noreferrer";
-                link.textContent = "Descarregar";
-                item.append(info, link);
-            }
-
-            packageList.appendChild(item);
-            total++;
-        });
-
-        if (obbGuideBox) {
-            obbGuideBox.hidden = !hasObbOrArchive;
-        }
-
-        if (!total) {
-            showMessage(
-                "Não existem links válidos configurados para este pacote."
-            );
-        }
-    }
-
-    gpuSelect.addEventListener("change", renderPackages);
-
-    // EXTRAS / LEGENDAS
-
-    function renderExtras() {
-        const extras = Array.isArray(game.extras)
-            ? game.extras
-            : [];
-
-        const card = document.getElementById("extrasCard");
-        const container = document.getElementById("extrasList");
-
-        container.replaceChildren();
-
-        extras.forEach(extra => {
-            if (!extra.label || !extra.url) return;
-
-            const url = validUrl(extra.url);
-            if (!url) return;
-
-            const item = document.createElement("div");
-            item.className = "package-item";
-
-            const title = document.createElement("strong");
-            title.textContent = extra.label;
-
+        if (copyOnly) {
+            const button = document.createElement("button");
+            button.type = "button";
+            button.className = "package-download copy-mode";
+            button.textContent = "Copy link";
+            button.addEventListener("click", () => copyUrlToClipboard(url, button));
+            item.append(info, button);
+        } else {
             const link = document.createElement("a");
             link.className = "package-download";
             link.href = url;
             link.target = "_blank";
             link.rel = "noopener noreferrer";
-            link.textContent = "Descarregar";
+            link.textContent = "Download";
+            item.append(info, link);
+        }
+        return { element: item, needsGuide: copyOnly };
+    }
 
+    function appendPackageSet(container, packages) {
+        let count = 0;
+        let needsGuide = false;
+        if (!packages || typeof packages !== "object") return { count, needsGuide };
+        Object.entries(packages).forEach(([key, value]) => {
+            if (typeof value !== "string" || !value.trim()) return;
+            const item = makePackageItem(key, value);
+            if (!item) return;
+            container.appendChild(item.element);
+            count++;
+            needsGuide = needsGuide || item.needsGuide;
+        });
+        return { count, needsGuide };
+    }
+
+    function getGpuPackages() {
+        const source = game.gpuPackages || game.gpuLinks || {};
+        const result = {};
+        Object.keys(source).forEach(key => {
+            const normalized = String(key).toLowerCase();
+            if (["adreno", "mali", "powervr", "tegra"].includes(normalized)) result[normalized] = source[key];
+        });
+        return result;
+    }
+
+    function getUniversalPackages() {
+        const direct = game.downloadConfig && game.downloadConfig.directPackages;
+        if (direct && typeof direct === "object" && Object.keys(direct).length) return direct;
+        const universal = game.universalPackages || {};
+        return Object.keys(universal).length ? universal : null;
+    }
+
+    function setDetectionMessage() {
+        const hasGpuSpecific = Object.keys(getGpuPackages()).length > 0;
+        if (selectedManually) {
+            detectionText.textContent = "Manual selection: " + (GPU_NAMES[gpuSelect.value] || "Universal package") + ".";
+            detectionDot.classList.toggle("is-unknown", false);
+        } else if (detectedGpu !== "universal") {
+            detectionText.textContent = "Detected " + (GPU_NAMES[detectedGpu] || detectedGpuLabel) + ". Recommended download selected automatically.";
+            detectionDot.classList.toggle("is-unknown", false);
+        } else {
+            detectionText.textContent = hasGpuSpecific
+                ? "GPU detection is restricted by this browser. Choose your GPU manually for the best match."
+                : "GPU detection is unavailable. Showing the available compatible package.";
+            detectionDot.classList.toggle("is-unknown", true);
+        }
+    }
+
+    function renderPackages() {
+        packageList.replaceChildren();
+        const gpuPackages = getGpuPackages();
+        const universal = getUniversalPackages();
+        const selected = gpuSelect.value;
+        const selectedGpuPackages = selected !== "universal" ? gpuPackages[selected] : null;
+        const mainPackages = selectedGpuPackages || universal;
+
+        const banner = document.createElement("div");
+        banner.className = "gpu-recommended-banner";
+        const icon = document.createElement("span");
+        icon.className = "gpu-recommended-icon";
+        icon.textContent = "✓";
+        const copy = document.createElement("div");
+        const heading = document.createElement("strong");
+        heading.textContent = selectedGpuPackages
+            ? "Recommended for " + (GPU_NAMES[selected] || selected)
+            : "Compatible package";
+        const note = document.createElement("small");
+        note.textContent = selectedGpuPackages
+            ? "This package matches the GPU selected for this device."
+            : "A universal or standard package is shown because no matching GPU-specific package is available.";
+        copy.append(heading, note);
+        banner.append(icon, copy);
+        packageList.appendChild(banner);
+
+        const mainResult = appendPackageSet(packageList, mainPackages);
+        if (!mainResult.count) {
+            const msg = document.createElement("p");
+            msg.className = "direct-hint";
+            msg.textContent = "No valid download files are configured for this selection.";
+            packageList.appendChild(msg);
+        }
+
+        // Other GPU variants stay blurred and are only fully revealed on request.
+        const alternatives = document.createElement("div");
+        alternatives.className = "gpu-alternatives";
+        alternatives.hidden = false;
+
+        let alternativeCount = 0;
+        Object.entries(gpuPackages).forEach(([gpuKey, packages]) => {
+            if (gpuKey === selected) return;
+            const card = document.createElement("div");
+            card.className = "gpu-alternative-card" + (alternativesExpanded ? " is-revealed" : "");
+            const title = document.createElement("strong");
+            title.textContent = (GPU_NAMES[gpuKey] || gpuKey) + " download";
+            const hint = document.createElement("small");
+            hint.textContent = "For devices using this GPU";
+            card.append(title, hint);
+            const list = document.createElement("div");
+            list.className = "package-list";
+            const result = appendPackageSet(list, packages);
+            if (result.count) {
+                card.appendChild(list);
+                alternatives.appendChild(card);
+                alternativeCount++;
+            }
+        });
+
+        if (alternativeCount) {
+            const toggle = document.createElement("button");
+            toggle.type = "button";
+            toggle.className = "gpu-alternatives-toggle";
+            toggle.setAttribute("aria-expanded", alternativesExpanded ? "true" : "false");
+            toggle.innerHTML = alternativesExpanded
+                ? "<span>Hide other GPU downloads</span><span aria-hidden='true'>⌃</span>"
+                : "<span>View other GPU downloads (" + alternativeCount + ")</span><span aria-hidden='true'>⌄</span>";
+            toggle.addEventListener("click", () => {
+                alternativesExpanded = !alternativesExpanded;
+                renderPackages();
+            });
+            packageList.append(toggle, alternatives);
+
+        }
+
+        if (obbGuideBox) obbGuideBox.hidden = !(mainResult.needsGuide);
+        setDetectionMessage();
+    }
+
+    if (!gameId || !game) {
+        document.getElementById("gameTitle").textContent = "Game not found";
+        showMessage("This game could not be found. Check the download link.");
+        document.getElementById("compatibilityCard").hidden = true;
+        return;
+    }
+
+    document.title = game.title + " | Arena Store";
+    document.getElementById("gameTitle").textContent = game.title;
+    document.getElementById("gameCategory").textContent = game.category || "";
+    document.getElementById("gameSize").textContent = game.size || "";
+    const gameIcon = document.getElementById("gameIcon");
+    gameIcon.src = validUrl(game.icon || "") || "";
+    gameIcon.alt = game.title;
+    gameIcon.onerror = () => gameIcon.removeAttribute("src");
+
+    const detected = detectGpu();
+    detectedGpu = detected.key;
+    detectedGpuLabel = detected.label;
+
+    const gpuPackages = getGpuPackages();
+    const availableGpuKeys = Object.keys(gpuPackages);
+    const universal = getUniversalPackages();
+
+    // Auto-select the detected GPU when that exact variant exists.
+    // If detection is blocked or the variant is absent, use a universal package first.
+    if (detectedGpu !== "universal" && gpuPackages[detectedGpu]) {
+        gpuSelect.value = detectedGpu;
+    } else if (universal) {
+        gpuSelect.value = "universal";
+    } else if (availableGpuKeys.length) {
+        gpuSelect.value = availableGpuKeys[0];
+    } else {
+        gpuSelect.value = "universal";
+    }
+
+    // Keep the manual selector useful, but label unavailable variants clearly.
+    Array.from(gpuSelect.options).forEach(option => {
+        if (option.value !== "universal" && !gpuPackages[option.value]) {
+            option.disabled = true;
+            option.textContent += " — not available";
+        }
+    });
+
+    gpuSelect.addEventListener("change", () => {
+        selectedManually = true;
+        alternativesExpanded = false;
+        renderPackages();
+    });
+
+    renderPackages();
+
+    // Extras are always shown independently of the GPU selection.
+    function renderExtras() {
+        const extras = Array.isArray(game.extras) ? game.extras : [];
+        const card = document.getElementById("extrasCard");
+        const container = document.getElementById("extrasList");
+        container.replaceChildren();
+
+        extras.forEach(extra => {
+            if (!extra || !extra.label || !extra.url) return;
+            const url = validUrl(extra.url);
+            if (!url) return;
+            const item = document.createElement("div");
+            item.className = "package-item";
+            const title = document.createElement("strong");
+            title.textContent = extra.label;
+            const link = document.createElement("a");
+            link.className = "package-download";
+            link.href = url;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.textContent = "Download";
             item.append(title, link);
             container.appendChild(item);
         });
-
         card.hidden = container.children.length === 0;
     }
-
-    renderPackages();
     renderExtras();
-
 })();
 </script>
 <!-- APP SCRIPT -->
-<script src="app.js"></script>
+<script src="theme.js"></script>
+<script src="language.js"></script>
+  <script src="app.js"></script>
 
-<!-- GOOGLE TRANSLATE -->
-
+<!-- YOUTUBE VIDEO TUTORIAL -->
 <script>
 (function () {
     "use strict";
 
-    const STORAGE_KEY = "arenaLanguage";
-
-    const popup = document.getElementById("arenaLanguagePopup");
-    const openButton = document.getElementById("openLangModalBtn");
-    const closeButton = document.getElementById("arenaLangClose");
-    const status = document.getElementById("arenaLangStatus");
-    const langLabel = document.getElementById("currentLangLabel");
-
-    const supportedLanguages = [
-        "en", "pt", "es", "ru", "ar", "hi", "id", "fr"
-    ];
-
-    const labels = {
-        en: "EN",
-        pt: "PT",
-        es: "ES",
-        ru: "RU",
-        ar: "AR",
-        hi: "HI",
-        id: "ID",
-        fr: "FR"
-    };
-
-    let selectedLanguage = null;
-
-    try {
-        selectedLanguage = localStorage.getItem(STORAGE_KEY);
-    } catch (error) {
-        selectedLanguage = null;
-    }
-
-    if (!supportedLanguages.includes(selectedLanguage)) {
-        selectedLanguage = null;
-    }
-
-    function setLanguageCookie(language) {
-        const cookieValue = "/en/" + language;
-
-        document.cookie =
-            "googtrans=" + cookieValue + ";path=/;max-age=31536000;SameSite=Lax";
-
-        document.cookie =
-            "googtrans=" + cookieValue +
-            ";path=/;domain=" + location.hostname +
-            ";max-age=31536000;SameSite=Lax";
-    }
-
-    function updateLanguageLabel(language) {
-        if (langLabel) {
-            langLabel.textContent = labels[language] || "EN";
-        }
-    }
-
-    function openPopup() {
-        popup.classList.remove("hidden");
-    }
-
-    function closePopup() {
-        popup.classList.add("hidden");
-    }
-
-    if (openButton) {
-        openButton.addEventListener("click", openPopup);
-    }
-
-    if (closeButton) {
-        closeButton.addEventListener("click", closePopup);
-    }
-
-    // RESTAURAR IDIOMA GUARDADO
-
-    updateLanguageLabel(selectedLanguage || "en");
-
-    // MOSTRAR POPUP APENAS NA PRIMEIRA VISITA
-
-    if (!selectedLanguage) {
-        setTimeout(openPopup, 1500);
-    }
-
-    // ESPERAR GOOGLE TRANSLATE
-
-    function waitForGoogleTranslate() {
-        return new Promise((resolve, reject) => {
-            let attempts = 0;
-
-            const timer = setInterval(() => {
-                const select = document.querySelector(".goog-te-combo");
-
-                if (select) {
-                    clearInterval(timer);
-                    resolve(select);
-                    return;
-                }
-
-                attempts++;
-
-                if (attempts >= 100) {
-                    clearInterval(timer);
-                    reject(new Error("Google Translate unavailable"));
-                }
-
-            }, 200);
-        });
-    }
-
-    // APLICAR IDIOMA
-
-    async function applyLanguage(language, save = true) {
-        if (!supportedLanguages.includes(language)) return;
-
-        status.textContent = "Loading translation...";
-
-        const buttons = document.querySelectorAll(".arena-lang-btn");
-
-        buttons.forEach(button => {
-            button.disabled = true;
-        });
-
-        try {
-            const select = await waitForGoogleTranslate();
-
-            if (save) {
-                try {
-                    localStorage.setItem(STORAGE_KEY, language);
-                } catch (error) {
-                    console.warn("Could not save language.", error);
-                }
-            }
-
-            selectedLanguage = language;
-
-            setLanguageCookie(language);
-            updateLanguageLabel(language);
-
-            select.value = language;
-
-            select.dispatchEvent(new Event("change", {
-                bubbles: true
-            }));
-
-            status.textContent = "Translation selected!";
-
-            setTimeout(closePopup, 700);
-
-        } catch (error) {
-            status.textContent =
-                "Translation unavailable. Try again.";
-
-            console.error(error);
-
-        } finally {
-            buttons.forEach(button => {
-                button.disabled = false;
-            });
-        }
-    }
-
-    // BOTÕES DE IDIOMA
-
-    document.querySelectorAll(".arena-lang-btn").forEach(button => {
-        button.addEventListener("click", function () {
-            applyLanguage(this.dataset.lang, true);
-        });
-    });
-
-    // RESTAURAR AUTOMATICAMENTE O IDIOMA NAS OUTRAS PÁGINAS
-
-    if (selectedLanguage) {
-        window.addEventListener("load", () => {
-            applyLanguage(selectedLanguage, false);
-        });
-    }
-
-    // FECHAR POPUP AO CLICAR FORA
-
-    popup.addEventListener("click", function (event) {
-        if (event.target === popup) {
-            closePopup();
-        }
-    });
-
-    // EXPOR FUNÇÃO PARA ALTERAÇÃO MANUAL
-
-    window.ArenaChangeLanguage = function () {
-        openPopup();
-    };
-
-})();
-
-// ESCONDER BARRA DO GOOGLE
-
-(function () {
-    function adjustTranslate() {
-        const translated =
-            document.documentElement.classList.contains("translated-ltr") ||
-            document.documentElement.classList.contains("translated-rtl");
-
-        document.body.classList.toggle("google-traduzindo", translated);
-    }
-
-    new MutationObserver(adjustTranslate).observe(
-        document.documentElement,
-        {
-            attributes: true,
-            attributeFilter: ["class"]
-        }
-    );
-
-    adjustTranslate();
-})();
-</script>
-
-<!-- LOAD GOOGLE TRANSLATE -->
-
-<script
-src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
-</script>
-
-<script>
-function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-        pageLanguage: "en",
-        includedLanguages: "en,pt,es,ru,ar,hi,id,fr",
-        autoDisplay: false
-    }, "google_translate_element");
-}
-</script>
-
-<!-- LINK DO VÍDEO DO YOUTUBE (COLAR AQUI ANTES DE </body>) -->
-<script>
-(function () {
-    "use strict";
-
-    // Cole aqui o link do vídeo do YouTube:
+    // Set the YouTube tutorial URL here:
     const YOUTUBE_TUTORIAL_URL = "https://youtu.be/jf4brC-kQ2k?is=AdLdXUcab0BWWE42";
 
     const card = document.getElementById("helpVideoCard");

@@ -1,123 +1,184 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#0f0a1e">
-<title>Download | Arena Store</title>
-<link rel="stylesheet" href="style.css">
-<style>
-.dl-container {
-    width: min(100% - 24px, 680px);
-    margin: 28px auto 50px;
-}
-.dl-card {
-    background: var(--bg-card, #161029);
-    border: 1px solid var(--border-color, #2f234d);
-    border-radius: 18px;
-    padding: 24px;
-    text-align: center;
-}
-.dl-game-icon {
-    width: 84px;
-    height: 84px;
-    border-radius: 18px;
-    object-fit: cover;
-    margin-bottom: 14px;
-    background: #22193d;
-}
-.dl-card h1 {
-    margin: 0 0 6px;
-    font-size: 1.3rem;
-}
-.dl-meta {
-    opacity: .75;
-    font-size: .85rem;
-    margin-bottom: 20px;
-}
-.dl-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    padding: 14px;
-    border: 0;
-    border-radius: 12px;
-    background: linear-gradient(135deg, #7c3aed, #6d28d9);
-    color: #fff;
-    font-weight: 700;
-    font-size: .95rem;
-    text-decoration: none;
-    cursor: pointer;
-    box-sizing: border-box;
-}
-.dl-btn:hover { filter: brightness(1.08); }
-.dl-back {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin-top: 16px;
-    color: #a78bfa;
-    font-size: .84rem;
-    text-decoration: none;
-    font-weight: 600;
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="Explore game details and compatible downloads on Arena Store.">
+  <title>Download Game - Arena Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="seasonal.css">
 </head>
-<body class="dark-theme">
-<main class="dl-container">
-    <section class="dl-card">
-        <img id="gameIcon" class="dl-game-icon" src="" alt="">
-        <h1 id="gameTitle">A carregar...</h1>
-        <p id="gameMeta" class="dl-meta">Arena Store</p>
-        <a id="actionBtn" class="dl-btn" href="index.html">A preparar...</a>
-        <br>
-        <a class="dl-back" href="index.html">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg>
-            Voltar à Arena Store
+<body class="light-theme">
+  <div id="google_translate_element" class="translate-engine" aria-hidden="true"></div>
+
+  <header class="play-header festive-header">
+    <div class="header-top-row">
+      <a href="index.html" class="brand-logo" aria-label="Back to Arena Store">
+        <svg class="arena-wordmark" viewBox="0 0 300 58" role="img" aria-labelledby="arenaLogoTitle" xmlns="http://www.w3.org/2000/svg">
+          <title id="arenaLogoTitle">Arena Store</title>
+          <defs>
+            <linearGradient id="arenaMarkGradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#00a878"/>
+              <stop offset="1" stop-color="#006b4d"/>
+            </linearGradient>
+          </defs>
+          <path d="M8 48 27 8h12l19 40H44l-3.5-8H25l-3.5 8H8Zm21-18h7L32.5 21 29 30Z" fill="url(#arenaMarkGradient)"/>
+          <text class="logo-arena-text" x="66" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#ffffff">ARENA</text>
+          <text class="logo-store-text" x="178" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#f5dc8b">STORE</text>
+          <path d="M271 9l2.2 6.2 6.3 2.2-6.3 2.2-2.2 6.2-2.2-6.2-6.3-2.2 6.3-2.2L271 9Z" fill="#d4af37"/>
+        </svg>
+        <svg class="header-holly" viewBox="0 0 42 38" aria-hidden="true">
+          <path d="M5 25C3 12 12 5 22 10c-1 10-7 17-17 15Zm14 5c1-13 9-19 18-14-2 10-8 15-18 14Z" fill="#18834e"/>
+          <circle cx="20" cy="18" r="4" fill="#c1272d"/>
+          <circle cx="26" cy="22" r="3.5" fill="#c1272d"/>
+          <path d="M20 18 26 22" stroke="#8f1b20" stroke-width="1.5"/>
+        </svg>
+      </a>
+      <div class="header-actions">
+        <button id="openLangModalBtn" class="icon-pill-btn" type="button" title="Choose language" aria-label="Choose language">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="9.5"/>
+            <path d="M2.8 12h18.4M12 2.5c2.4 2.6 3.5 5.8 3.5 9.5s-1.1 6.9-3.5 9.5c-2.4-2.6-3.5-5.8-3.5-9.5S9.6 5.1 12 2.5Z"/>
+          </svg>
+          <span id="currentLangLabel">EN</span>
+        </button>
+        <button id="themeToggleBtn" class="icon-circle-btn" type="button" title="Switch theme" aria-label="Switch theme">
+          <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/>
+          </svg>
+        </button>
+        <a href="https://youtube.com/@manguidx?si=G9i-g0zNnvqpaInv" target="_blank" rel="noopener noreferrer" class="yt-subscribe-btn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.5 15.6V8.4L15.8 12l-6.3 3.6Z"/>
+          </svg>
+          <span>Subscribe</span>
         </a>
+      </div>
+    </div>
+    <svg class="header-snowline" viewBox="0 0 1200 12" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 5 Q40 12 80 5T160 5T240 5T320 5T400 5T480 5T560 5T640 5T720 5T800 5T880 5T960 5T1040 5T1120 5T1200 5" fill="none" stroke="#d7e9df" stroke-width="2"/>
+      <g fill="#d4af37">
+        <circle cx="120" cy="4" r="2"/>
+        <circle cx="600" cy="4" r="2"/>
+        <circle cx="1080" cy="4" r="2"/>
+      </g>
+    </svg>
+  </header>
+
+  <main class="download-layout" id="downloadPageRoot">
+    <a class="back-to-results" href="index.html">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+      Back to games
+    </a>
+
+    <div class="download-main-col">
+      <section class="download-hero-card">
+        <div class="download-hero-main">
+          <img id="dlGameIcon" src="" alt="Game icon" class="app-detail-icon">
+          <div class="app-detail-headings">
+            <p class="eyebrow">ARENA STORE • GAME DETAILS</p>
+            <h1 id="dlGameTitle" class="app-detail-title">Loading game...</h1>
+            <div id="dlGameCategory" class="app-detail-category">Game • Official build</div>
+            <div id="dlGameSubtitle" class="app-detail-sub">Verified listing • Compatible packages</div>
+          </div>
+        </div>
+        <div class="download-stats" aria-label="Game information">
+          <div class="metric-box">
+            <span id="dlGameRating" class="metric-top">4.8 ★</span>
+            <span class="metric-bottom">Rating</span>
+          </div>
+          <div class="metric-box">
+            <span id="dlGameSize" class="metric-top">—</span>
+            <span class="metric-bottom">File size</span>
+          </div>
+          <div class="metric-box">
+            <span id="dlGameGpuReq" class="metric-top">Universal</span>
+            <span class="metric-bottom">Compatibility</span>
+          </div>
+        </div>
+        <button id="startDownloadBtn" class="primary-download-btn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 17v3h16v-3"/></svg>
+          <span>Continue to download</span>
+        </button>
+        <p class="download-note">You will be redirected to the verification page before downloading.</p>
+      </section>
+
+      <section id="downloadPackagesPanel" class="download-packages-panel hidden">
+        <div class="packages-panel-header">
+          <h2>Compatible packages</h2>
+          <span id="panelDetectedGpu" class="gpu-pill">Detecting GPU...</span>
+        </div>
+        <div id="packageList" class="package-list"></div>
+      </section>
+
+      <section id="dlScreenshotsRow" class="screenshots-row" aria-label="Game screenshots"></section>
+
+      <section class="about-game-box">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">OVERVIEW</p>
+            <h2 class="section-title">About this game</h2>
+          </div>
+        </div>
+        <p id="dlGameAbout" class="about-game-text">Game information will appear here.</p>
+      </section>
+    </div>
+
+    <aside class="download-side-col">
+      <section class="hardware-card">
+        <div class="hardware-header">
+          <div class="hardware-badge">
+            <span class="pulse-dot"></span>
+            <span>Your device compatibility</span>
+          </div>
+          <span class="gpu-pill" id="detectedGpuBadge">Scanning...</span>
+        </div>
+        <div class="hardware-grid">
+          <div class="hw-item">
+            <span class="hw-label">Device / OS</span>
+            <strong class="hw-value" id="hwDevice">Scanning...</strong>
+          </div>
+          <div class="hw-item">
+            <span class="hw-label">Graphics (GPU)</span>
+            <strong class="hw-value" id="hwGpu">Scanning...</strong>
+          </div>
+          <div class="hw-item">
+            <span class="hw-label">System RAM</span>
+            <strong class="hw-value" id="hwRam">Scanning...</strong>
+          </div>
+          <div class="hw-item">
+            <span class="hw-label">System architecture</span>
+            <strong class="hw-value" id="hwStorage">Scanning...</strong>
+          </div>
+        </div>
+      </section>
+    </aside>
+
+    <section class="store-section recommendations-section">
+      <div class="section-header" onclick="window.location.href='index.html'">
+        <div>
+          <p class="eyebrow">MORE TO EXPLORE</p>
+          <h2 class="section-title">Recommended for you</h2>
+          <p class="section-subtitle">Seven picks refreshed on every visit</p>
+        </div>
+        <span class="section-arrow">→</span>
+      </div>
+      <div class="horizontal-scroll-row" id="recommendedRow"></div>
     </section>
-</main>
-<script src="games-data.js"></script>
-<script>
-(() => {
-    "use strict";
-    const params = new URLSearchParams(location.search);
-    const gameId = params.get("id");
-    const games = Array.isArray(window.ARENA_GAMES) ? window.ARENA_GAMES : [];
-    const game = games.find(item => item.id === gameId);
-    const titleEl = document.getElementById("gameTitle");
-    const metaEl = document.getElementById("gameMeta");
-    const iconEl = document.getElementById("gameIcon");
-    const actionBtn = document.getElementById("actionBtn");
+  </main>
 
-    if (!gameId || !game) {
-        titleEl.textContent = "Jogo não encontrado";
-        metaEl.textContent = "Verifica o link de download.";
-        actionBtn.textContent = "Voltar ao início";
-        return;
-    }
+  <footer class="site-footer">
+    <span>© Arena Store</span>
+    <a href="index.html">Explore games</a>
+  </footer>
 
-    document.title = game.title + " | Download";
-    titleEl.textContent = game.title;
-    metaEl.textContent = [game.category, game.size].filter(Boolean).join(" • ");
-    iconEl.src = game.icon || "";
-    iconEl.alt = game.title;
-
-    const vm = game.verificationMethods || {};
-    const cfg = game.downloadConfig || {};
-    const hasLinkvertise = Boolean((vm.linkvertise && vm.linkvertise.url) || (cfg.linkvertise && cfg.linkvertise.url));
-    const hasShrinkMe = Boolean((vm.shrinkme && vm.shrinkme.url) || (cfg.shrinkme && cfg.shrinkme.url) || game.shortlink || (cfg.provider === "shrinkme" && cfg.shortlink));
-
-    if (hasLinkvertise || hasShrinkMe) {
-        actionBtn.href = "verification.html?id=" + encodeURIComponent(game.id);
-        actionBtn.textContent = "Escolher método de verificação";
-    } else {
-        actionBtn.href = "direct-download.html?id=" + encodeURIComponent(game.id);
-        actionBtn.textContent = "Aceder aos Downloads";
-    }
-})();
-</script>
+  <script src="games-data.js"></script>
+  <script src="theme.js"></script>
+  <script src="language.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>

@@ -3,72 +3,76 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#ffffff">
   <title>Arena Store - Games, Ports & Emulators</title>
-  <link rel="preconnect" href="https://googleapis.com" />
-  <link rel="preconnect" href="https://gstatic.com" crossorigin />
-  <link href="https://googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
-<script src="https://publisher.linkvertise.com/cdn/linkvertise.js"></script>
-<script>
-linkvertise(1275086, {
-    whitelist: [],
-    blacklist: ["manguidax.github.io"]
-});
-</script>
+  <link rel="stylesheet" href="seasonal.css" />
+  <script src="https://publisher.linkvertise.com/cdn/linkvertise.js"></script>
+  <script>
+    linkvertise(1275086, {
+      whitelist: [],
+      blacklist: ["manguidax.github.io"]
+    });
+  </script>
 </head>
 <body class="light-theme">
 
-  <div id="google_translate_element" style="display: none;"></div>
+  <div id="google_translate_element" class="translate-engine" aria-hidden="true"></div>
 
-  <header class="play-header">
+  <header class="play-header festive-header">
     <div class="header-top-row">
-      <a href="index.html" class="brand-logo" aria-label="Arena Store Home">
-        <svg class="mdx-logo-svg" viewBox="0 0 64 64" width="34" height="34" xmlns="http://w3.org">
-          <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z" fill="#01875f" />
-          <path d="M22 39H42L46 47H18L22 39Z" fill="#00a876" />
-          <rect x="8" y="45" width="48" height="14" rx="3" fill="#181a1f" />
-          <text x="32" y="55" font-family="Roboto, Arial, sans-serif" font-weight="800" font-size="10.5" fill="#ffffff" text-anchor="middle" letter-spacing="0.8">MDX</text>
+      <a href="index.html" class="brand-logo" aria-label="Arena Store home">
+        <svg class="arena-wordmark" viewBox="0 0 300 58" role="img" aria-labelledby="arenaLogoTitle" xmlns="http://www.w3.org/2000/svg">
+          <title id="arenaLogoTitle">Arena Store</title>
+          <defs>
+            <linearGradient id="arenaMarkGradient" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#00a878"/>
+              <stop offset="1" stop-color="#006b4d"/>
+            </linearGradient>
+          </defs>
+          <path d="M8 48 27 8h12l19 40H44l-3.5-8H25l-3.5 8H8Zm21-18h7L32.5 21 29 30Z" fill="url(#arenaMarkGradient)"/>
+          <text class="logo-arena-text" x="66" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#ffffff">ARENA</text>
+          <text class="logo-store-text" x="178" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#f5dc8b">STORE</text>
+          <path d="M271 9l2.2 6.2 6.3 2.2-6.3 2.2-2.2 6.2-2.2-6.2-6.3-2.2 6.3-2.2L271 9Z" fill="#d4af37"/>
         </svg>
-        <span class="brand-title">Arena Store</span>
+        <svg class="header-holly" viewBox="0 0 42 38" aria-hidden="true">
+          <path d="M5 25C3 12 12 5 22 10c-1 10-7 17-17 15Zm14 5c1-13 9-19 18-14-2 10-8 15-18 14Z" fill="#18834e"/>
+          <circle cx="20" cy="18" r="4" fill="#c1272d"/>
+          <circle cx="26" cy="22" r="3.5" fill="#c1272d"/>
+          <path d="M20 18 26 22" stroke="#8f1b20" stroke-width="1.5"/>
+        </svg>
       </a>
-
       <div class="header-actions">
-        <button id="openLangModalBtn" class="icon-pill-btn" title="Change Language" aria-label="Language">
-          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="2" y1="12" x2="22" y2="12"></line>
-            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+        <button id="openLangModalBtn" class="icon-pill-btn" type="button" title="Choose language" aria-label="Choose language">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <circle cx="12" cy="12" r="9.5"/>
+            <path d="M2.8 12h18.4M12 2.5c2.4 2.6 3.5 5.8 3.5 9.5s-1.1 6.9-3.5 9.5c-2.4-2.6-3.5-5.8-3.5-9.5S9.6 5.1 12 2.5Z"/>
           </svg>
           <span id="currentLangLabel">EN</span>
         </button>
-
-        <button id="themeToggleBtn" class="icon-circle-btn" title="Toggle Dark Mode" aria-label="Theme">
-          <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        <button id="themeToggleBtn" class="icon-circle-btn" type="button" title="Switch theme" aria-label="Switch theme">
+          <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/>
           </svg>
         </button>
-
         <a href="https://youtube.com/@manguidx?si=G9i-g0zNnvqpaInv" target="_blank" rel="noopener noreferrer" class="yt-subscribe-btn">
-          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor">
-            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.5 15.6V8.4L15.8 12l-6.3 3.6Z"/>
           </svg>
           <span>Subscribe</span>
         </a>
       </div>
     </div>
-        <!-- Play Store Search Bar -->
     <div class="search-bar-wrapper">
       <div class="search-input-box">
-        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-          <circle cx="11" cy="11" r="8"></circle>
-          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        </svg>
+        <svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
         <input type="text" id="searchInput" placeholder="Search games, ports & emulators..." autocomplete="off" />
-        <button id="clearSearchBtn" class="clear-search-btn hidden" aria-label="Clear search">&times;</button>
+        <button id="clearSearchBtn" class="clear-search-btn hidden" aria-label="Clear search">×</button>
       </div>
     </div>
-
-    <!-- Category Navigation Tabs -->
     <nav class="category-tabs" id="categoryTabs" aria-label="Platform Categories">
       <button class="tab-btn active" data-category="all">For you</button>
       <button class="tab-btn" data-category="Ports">Ports</button>
@@ -80,12 +84,13 @@ linkvertise(1275086, {
       <button class="tab-btn" data-category="GameCube">GameCube</button>
       <button class="tab-btn" data-category="Others">Others</button>
     </nav>
+    <svg class="header-snowline" viewBox="0 0 1200 12" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0 5 Q40 12 80 5T160 5T240 5T320 5T400 5T480 5T560 5T640 5T720 5T800 5T880 5T960 5T1040 5T1120 5T1200 5" fill="none" stroke="#d7e9df" stroke-width="2"/>
+      <g fill="#d4af37"><circle cx="120" cy="4" r="2"/><circle cx="600" cy="4" r="2"/><circle cx="1080" cy="4" r="2"/></g>
+    </svg>
   </header>
 
-  <!-- Main Store Content -->
   <main class="store-container">
-
-    <!-- Search Results Section (Hidden unless searching) -->
     <section id="searchResultsSection" class="store-section hidden">
       <div class="section-header">
         <div>
@@ -96,7 +101,6 @@ linkvertise(1275086, {
       <div class="games-grid" id="searchResultsGrid"></div>
     </section>
 
-    <!-- Single Category Filtered View (Hidden on "For you") -->
     <section id="categoryFilteredSection" class="store-section hidden">
       <div class="section-header">
         <div>
@@ -107,19 +111,14 @@ linkvertise(1275086, {
       <div class="games-grid" id="categoryFilteredGrid"></div>
     </section>
 
-    <!-- Default "For you" Home View -->
     <div id="homeDefaultView">
-          <!-- 6 Featured Games Hero Carousel (Auto-rotates every 4s with Gamer Animation) -->
       <section class="hero-section" aria-label="Featured Games">
         <div class="hero-carousel-viewport" id="heroViewport">
-          <div class="hero-track" id="heroTrack">
-            <!-- Populated dynamically with 6 featured games via app.js -->
-          </div>
+          <div class="hero-track" id="heroTrack"></div>
           <div class="hero-dots" id="heroDots"></div>
         </div>
       </section>
 
-      <!-- Live Device Hardware & GPU Detector Card -->
       <section class="hardware-card" aria-label="Your Device Specs">
         <div class="hardware-header">
           <div class="hardware-badge">
@@ -129,32 +128,16 @@ linkvertise(1275086, {
           <span class="gpu-pill" id="detectedGpuBadge">Detecting GPU...</span>
         </div>
         <div class="hardware-grid">
-          <div class="hw-item">
-            <span class="hw-label">Device / OS</span>
-            <strong class="hw-value" id="hwDevice">Scanning...</strong>
-          </div>
-          <div class="hw-item">
-            <span class="hw-label">Graphics (GPU)</span>
-            <strong class="hw-value" id="hwGpu">Scanning...</strong>
-          </div>
-          <div class="hw-item">
-            <span class="hw-label">System RAM</span>
-            <strong class="hw-value" id="hwRam">Scanning...</strong>
-          </div>
-          <div class="hw-item">
-            <span class="hw-label">System Architecture</span>
-            <strong class="hw-value" id="hwStorage">Scanning...</strong>
-          </div>
+          <div class="hw-item"><span class="hw-label">Device / OS</span><strong class="hw-value" id="hwDevice">Scanning...</strong></div>
+          <div class="hw-item"><span class="hw-label">Graphics (GPU)</span><strong class="hw-value" id="hwGpu">Scanning...</strong></div>
+          <div class="hw-item"><span class="hw-label">System RAM</span><strong class="hw-value" id="hwRam">Scanning...</strong></div>
+          <div class="hw-item"><span class="hw-label">System Architecture</span><strong class="hw-value" id="hwStorage">Scanning...</strong></div>
         </div>
       </section>
 
-      <!-- Platform Sections -->
       <section class="store-section" data-section="Ports">
         <div class="section-header" onclick="selectCategoryTab('Ports')">
-          <div>
-            <h2 class="section-title">Ports</h2>
-            <p class="section-subtitle">Console & PC games ported to mobile</p>
-          </div>
+          <div><h2 class="section-title">Ports</h2><p class="section-subtitle">Console & PC games ported to mobile</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-Ports"></div>
@@ -162,10 +145,7 @@ linkvertise(1275086, {
 
       <section class="store-section" data-section="Android">
         <div class="section-header" onclick="selectCategoryTab('Android')">
-          <div>
-            <h2 class="section-title">Android</h2>
-            <p class="section-subtitle">Native Android games & high-graphics titles</p>
-          </div>
+          <div><h2 class="section-title">Android</h2><p class="section-subtitle">Native Android games & high-graphics titles</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-Android"></div>
@@ -173,20 +153,15 @@ linkvertise(1275086, {
 
       <section class="store-section" data-section="Winlator">
         <div class="section-header" onclick="selectCategoryTab('Winlator')">
-          <div>
-            <h2 class="section-title">Winlator</h2>
-            <p class="section-subtitle">Pre-configured PC games for Windows emulators</p>
-          </div>
+          <div><h2 class="section-title">Winlator</h2><p class="section-subtitle">Pre-configured PC games for Windows emulators</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-Winlator"></div>
       </section>
-            <section class="store-section" data-section="PS2">
+
+      <section class="store-section" data-section="PS2">
         <div class="section-header" onclick="selectCategoryTab('PS2')">
-          <div>
-            <h2 class="section-title">PS2</h2>
-            <p class="section-subtitle">PlayStation 2 classics for AetherSX2 / NetherSX2</p>
-          </div>
+          <div><h2 class="section-title">PS2</h2><p class="section-subtitle">PlayStation 2 classics for AetherSX2 / NetherSX2</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-PS2"></div>
@@ -194,10 +169,7 @@ linkvertise(1275086, {
 
       <section class="store-section" data-section="PSP">
         <div class="section-header" onclick="selectCategoryTab('PSP')">
-          <div>
-            <h2 class="section-title">PSP</h2>
-            <p class="section-subtitle">PlayStation Portable optimized ISOs for PPSSPP</p>
-          </div>
+          <div><h2 class="section-title">PSP</h2><p class="section-subtitle">PlayStation Portable optimized ISOs for PPSSPP</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-PSP"></div>
@@ -205,10 +177,7 @@ linkvertise(1275086, {
 
       <section class="store-section" data-section="Wii">
         <div class="section-header" onclick="selectCategoryTab('Wii')">
-          <div>
-            <h2 class="section-title">Wii</h2>
-            <p class="section-subtitle">Nintendo Wii games for Dolphin Emulator</p>
-          </div>
+          <div><h2 class="section-title">Wii</h2><p class="section-subtitle">Nintendo Wii games for Dolphin Emulator</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-Wii"></div>
@@ -216,10 +185,7 @@ linkvertise(1275086, {
 
       <section class="store-section" data-section="GameCube">
         <div class="section-header" onclick="selectCategoryTab('GameCube')">
-          <div>
-            <h2 class="section-title">GameCube</h2>
-            <p class="section-subtitle">Nintendo GameCube library for Dolphin</p>
-          </div>
+          <div><h2 class="section-title">GameCube</h2><p class="section-subtitle">Nintendo GameCube library for Dolphin</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-GameCube"></div>
@@ -227,365 +193,22 @@ linkvertise(1275086, {
 
       <section class="store-section" data-section="Others">
         <div class="section-header" onclick="selectCategoryTab('Others')">
-          <div>
-            <h2 class="section-title">Others</h2>
-            <p class="section-subtitle">PS Vita, Switch, Dreamcast & tools</p>
-          </div>
+          <div><h2 class="section-title">Others</h2><p class="section-subtitle">PS Vita, Switch, Dreamcast & tools</p></div>
           <span class="section-arrow">&#8594;</span>
         </div>
         <div class="horizontal-scroll-row" id="row-Others"></div>
       </section>
-
     </div>
   </main>
-    <!-- ARENA STORE LANGUAGE POPUP -->
 
-<style>
-#arenaLanguagePopup {
-    position: fixed;
-    inset: 0;
-    z-index: 999999;
-    background: rgba(0,0,0,.8);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 15px;
-    font-family: Arial, sans-serif;
-}
-
-#arenaLanguagePopup.hidden {
-    display: none;
-}
-
-.arena-lang-card {
-    background: #151515;
-    color: white;
-    width: 100%;
-    max-width: 420px;
-    padding: 25px;
-    border-radius: 16px;
-    border: 1px solid #333;
-}
-
-.arena-lang-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.arena-lang-header h3 {
-    margin: 0;
-    font-size: 21px;
-}
-
-#arenaLangClose {
-    background: none;
-    border: none;
-    color: white;
-    font-size: 28px;
-    cursor: pointer;
-}
-
-.arena-lang-desc {
-    color: #aaa;
-    font-size: 14px;
-    margin-bottom: 22px;
-}
-
-.arena-lang-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 12px;
-}
-
-.arena-lang-btn {
-    background: #242424;
-    color: white;
-    border: 1px solid #444;
-    border-radius: 10px;
-    padding: 14px 8px;
-    cursor: pointer;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-size: 14px;
-}
-
-.arena-lang-btn:hover {
-    background: #333;
-    border-color: #00c853;
-}
-
-.arena-lang-btn img {
-    width: 24px;
-    height: 16px;
-    object-fit: cover;
-}
-
-#arenaLangStatus {
-    text-align: center;
-    color: #aaa;
-    font-size: 12px;
-    margin-top: 18px;
-}
-
-/* GOOGLE TRANSLATE - HIDE TOP BAR */
-#google_translate_element {
-    position: absolute;
-    left: -9999px;
-    top: -9999px;
-}
-
-.goog-te-banner-frame,
-.goog-te-banner-frame.skiptranslate,
-iframe.goog-te-banner-frame {
-    display: none !important;
-    visibility: hidden !important;
-    height: 0 !important;
-}
-
-.goog-tooltip,
-.goog-tooltip:hover {
-    display: none !important;
-}
-
-.goog-text-highlight {
-    background: transparent !important;
-    box-shadow: none !important;
-}
-
-body {
-    top: 0 !important;
-    position: static !important;
-}
-</style>
-
-<!-- LANGUAGE POPUP -->
-<div id="arenaLanguagePopup" class="hidden">
-
-    <div class="arena-lang-card">
-
-        <div class="arena-lang-header">
-            <h3>🌍 Choose your language</h3>
-            <button id="arenaLangClose">&times;</button>
-        </div>
-
-        <p class="arena-lang-desc">
-            Translate Arena Store automatically
-        </p>
-
-        <div class="arena-lang-grid">
-
-            <button class="arena-lang-btn" data-lang="en">
-                <img src="https://flagcdn.com/us.svg" alt="USA">
-                English
-            </button>
-
-            <button class="arena-lang-btn" data-lang="pt">
-                <img src="https://flagcdn.com/br.svg" alt="Brasil">
-                Português
-            </button>
-
-            <button class="arena-lang-btn" data-lang="es">
-                <img src="https://flagcdn.com/es.svg" alt="España">
-                Español
-            </button>
-
-            <button class="arena-lang-btn" data-lang="ru">
-                <img src="https://flagcdn.com/ru.svg" alt="Russia">
-                Русский
-            </button>
-
-            <button class="arena-lang-btn" data-lang="ar">
-                <img src="https://flagcdn.com/sa.svg" alt="Saudi Arabia">
-                العربية
-            </button>
-
-            <button class="arena-lang-btn" data-lang="hi">
-                <img src="https://flagcdn.com/in.svg" alt="India">
-                हिन्दी
-            </button>
-
-            <button class="arena-lang-btn" data-lang="id">
-                <img src="https://flagcdn.com/id.svg" alt="Indonesia">
-                Indonesia
-            </button>
-
-            <button class="arena-lang-btn" data-lang="fr">
-                <img src="https://flagcdn.com/fr.svg" alt="France">
-                Français
-            </button>
-
-        </div>
-
-        <div id="arenaLangStatus">
-            Select your preferred language
-        </div>
-
-    </div>
-</div>
-
-<!-- GOOGLE TRANSLATE ELEMENT -->
-<div id="google_translate_element"></div>
-
-<!-- CORE SCRIPTS -->
-<script src="games-data.js"></script>
-<script src="app.js"></script>
-
-<!-- GOOGLE TRANSLATE -->
-<script>
-
-function googleTranslateElementInit() {
-
-    new google.translate.TranslateElement({
-        pageLanguage: 'en',
-        includedLanguages: 'en,pt,es,ru,ar,hi,id,fr',
-        autoDisplay: false
-    }, 'google_translate_element');
-
-}
-
-// CLOSE POPUP
-document.getElementById('arenaLangClose').addEventListener('click', function() {
-    document.getElementById('arenaLanguagePopup').classList.add('hidden');
-});
-
-// OPEN POPUP AFTER 2 SECONDS
-setTimeout(function() {
-    document.getElementById('arenaLanguagePopup').classList.remove('hidden');
-}, 2000);
-
-// WAIT FOR GOOGLE TRANSLATE
-function waitForGoogleTranslate() {
-
-    return new Promise((resolve, reject) => {
-
-        let attempts = 0;
-
-        const timer = setInterval(() => {
-
-            const select = document.querySelector('.goog-te-combo');
-
-            if (select) {
-                clearInterval(timer);
-                resolve(select);
-            }
-
-            attempts++;
-
-            if (attempts >= 100) {
-                clearInterval(timer);
-                reject(new Error('Google Translate unavailable'));
-            }
-
-        }, 200);
-
-    });
-
-}
-
-// LANGUAGE BUTTONS
-document.querySelectorAll('.arena-lang-btn').forEach(button => {
-
-    button.addEventListener('click', async function() {
-
-        const language = this.dataset.lang;
-        const status = document.getElementById('arenaLangStatus');
-
-        status.textContent = 'Loading translation...';
-
-        document.querySelectorAll('.arena-lang-btn').forEach(btn => {
-            btn.disabled = true;
-        });
-
-        try {
-
-            const select = await waitForGoogleTranslate();
-
-            select.value = language;
-
-            select.dispatchEvent(new Event('change', {
-                bubbles: true
-            }));
-
-            status.textContent = 'Translation selected!';
-
-            setTimeout(() => {
-                document.getElementById('arenaLanguagePopup').classList.add('hidden');
-            }, 700);
-
-        } catch (error) {
-
-            status.textContent = 'Translation unavailable. Try again.';
-            console.error(error);
-
-        } finally {
-
-            document.querySelectorAll('.arena-lang-btn').forEach(btn => {
-                btn.disabled = false;
-            });
-
-        }
-
-    });
-
-});
-
-</script>
-
-<!-- LOAD GOOGLE TRANSLATE -->
-<script
-src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit">
-</script>
-<script>
-(function () {
-    function ajustarCabecalho() {
-        const traduzido =
-            document.documentElement.classList.contains('translated-ltr') ||
-            document.documentElement.classList.contains('translated-rtl');
-
-        document.body.classList.toggle('google-traduzindo', traduzido);
-    }
-
-    const observer = new MutationObserver(ajustarCabecalho);
-
-    observer.observe(document.documentElement, {
-        attributes: true,
-        attributeFilter: ['class']
-    });
-
-    ajustarCabecalho();
-})();
-</script>
-  <script>
-(function () {
-    const palavrasProtegidas = [
-        "Ports"
-    ];
-
-    function protegerPalavras() {
-        document.querySelectorAll(
-            "button, h1, h2, h3, span, a, label"
-        ).forEach(elemento => {
-            if (palavrasProtegidas.includes(
-                elemento.textContent.trim()
-            )) {
-                elemento.classList.add("notranslate");
-                elemento.setAttribute("translate", "no");
-            }
-        });
-    }
-
-    protegerPalavras();
-
-    new MutationObserver(protegerPalavras).observe(
-        document.body,
-        {
-            childList: true,
-            subtree: true
-        }
-    );
-})();
-  </script>
+  <footer class="site-footer">
+    <span>© Arena Store</span>
+    <a href="admin.html">Admin Panel</a>
+  </footer>
+
+  <script src="games-data.js"></script>
+  <script src="theme.js"></script>
+  <script src="language.js"></script>
+  <script src="app.js"></script>
 </body>
-  </html>
+</html>

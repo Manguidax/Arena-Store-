@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#140b24">
+<meta name="theme-color" content="#ffffff">
 
 <title>Verification | Arena Store</title>
 
@@ -12,6 +12,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="seasonal.css">
 
 <style>
 /* VERIFICATION PAGE - ARENA STORE DARK PURPLE GAMING THEME */
@@ -434,40 +435,31 @@ body {
 </style>
 </head>
 
-<body class="dark-theme">
+<body class="light-theme">
 
 <div id="google_translate_element"></div>
 
 <!-- HEADER - INDEX LAYOUT -->
-<header class="play-header">
-    <div class="header-top-row">
-        <a href="index.html" class="brand-logo" aria-label="Arena Store Home">
-            <svg class="mdx-logo-svg" viewBox="0 0 64 64" width="34" height="34">
-                <path d="M32 4L6 56H20L32 30L44 56H58L32 4Z" fill="#7c3aed"/>
-                <path d="M22 39H42L46 47H18L22 39Z" fill="#a855f7"/>
-                <rect x="8" y="45" width="48" height="14" rx="3" fill="#181a1f"/>
-                <text x="32" y="55" font-family="Roboto,Arial" font-weight="800" font-size="10.5" fill="#fff" text-anchor="middle">MDX</text>
-            </svg>
-            <span class="brand-title">Arena Store</span>
-        </a>
-
-        <div class="header-actions">
-            <button id="openLangModalBtn" class="icon-pill-btn" title="Change Language" aria-label="Language">
-                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="10"/>
-                    <line x1="2" y1="12" x2="22" y2="12"/>
-                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
-                </svg>
-                <span id="currentLangLabel">EN</span>
-            </button>
-
-            <button id="themeToggleBtn" class="icon-circle-btn" title="Toggle Dark Mode" aria-label="Theme">
-                <svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
-                    <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>
-                </svg>
-            </button>
-        </div>
+<header class="play-header festive-header">
+  <div class="header-top-row">
+    <a href="index.html" class="brand-logo" aria-label="Back to Arena Store">
+      <svg class="arena-wordmark" viewBox="0 0 300 58" role="img" aria-labelledby="arenaLogoTitle" xmlns="http://www.w3.org/2000/svg">
+        <title id="arenaLogoTitle">Arena Store</title>
+        <defs><linearGradient id="arenaMarkGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00a878"/><stop offset="1" stop-color="#006b4d"/></linearGradient></defs>
+        <path d="M8 48 27 8h12l19 40H44l-3.5-8H25l-3.5 8H8Zm21-18h7L32.5 21 29 30Z" fill="url(#arenaMarkGradient)"/>
+        <text x="66" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#17211d">ARENA</text>
+        <text x="178" y="39" font-family="Arial Black,Arial,sans-serif" font-size="29" font-weight="900" letter-spacing="-1.1" fill="#00865f">STORE</text>
+        <path d="M271 9l2.2 6.2 6.3 2.2-6.3 2.2-2.2 6.2-2.2-6.2-6.3-2.2 6.3-2.2L271 9Z" fill="#d5a12b"/>
+      </svg>
+      <svg class="header-holly" viewBox="0 0 42 38" aria-hidden="true"><path d="M5 25C3 12 12 5 22 10c-1 10-7 17-17 15Zm14 5c1-13 9-19 18-14-2 10-8 15-18 14Z" fill="#18834e"/><circle cx="20" cy="18" r="4" fill="#d83a42"/><circle cx="26" cy="22" r="3.5" fill="#d83a42"/><path d="M20 18 26 22" stroke="#a51f2b" stroke-width="1.5"/></svg>
+    </a>
+    <div class="header-actions">
+      <button id="openLangModalBtn" class="icon-pill-btn" type="button" title="Choose language" aria-label="Choose language"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9.5"/><path d="M2.8 12h18.4M12 2.5c2.4 2.6 3.5 5.8 3.5 9.5s-1.1 6.9-3.5 9.5c-2.4-2.6-3.5-5.8-3.5-9.5S9.6 5.1 12 2.5Z"/></svg><span id="currentLangLabel">EN</span></button>
+      <button id="themeToggleBtn" class="icon-circle-btn" type="button" title="Switch theme" aria-label="Switch theme"><svg id="themeIcon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.7 8.7 0 1 0 20.2 15.4Z"/></svg></button>
+      <a href="https://youtube.com/@manguidx?si=G9i-g0zNnvqpaInv" target="_blank" rel="noopener noreferrer" class="yt-subscribe-btn"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.5 15.6V8.4L15.8 12l-6.3 3.6Z"/></svg><span>Subscribe</span></a>
     </div>
+  </div>
+  <svg class="header-snowline" viewBox="0 0 1200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5 Q40 12 80 5T160 5T240 5T320 5T400 5T480 5T560 5T640 5T720 5T800 5T880 5T960 5T1040 5T1120 5T1200 5" fill="none" stroke="#d7e9df" stroke-width="2"/><g fill="#d5a12b"><circle cx="120" cy="4" r="2"/><circle cx="600" cy="4" r="2"/><circle cx="1080" cy="4" r="2"/></g></svg>
 </header>
 
 <main class="verification-container">
@@ -599,29 +591,6 @@ body {
         ← Back to Arena Store
     </a>
 </main>
-
-<!-- LANGUAGE POPUP -->
-<div id="arenaLanguagePopup" class="hidden">
-    <div class="arena-lang-card">
-        <div class="arena-lang-header">
-            <h3>Choose your language</h3>
-            <button id="arenaLangClose" type="button">&times;</button>
-        </div>
-        <p class="arena-lang-desc">Translate Arena Store automatically</p>
-        <div class="arena-lang-grid">
-            <button class="arena-lang-btn" data-lang="en"><img src="https://flagcdn.com/us.svg" alt=""> English</button>
-            <button class="arena-lang-btn" data-lang="pt"><img src="https://flagcdn.com/br.svg" alt=""> Português</button>
-            <button class="arena-lang-btn" data-lang="es"><img src="https://flagcdn.com/es.svg" alt=""> Español</button>
-            <button class="arena-lang-btn" data-lang="ru"><img src="https://flagcdn.com/ru.svg" alt=""> Русский</button>
-            <button class="arena-lang-btn" data-lang="ar"><img src="https://flagcdn.com/sa.svg" alt=""> العربية</button>
-            <button class="arena-lang-btn" data-lang="hi"><img src="https://flagcdn.com/in.svg" alt=""> हिन्दी</button>
-            <button class="arena-lang-btn" data-lang="id"><img src="https://flagcdn.com/id.svg" alt=""> Indonesia</button>
-            <button class="arena-lang-btn" data-lang="fr"><img src="https://flagcdn.com/fr.svg" alt=""> Français</button>
-        </div>
-        <div id="arenaLangStatus">Select your preferred language</div>
-    </div>
-</div>
-
 <script src="games-data.js"></script>
 
 <script>
@@ -771,110 +740,7 @@ body {
 })();
 </script>
 
-<!-- THEME TOGGLE -->
-<script>
-(() => {
-    const body = document.body;
-    const toggle = document.getElementById("themeToggleBtn");
-    const icon = document.getElementById("themeIcon");
-    const THEME_KEY = "arena_store_theme";
-
-    function applyTheme(theme) {
-        body.classList.toggle("dark-theme", theme === "dark");
-        body.classList.toggle("light-theme", theme !== "dark");
-
-        if (icon) {
-            icon.innerHTML = theme === "dark"
-                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
-                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
-        }
-        localStorage.setItem(THEME_KEY, theme);
-    }
-
-    applyTheme(localStorage.getItem(THEME_KEY) || "dark");
-    toggle.addEventListener("click", () => {
-        applyTheme(body.classList.contains("dark-theme") ? "light" : "dark");
-    });
-})();
-</script>
-
-<!-- GOOGLE TRANSLATE -->
-<script>
-const LANG_KEY = "arena_store_language";
-
-function googleTranslateElementInit() {
-    new google.translate.TranslateElement({
-        pageLanguage: "en",
-        includedLanguages: "en,pt,es,ru,ar,hi,id,fr",
-        autoDisplay: false
-    }, "google_translate_element");
-
-    const savedLanguage = localStorage.getItem(LANG_KEY);
-    if (savedLanguage) applySavedLanguage(savedLanguage);
-}
-
-function waitForTranslate() {
-    return new Promise((resolve, reject) => {
-        let attempts = 0;
-        const timer = setInterval(() => {
-            const select = document.querySelector(".goog-te-combo");
-            if (select) {
-                clearInterval(timer);
-                resolve(select);
-            }
-            if (++attempts >= 60) {
-                clearInterval(timer);
-                reject(new Error("Google Translate unavailable"));
-            }
-        }, 250);
-    });
-}
-
-async function applySavedLanguage(language) {
-    try {
-        const select = await waitForTranslate();
-        select.value = language;
-        select.dispatchEvent(new Event("change", { bubbles: true }));
-        const label = document.getElementById("currentLangLabel");
-        if (label) label.textContent = language.toUpperCase();
-    } catch {
-        console.warn("Google Translate unavailable.");
-    }
-}
-
-document.querySelectorAll(".arena-lang-btn").forEach(btn => {
-    btn.addEventListener("click", async () => {
-        const language = btn.dataset.lang;
-        const status = document.getElementById("arenaLangStatus");
-        status.textContent = "Applying translation...";
-        document.querySelectorAll(".arena-lang-btn").forEach(item => item.disabled = true);
-        try {
-            const select = await waitForTranslate();
-            select.value = language;
-            select.dispatchEvent(new Event("change", { bubbles: true }));
-            localStorage.setItem(LANG_KEY, language);
-            const label = document.getElementById("currentLangLabel");
-            if (label) label.textContent = language.toUpperCase();
-            status.textContent = "Language selected!";
-            setTimeout(() => {
-                document.getElementById("arenaLanguagePopup").classList.add("hidden");
-            }, 500);
-        } catch {
-            status.textContent = "Translation unavailable. Try again.";
-        } finally {
-            document.querySelectorAll(".arena-lang-btn").forEach(item => item.disabled = false);
-        }
-    });
-});
-
-document.getElementById("openLangModalBtn").addEventListener("click", () => {
-    document.getElementById("arenaLanguagePopup").classList.remove("hidden");
-});
-document.getElementById("arenaLangClose").addEventListener("click", () => {
-    document.getElementById("arenaLanguagePopup").classList.add("hidden");
-});
-</script>
-
-<script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+<script src="theme.js"></script>
+<script src="language.js"></script>
 </body>
 </html>
