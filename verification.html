@@ -86,46 +86,22 @@ html.translated-rtl .play-header {
 }
 
 
-
 @keyframes arenaNeonCycle {
-    0%   { color: #00b894; text-shadow: 0 0 6px rgba(0,184,148,.55), 0 0 14px rgba(0,184,148,.28); }
-    25%  { color: #0984e3; text-shadow: 0 0 6px rgba(9,132,227,.55), 0 0 14px rgba(9,132,227,.28); }
-    50%  { color: #d63384; text-shadow: 0 0 6px rgba(214,51,132,.55), 0 0 14px rgba(214,51,132,.28); }
-    75%  { color: #e67e22; text-shadow: 0 0 6px rgba(230,126,34,.55), 0 0 14px rgba(230,126,34,.28); }
-    100% { color: #00b894; text-shadow: 0 0 6px rgba(0,184,148,.55), 0 0 14px rgba(0,184,148,.28); }
-}
-
-body.dark-theme @keyframes arenaNeonCycle,
-.dark-theme .arenaNeonCycle {
-    0%   { color: #00f5d4; text-shadow: 0 0 10px rgba(0,245,212,.85), 0 0 24px rgba(0,245,212,.45); }
+    0%   { color: #00f5d4; text-shadow: 0 0 8px rgba(0,245,212,.65), 0 0 22px rgba(0,245,212,.35); }
+    25%  { color: #00bbf9; text-shadow: 0 0 8px rgba(0,187,249,.65), 0 0 22px rgba(0,187,249,.35); }
+    50%  { color: #f15bb5; text-shadow: 0 0 8px rgba(241,91,181,.65), 0 0 22px rgba(241,91,181,.35); }
+    75%  { color: #fee440; text-shadow: 0 0 8px rgba(254,228,64,.65), 0 0 22px rgba(254,228,64,.35); }
+    100% { color: #00f5d4; text-shadow: 0 0 8px rgba(0,245,212,.65), 0 0 22px rgba(0,245,212,.35); }
 }
 
 .brand-logo .brand-title,
 .header-title strong,
-.arena-neon-title,
-header .brand-title,
-header strong {
-    display: inline-block !important;
-    font-size: clamp(1.3rem, 2.8vw, 1.82rem) !important;
+.arena-neon-title {
+    font-size: clamp(1.22rem, 2.5vw, 1.68rem) !important;
     font-weight: 900 !important;
-    letter-spacing: 0.4px !important;
-    -webkit-text-fill-color: currentColor !important;
-    background: none !important;
-    animation: arenaNeonCycle 4.5s linear infinite !important;
+    letter-spacing: 0.4px;
+    animation: arenaNeonCycle 5s linear infinite !important;
 }
-
-body.dark-theme .brand-logo .brand-title,
-body.dark-theme .header-title strong,
-body.dark-theme .arena-neon-title {
-    filter: drop-shadow(0 0 8px rgba(0, 245, 212, .45));
-}
-
-body.light-theme .brand-logo .brand-title,
-body.light-theme .header-title strong,
-body.light-theme .arena-neon-title {
-    filter: drop-shadow(0 1px 1px rgba(15, 23, 42, .25));
-}
-
 
 body.dark-theme,
 .dark-theme {
@@ -380,89 +356,6 @@ document.getElementById("arenaLangClose").addEventListener("click", () => docume
             e.stopImmediatePropagation();
             const next = body.classList.contains("dark-theme") ? "light" : "dark";
             applyArenaTheme(next);
-        }, true);
-    }
-})();
-</script>
-
-
-<script>
-(function () {
-    const THEME_KEY = "arena_store_theme";
-    const body = document.body;
-    const btn = document.getElementById("themeToggleBtn");
-    const metaTheme = document.querySelector('meta[name="theme-color"]');
-
-    function applyArenaTheme(theme) {
-        const isDark = theme === "dark";
-        body.classList.remove("dark-theme", "light-theme");
-        body.classList.add(isDark ? "dark-theme" : "light-theme");
-        body.setAttribute("data-theme", isDark ? "dark" : "light");
-        document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
-        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#090c12" : "#f5f7fb");
-        const icon = document.getElementById("themeIcon");
-        if (icon) {
-            icon.innerHTML = isDark
-                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
-                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
-        }
-        try { localStorage.setItem(THEME_KEY, isDark ? "dark" : "light"); } catch {}
-    }
-
-    // Padrão sempre modo claro, exceto se já houver escolha salva
-    let saved = "light";
-    try {
-        const raw = localStorage.getItem(THEME_KEY) || localStorage.getItem("arenaTheme");
-        if (raw === "dark" || raw === "light") saved = raw;
-    } catch {}
-    applyArenaTheme(saved);
-
-    if (btn) {
-        btn.addEventListener("click", function (e) {
-            e.preventDefault();
-            e.stopImmediatePropagation();
-            const next = body.classList.contains("dark-theme") ? "light" : "dark";
-            applyArenaTheme(next);
-        }, true);
-    }
-})();
-</script>
-
-
-<script>
-(function () {
-    const THEME_KEY = "arena_store_theme";
-    const body = document.body;
-    const btn = document.getElementById("themeToggleBtn");
-    const metaTheme = document.querySelector('meta[name="theme-color"]');
-
-    function applyArenaTheme(theme, persist) {
-        const isDark = theme === "dark";
-        body.classList.remove("dark-theme", "light-theme");
-        body.classList.add(isDark ? "dark-theme" : "light-theme");
-        body.setAttribute("data-theme", isDark ? "dark" : "light");
-        document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
-        if (metaTheme) metaTheme.setAttribute("content", isDark ? "#090c12" : "#f5f7fb");
-        const icon = document.getElementById("themeIcon");
-        if (icon) {
-            icon.innerHTML = isDark
-                ? '<circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/>'
-                : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>';
-        }
-        if (persist) {
-            try { localStorage.setItem(THEME_KEY, isDark ? "dark" : "light"); } catch {}
-        }
-    }
-
-    // Sempre inicia no modo claro por padrão; só vai para escuro se o utilizador clicar no botão
-    applyArenaTheme("light", false);
-
-    if (btn) {
-        btn.addEventListener("click", function (e) {
-            e.preventDefault();
-            e.stopImmediatePropagation();
-            const next = body.classList.contains("dark-theme") ? "light" : "dark";
-            applyArenaTheme(next, true);
         }, true);
     }
 })();
