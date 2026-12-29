@@ -722,8 +722,8 @@ window.ARENA_GAMES = [
     "description": "The Amazing Spider-Man 2 is an open-world action-adventure game based on the Marvel superhero universe. Play as Peter Parker and explore Manhattan while fighting dangerous criminals and iconic villains, including Electro, Green Goblin, and Kingpin. Swing between skyscrapers, complete story missions, and protect the citizens of New York using Spider-Man’s acrobatic combat skills and web-based abilities. Upgrade your powers, unlock new suits, and uncover a criminal conspiracy threatening the city.",
     "downloadConfig": {
         "provider": "none",
-        "shortlink": "",
-        "linkvertise": "",
+        "shortlink": "https://shrinkme.click/py6do",
+        "linkvertise": "https://link-hub.net/1275086/HziFBuaa1f6N",
         "tutorial": "https://youtu.be/ZbHJG_iFre8",
         "shrinkmeTutorial": "https://youtu.be/ZbHJG_iFre8",
         "linkvertiseTutorial": "https://youtu.be/0bMlw7H3U2k",
