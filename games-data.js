@@ -709,5 +709,30 @@ window.ARENA_GAMES = [
     "universalPackages": {
       "apk": "https://dl.apkvision.org/gta-iii-definitive/GTA-III-Definitive-v1.84.3-full-apkvision.apk"
     }
-  }
+  },
+{
+    "id": "the-amazing-spider-man-2-pc-port-1983",
+    "title": "The Amazing Spider-Man 2 (PC Port)",
+    "category": "Ports",
+    "size": "7.62GB",
+    "rating": 4.9,
+    "featured": false,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/the-amazing-spider-man-2-pc-port-140x140.webp",
+    "banner": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSi1VRedCPx6q3ML3ra_Eoprh2b-CCi4demjby8gPx_mBacHs4BOTvlLFY&s=10",
+    "description": "The Amazing Spider-Man 2 is an open-world action-adventure game based on the Marvel superhero universe. Play as Peter Parker and explore Manhattan while fighting dangerous criminals and iconic villains, including Electro, Green Goblin, and Kingpin. Swing between skyscrapers, complete story missions, and protect the citizens of New York using Spider-Man’s acrobatic combat skills and web-based abilities. Upgrade your powers, unlock new suits, and uncover a criminal conspiracy threatening the city.",
+    "downloadConfig": {
+        "provider": "none",
+        "shortlink": "",
+        "linkvertise": "",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8",
+        "shrinkmeTutorial": "https://youtu.be/ZbHJG_iFre8",
+        "linkvertiseTutorial": "https://youtu.be/0bMlw7H3U2k",
+        "linkvertiseTutorial1": "https://youtu.be/0bMlw7H3U2k",
+        "linkvertiseTutorial2": "https://youtu.be/SlbmVHxVrvs"
+    },
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-v1.0.0-APKVISION.apk",
+        "obb": "https://dl.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip"
+    }
+},
 ];
