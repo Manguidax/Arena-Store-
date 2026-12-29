@@ -1,10 +1,10 @@
-/* Arena Store shared theme controller — light mode is the default on all pages. */
+/* Arena Store shared theme controller — dark mode is the default on all pages. */
 (function () {
   "use strict";
-  const KEY = "arena_theme";
+  const KEY = "arena_theme_v2";
 
   function applyTheme(theme) {
-    const dark = theme === "dark";
+    const dark = theme !== "light";
     document.body.classList.toggle("dark-theme", dark);
     document.body.classList.toggle("light-theme", !dark);
 
@@ -22,12 +22,16 @@
     }
 
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", dark ? "#121614" : "#ffffff");
+    if (meta) meta.setAttribute("content", dark ? "#140609" : "#740c18");
   }
 
   function init() {
-    const saved = localStorage.getItem(KEY);
-    applyTheme(saved === "dark" ? "dark" : "light");
+    let saved = "dark";
+    try {
+      const stored = localStorage.getItem(KEY);
+      if (stored === "light" || stored === "dark") saved = stored;
+    } catch (_) {}
+    applyTheme(saved);
 
     const button = document.getElementById("themeToggleBtn");
     if (button && !button.dataset.themeBound) {

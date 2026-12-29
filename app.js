@@ -5,8 +5,8 @@ let detectedGpuFull = 'Standard GPU';
 document.addEventListener('DOMContentLoaded', () => {
   initTheme();
   detectDeviceHardware();
-  if (document.getElementById('heroTrack')) {
-    initHeroCarousel();
+  if (document.getElementById('row-Ports') || document.getElementById('homeDefaultView')) {
+    if (document.getElementById('heroTrack')) initHeroCarousel();
     renderAllPlatformSections();
     initCategoryTabs();
     initSearchBar();
@@ -18,7 +18,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 function initTheme() {
   if (document.documentElement.dataset.arenaThemeReady === 'true') return;
-  const savedTheme = localStorage.getItem('arena_theme') || 'light';
+  const savedTheme = localStorage.getItem('arena_theme_v2') || 'dark';
   const isDark = savedTheme === 'dark';
   document.body.classList.toggle('dark-theme', isDark);
   document.body.classList.toggle('light-theme', !isDark);
