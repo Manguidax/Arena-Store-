@@ -242,6 +242,7 @@
     document.body.appendChild(modal);
 
     modal.querySelector(".arena-language-close").addEventListener("click", () => {
+      try { localStorage.setItem(SELECTED_KEY, "1"); } catch (_) {}
       modal.classList.add("hidden");
       celebrateOnceAfterLang();
     });
@@ -344,8 +345,14 @@
       btn.addEventListener("click", open);
     }
 
-    // Always show language selector popup immediately on entering every page
-    open();
+    // Only show language selector popup on first visit (until user selects or closes it)
+    var alreadySelected = false;
+    try {
+      alreadySelected = localStorage.getItem(SELECTED_KEY) === "1";
+    } catch (_) {}
+    if (!alreadySelected) {
+      open();
+    }
 
     if (!document.querySelector('script[src*="translate.google.com/translate_a/element.js"]')) {
       const script = document.createElement("script");
