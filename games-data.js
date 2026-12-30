@@ -735,6 +735,7 @@ window.ARENA_GAMES = [
         "obb": "https://dl.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip"
     }
 },
+
 {
     "id": "god-of-war-ascension-7566",
     "title": "God Of War : Ascension",
@@ -759,5 +760,6 @@ window.ARENA_GAMES = [
         "apk": "https://dl.apkvision.org/god-of-war-ascension/Ascension-Recomp-v1.0.3-full-apkvision.apk",
         "obb": "https://dl.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z"
     }
-},
+}
+
 ];
