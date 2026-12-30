@@ -747,8 +747,8 @@ window.ARENA_GAMES = [
     "description": "God of War: Ascension begins with Kratos in chains inside a prison built around the body of a hundred-armed giant. Then the giant starts to move. Long before he became the God of War, the Spartan broke his blood oath to Ares, and now the three Furies have come to collect. Fight your way to freedom as entire rooms twist and crumble around you. Set the Blades of Chaos ablaze, swing one enemy into another, and steal a weapon mid-combo. When the path ahead collapses, turn back time to piece the ruins together and find a way across.",
     "downloadConfig": {
         "provider": "none",
-        "shortlink": "",
-        "linkvertise": "",
+        "shortlink": "https://shrinkme.click/GodOfwarAscension",
+        "linkvertise": "https://link-hub.net/1275086/HktCUY7lfaNp",
         "tutorial": "https://youtu.be/ZbHJG_iFre8",
         "shrinkmeTutorial": "https://youtu.be/ZbHJG_iFre8",
         "linkvertiseTutorial": "https://youtu.be/0bMlw7H3U2k",
