@@ -735,4 +735,29 @@ window.ARENA_GAMES = [
         "obb": "https://dl.apkvision.net/the-amazing-spider-man-2-pc-port/The-Amazing-Spider-Man-2-apkvision.zip"
     }
 },
+{
+    "id": "god-of-war-ascension-7566",
+    "title": "God Of War : Ascension",
+    "category": "Ports",
+    "size": "34GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/god_of_war_ascension-square-140x140.png",
+    "banner": "https://img.apkvision.org/god-of-war-ascension/god-of-war-ascension-1.webp",
+    "description": "God of War: Ascension begins with Kratos in chains inside a prison built around the body of a hundred-armed giant. Then the giant starts to move. Long before he became the God of War, the Spartan broke his blood oath to Ares, and now the three Furies have come to collect. Fight your way to freedom as entire rooms twist and crumble around you. Set the Blades of Chaos ablaze, swing one enemy into another, and steal a weapon mid-combo. When the path ahead collapses, turn back time to piece the ruins together and find a way across.",
+    "downloadConfig": {
+        "provider": "none",
+        "shortlink": "",
+        "linkvertise": "",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8",
+        "shrinkmeTutorial": "https://youtu.be/ZbHJG_iFre8",
+        "linkvertiseTutorial": "https://youtu.be/0bMlw7H3U2k",
+        "linkvertiseTutorial1": "https://youtu.be/0bMlw7H3U2k",
+        "linkvertiseTutorial2": "https://youtu.be/SlbmVHxVrvs"
+    },
+    "universalPackages": {
+        "apk": "https://dl.apkvision.org/god-of-war-ascension/Ascension-Recomp-v1.0.3-full-apkvision.apk",
+        "obb": "https://dl.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z"
+    }
+},
 ];
