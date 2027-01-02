@@ -388,7 +388,7 @@ window.ARENA_GAMES = [
     },
     "shortlink": "https://shrinki.cc/TASM2PC",
     "universalPackages": {
-      "apk": "https://dl.apkvision.org/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-v0.0.2-beta-full-apkvision.apk",
+      "apk": "https://dl.apkvision.org/watch-dogs-2/Watch-Dogs-2-Port-v1.0.6-full-apkvision.apk",
       "obb": "https://dl.apkvision.net/the-amazing-spider-man-pc-port/The-Amazing-Spider-Man-apkvision.7z"
     }
   },
