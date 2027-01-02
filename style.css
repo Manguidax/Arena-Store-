@@ -1,108 +1,1029 @@
 /* =========================================================
-   ARENA STORE - RED CHRISTMAS BASE STYLES
+   ARENA STORE - GOOGLE PLAY STYLE (v6)
    ========================================================= */
 :root {
-  --bg-primary: #fff8f8;
-  --bg-secondary: #fdecef;
+  --bg-primary: #ffffff;
+  --bg-secondary: #f1f3f4;
   --bg-card: #ffffff;
-  --bg-chip: #f9dfe3;
-  --text-primary: #261013;
-  --text-secondary: #6e3b42;
-  --border-color: #f0c9cf;
-  --play-green: #b91c2c;
-  --play-green-hover: #961422;
-  --play-green-soft: rgba(185, 28, 44, 0.12);
-  --yt-red: #d92638;
-  --gamer-glow: rgba(212, 175, 55, 0.45);
-  --shadow-sm: 0 2px 10px rgba(130, 16, 30, 0.08);
-  --shadow-md: 0 10px 28px rgba(110, 12, 24, 0.18);
+  --bg-chip: #e6f4ea;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --border-color: #dadce0;
+  --accent: #01875f;
+  --accent-hover: #006d4c;
+  --accent-soft: #e6f4ea;
+  --gold: #f9ab00;
+  --shadow-sm: 0 1px 2px rgba(60, 64, 67, 0.16);
+  --shadow-md: 0 4px 16px rgba(60, 64, 67, 0.18);
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 18px;
+  --radius-lg: 16px;
   --radius-pill: 999px;
 }
 
 body.dark-theme {
-  --bg-primary: #17080b;
-  --bg-secondary: #260d12;
-  --bg-card: #210b10;
-  --bg-chip: #331219;
-  --text-primary: #fff3f4;
-  --text-secondary: #d7a8b0;
-  --border-color: rgba(212, 175, 55, 0.25);
-  --play-green: #e03143;
-  --play-green-hover: #ff475a;
-  --play-green-soft: rgba(224, 49, 67, 0.18);
-  --gamer-glow: rgba(212, 175, 55, 0.45);
-  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.48);
-  --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.65);
+  --bg-primary: #121316;
+  --bg-secondary: #1e2025;
+  --bg-card: #17191e;
+  --bg-chip: #133329;
+  --text-primary: #e8eaed;
+  --text-secondary: #9aa0a6;
+  --border-color: #2c2f36;
+  --accent: #34d399;
+  --accent-hover: #6ee7b7;
+  --accent-soft: rgba(52, 211, 153, 0.14);
+  --gold: #fbbc04;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-body { font-family: 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif; background-color: var(--bg-primary); color: var(--text-primary); line-height: 1.45; overflow-x: hidden; }
+html { font-size: 14px; -webkit-font-smoothing: antialiased; }
+body {
+  font-family: 'Google Sans', 'Roboto', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.45;
+  overflow-x: hidden;
+}
 .hidden { display: none !important; }
 
-.search-bar-wrapper { max-width: 1120px; margin: 0 auto 8px; }
-.search-input-box { display: flex; align-items: center; background-color: var(--bg-secondary); border-radius: var(--radius-pill); padding: 0 14px; height: 42px; border: 1px solid var(--border-color); }
-.search-input-box:focus-within { background-color: var(--bg-primary); border-color: #d4af37; box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.22); }
+/* Search Bar */
+.search-bar-wrapper { max-width: 1180px; margin: 0 auto 6px; }
+.search-input-box {
+  display: flex;
+  align-items: center;
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-pill);
+  padding: 0 16px;
+  height: 44px;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, box-shadow 0.15s ease;
+}
+.search-input-box:focus-within {
+  background-color: var(--bg-card);
+  border-color: var(--accent);
+  box-shadow: 0 1px 6px rgba(1, 135, 95, 0.2);
+}
 .search-icon { color: var(--text-secondary); flex-shrink: 0; }
-.search-input-box input { flex: 1; border: none; background: transparent; padding: 0 10px; font-size: 0.92rem; color: var(--text-primary); outline: none; }
+.search-input-box input {
+  flex: 1; border: none; background: transparent; padding: 0 10px;
+  font-size: 0.92rem; color: var(--text-primary); outline: none;
+}
 .clear-search-btn { background: none; border: none; color: var(--text-secondary); font-size: 1.3rem; cursor: pointer; padding: 0 4px; }
 
-.category-tabs { display: flex; align-items: center; gap: 6px; max-width: 1120px; margin: 0 auto; overflow-x: auto; scrollbar-width: none; }
+/* Underline Tabs like Play Store */
+.category-tabs {
+  display: flex; align-items: center; gap: 4px;
+  max-width: 1180px; margin: 0 auto; overflow-x: auto; scrollbar-width: none;
+}
 .category-tabs::-webkit-scrollbar { display: none; }
-.tab-btn { position: relative; background: none; border: none; padding: 10px 12px; font-size: 0.86rem; font-weight: 500; color: var(--text-secondary); white-space: nowrap; cursor: pointer; }
-.tab-btn.active { color: var(--play-green); font-weight: 700; }
-.tab-btn.active::after { content: ''; position: absolute; left: 12px; right: 12px; bottom: 0; height: 3px; border-radius: 3px 3px 0 0; background: linear-gradient(90deg, #b91c2c, #d4af37); }
+.tab-btn {
+  position: relative; background: none; border: none;
+  padding: 12px 14px; font-size: 0.86rem; font-weight: 600;
+  color: var(--text-secondary); white-space: nowrap; cursor: pointer;
+}
+.tab-btn:hover { color: var(--text-primary); }
+.tab-btn.active { color: var(--accent); }
+.tab-btn.active::after {
+  content: ''; position: absolute; left: 14px; right: 14px; bottom: 0;
+  height: 3px; border-radius: 3px 3px 0 0; background: var(--accent);
+}
 
-.store-container { max-width: 1120px; margin: 0 auto; padding: 16px 14px 48px; }
-.hero-section { margin-bottom: 20px; }
-.hero-carousel-viewport { position: relative; width: 100%; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); border: 1.5px solid rgba(212, 175, 55, 0.45); background: #2a090e; }
-.hero-track { display: flex; transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
-.hero-slide { position: relative; min-width: 100%; height: 225px; overflow: hidden; display: flex; align-items: flex-end; padding: 18px; text-decoration: none; color: #ffffff; }
-.hero-slide-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.62) saturate(1.15); }
-.hero-slide::after { content: ''; position: absolute; inset: 0; background: linear-gradient(to top, rgba(62, 7, 15, 0.95) 12%, rgba(120, 15, 28, 0.36) 62%, transparent 100%); pointer-events: none; }
-.hero-slide-content { position: relative; z-index: 2; width: 100%; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
+/* Container & Carousel */
+.store-container { max-width: 1180px; margin: 0 auto; padding: 18px 16px 56px; }
+.hero-section { margin-bottom: 24px; }
+.hero-carousel-viewport {
+  position: relative; width: 100%; border-radius: var(--radius-lg);
+  overflow: hidden; box-shadow: var(--shadow-md); border: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+}
+.hero-track { display: flex; transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); will-change: transform; }
+.hero-slide {
+  position: relative; min-width: 100%; height: 240px; overflow: hidden;
+  display: flex; align-items: flex-end; padding: 24px; text-decoration: none; color: #ffffff;
+}
+.hero-slide-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: brightness(0.72); }
+.hero-slide::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(to top, rgba(18, 19, 22, 0.92) 8%, rgba(18, 19, 22, 0.25) 60%, transparent 100%);
+  pointer-events: none;
+}
+.hero-slide-content { position: relative; z-index: 2; width: 100%; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; }
 .hero-slide-info { flex: 1; min-width: 0; }
-.hero-tag { display: inline-block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; padding: 3px 8px; border-radius: 6px; background: linear-gradient(135deg, #b91c2c, #d4af37); color: #ffffff; margin-bottom: 6px; }
-.hero-title { font-size: 1.18rem; font-weight: 700; color: #ffffff; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55); }
-.hero-desc { font-size: 0.8rem; color: #fce8eb; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.hero-get-btn { flex-shrink: 0; background: linear-gradient(135deg, #c91e30, #8f111e); color: #fff8e6; font-size: 0.84rem; font-weight: 700; padding: 8px 18px; border-radius: var(--radius-pill); border: 1px solid #d4af37; box-shadow: 0 4px 14px rgba(185, 28, 44, 0.4); }
-.hero-dots { position: absolute; top: 12px; right: 14px; z-index: 3; display: flex; gap: 5px; }
+.hero-tag {
+  display: inline-block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.06em; padding: 3px 8px; border-radius: 6px;
+  background: var(--accent); color: #ffffff; margin-bottom: 6px;
+}
+body.dark-theme .hero-tag { color: #121316; }
+.hero-title { font-size: 1.35rem; font-weight: 700; margin-bottom: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.hero-desc { font-size: 0.84rem; color: rgba(255, 255, 255, 0.85); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.hero-get-btn {
+  flex-shrink: 0; background: var(--accent); color: #ffffff;
+  font-size: 0.86rem; font-weight: 700; padding: 10px 22px; border-radius: var(--radius-sm);
+}
+body.dark-theme .hero-get-btn { color: #121316; }
+.hero-dots { position: absolute; top: 14px; right: 16px; z-index: 3; display: flex; gap: 6px; }
 .hero-dot { width: 7px; height: 7px; border-radius: 50%; background: rgba(255, 255, 255, 0.45); border: none; cursor: pointer; }
-.hero-dot.active { width: 18px; border-radius: 99px; background: #f3d26b; }
+.hero-dot.active { width: 18px; border-radius: var(--radius-pill); background: #ffffff; }
 
-.pulse-dot { width: 8px; height: 8px; border-radius: 50%; background-color: #d4af37; box-shadow: 0 0 0 0 var(--gamer-glow); animation: pulseHardware 1.8s infinite; }
-@keyframes pulseHardware { 0% { box-shadow: 0 0 0 0 var(--gamer-glow); } 70% { box-shadow: 0 0 0 7px rgba(212, 175, 55, 0); } 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0); } }
-.gpu-pill { font-size: 0.74rem; font-weight: 700; padding: 3px 10px; border-radius: var(--radius-pill); background-color: var(--play-green-soft); color: var(--play-green); border: 1px solid rgba(212, 175, 55, 0.35); }
+/* Sections & Play Store Cards */
+.pulse-dot { width: 8px; height: 8px; border-radius: 50%; background-color: var(--accent); }
+.gpu-pill {
+  font-size: 0.74rem; font-weight: 700; padding: 4px 10px; border-radius: var(--radius-pill);
+  background-color: var(--accent-soft); color: var(--accent);
+}
+.store-section { margin-bottom: 28px; }
+.section-header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; cursor: pointer; }
+.section-title { font-size: 1.12rem; font-weight: 600; color: var(--text-primary); }
+.section-subtitle { font-size: 0.78rem; color: var(--text-secondary); margin-left: 8px; }
+.section-arrow { font-size: 1.2rem; color: var(--accent); padding: 2px 6px; font-weight: 700; }
 
-.store-section { margin-bottom: 24px; }
-.section-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; cursor: pointer; }
-.section-title { font-size: 1.08rem; font-weight: 700; color: var(--text-primary); }
-.section-subtitle { font-size: 0.78rem; color: var(--text-secondary); }
-.section-arrow { font-size: 1.2rem; color: var(--play-green); padding: 4px 8px; }
-.horizontal-scroll-row { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 6px; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.horizontal-scroll-row { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; scrollbar-width: none; }
 .horizontal-scroll-row::-webkit-scrollbar { display: none; }
-.games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 14px; }
-.game-card { flex: 0 0 114px; scroll-snap-align: start; display: flex; flex-direction: column; text-decoration: none; color: var(--text-primary); }
+
+.games-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 16px; }
+.game-card {
+  flex: 0 0 140px; scroll-snap-align: start; display: flex; flex-direction: column;
+  text-decoration: none; color: var(--text-primary); padding: 8px; border-radius: var(--radius-md);
+  transition: background-color 0.15s ease;
+}
 .games-grid .game-card { flex: none; width: 100%; }
-.game-icon-wrap { position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 20px; overflow: hidden; background-color: var(--bg-secondary); box-shadow: var(--shadow-sm); border: 1px solid var(--border-color); margin-bottom: 7px; }
+.game-card:hover { background-color: var(--bg-secondary); }
+
+.game-icon-wrap {
+  position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 22%;
+  overflow: hidden; background-color: var(--bg-secondary); box-shadow: var(--shadow-sm); margin-bottom: 9px;
+}
 .game-icon-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.platform-mini-tag { position: absolute; bottom: 5px; right: 5px; font-size: 0.62rem; font-weight: 700; padding: 2px 6px; border-radius: 5px; background: rgba(95, 11, 22, 0.88); color: #fff6dc; border: 1px solid rgba(212, 175, 55, 0.45); }
-.game-card-title { font-size: 0.8rem; font-weight: 500; color: var(--text-primary); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; min-height: 2.2em; margin-bottom: 3px; }
-.game-card-meta { display: flex; align-items: center; gap: 4px; font-size: 0.7rem; color: var(--text-secondary); margin-bottom: 6px; }
-.card-get-btn { display: block; width: 100%; text-align: center; padding: 6px 0; border-radius: var(--radius-pill); background-color: var(--play-green-soft); color: var(--play-green); font-size: 0.75rem; font-weight: 700; border: 1px solid rgba(185, 28, 44, 0.24); }
-.game-card:hover .card-get-btn { background: linear-gradient(135deg, #c91e30, #8f111e); color: #ffffff; }
+.platform-mini-tag {
+  position: absolute; bottom: 6px; right: 6px; font-size: 0.62rem; font-weight: 700;
+  padding: 2px 6px; border-radius: 6px; background: rgba(32, 33, 36, 0.85); color: #ffffff;
+}
+.game-card-title {
+  font-size: 0.82rem; font-weight: 500; color: var(--text-primary);
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  min-height: 2.3em; margin-bottom: 3px;
+}
+.game-card-meta { display: flex; align-items: center; gap: 4px; font-size: 0.72rem; color: var(--text-secondary); margin-bottom: 6px; }
+.card-get-btn {
+  margin-top: auto; display: block; width: 100%; text-align: center; padding: 6px 0;
+  border-radius: var(--radius-pill); background-color: var(--accent-soft); color: var(--accent);
+  font-size: 0.76rem; font-weight: 700;
+}
+.game-card:hover .card-get-btn { background-color: var(--accent); color: #ffffff; }
+body.dark-theme .game-card:hover .card-get-btn { color: #121316; }
 
-.package-download-link { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 14px; border-radius: var(--radius-sm); background-color: var(--bg-card); border: 1px solid var(--border-color); text-decoration: none; color: var(--text-primary); }
-.package-download-link.recommended-pkg, .package-download-link.subtitle-pkg { border: 2px solid var(--play-green); background-color: var(--play-green-soft); }
-.package-download-link.blurred-gpu-pkg { filter: blur(2.6px); opacity: 0.52; border-style: dashed; }
+/* Packages */
+.package-download-link {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 13px 16px; border-radius: var(--radius-md); background-color: var(--bg-card);
+  border: 1px solid var(--border-color); text-decoration: none; color: var(--text-primary);
+}
+.package-download-link.recommended-pkg, .package-download-link.subtitle-pkg {
+  border-color: var(--accent); background-color: var(--accent-soft);
+}
+.package-download-link.blurred-gpu-pkg { filter: blur(2.6px); opacity: 0.5; border-style: dashed; }
 .pkg-info { display: flex; flex-direction: column; gap: 2px; }
-.pkg-title { font-size: 0.88rem; font-weight: 700; }
-.pkg-badge { display: inline-block; width: fit-content; font-size: 0.68rem; font-weight: 700; padding: 2px 7px; border-radius: 5px; background-color: var(--play-green); color: #ffffff; }
-.pkg-badge.sub-badge { background-color: #b48214; }
-.pkg-badge.muted-badge { background-color: var(--text-secondary); }
-.pkg-action-icon { font-weight: 700; font-size: 0.82rem; color: var(--play-green); white-space: nowrap; }
+.pkg-title { font-size: 0.88rem; font-weight: 600; }
+.pkg-badge { display: inline-block; width: fit-content; font-size: 0.66rem; font-weight: 700; padding: 2px 8px; border-radius: var(--radius-pill); background-color: var(--accent); color: #ffffff; }
+body.dark-theme .pkg-badge { color: #121316; }
+.pkg-badge.sub-badge { background-color: var(--gold); color: #202124; }
+.pkg-badge.muted-badge { background-color: var(--text-secondary); color: #ffffff; }
+.pkg-action-icon { font-weight: 700; font-size: 0.82rem; color: var(--accent); white-space: nowrap; }
 
-@media (min-width: 768px) { .hero-slide { height: 310px; padding: 28px; } }
-@media (max-width: 600px) { .hero-slide { height: 175px; } .games-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } }
+@media (min-width: 768px) { .hero-slide { height: 310px; padding: 32px; } }
+@media (max-width: 600px) {
+  .hero-slide { height: 185px; }
+  .games-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+}
+
+
+/* =========================================================
+   GOOGLE PLAY FULL LAYOUT POLISH (v7)
+   ========================================================= */
+.store-container {
+  max-width: 1220px;
+  padding: 16px 16px 64px;
+}
+
+.store-section {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 16px 16px 14px;
+  box-shadow: var(--shadow-sm);
+}
+
+.section-header {
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.section-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.section-subtitle {
+  font-size: 0.74rem;
+}
+
+.games-grid {
+  grid-template-columns: repeat(auto-fill, minmax(168px, 1fr));
+  gap: 12px;
+}
+
+.game-card {
+  flex: 0 0 168px;
+  border: 1px solid transparent;
+  padding: 8px;
+  border-radius: var(--radius-md);
+}
+
+.game-card:hover {
+  background: var(--bg-secondary);
+  border-color: var(--border-color);
+}
+
+.game-card-title {
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.card-get-btn {
+  padding: 5px 10px;
+  font-size: 0.73rem;
+}
+
+/* Download layout - Play Store 2-column listing feel */
+.download-layout {
+  max-width: 1220px;
+  gap: 16px;
+}
+
+.download-hero-card,
+.download-packages-panel,
+.about-game-box,
+.hardware-card {
+  border-radius: var(--radius-lg);
+  padding: 18px;
+}
+
+.download-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.package-download-link {
+  border-radius: var(--radius-md);
+  padding: 12px 14px;
+}
+
+@media (max-width: 600px) {
+  .store-section {
+    padding: 12px 10px 10px;
+    border-radius: 14px;
+  }
+  .games-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+  .game-card {
+    padding: 5px;
+  }
+  .game-card-title {
+    font-size: 0.73rem;
+  }
+}
+
+
+/* =========================================================
+   COMPACT POSTERS & CONTOUR POLISH (v8)
+   ========================================================= */
+.hero-section {
+  margin-bottom: 18px;
+}
+
+.hero-carousel-viewport {
+  border-radius: 14px;
+  border: 1.5px solid var(--border-color);
+  box-shadow: 0 0 0 1px rgba(1, 135, 95, 0.14), var(--shadow-sm);
+}
+
+body.dark-theme .hero-carousel-viewport {
+  border-color: rgba(52, 211, 153, 0.34);
+  box-shadow: 0 0 0 1px rgba(52, 211, 153, 0.12), var(--shadow-md);
+}
+
+.hero-slide {
+  height: 175px;
+  padding: 16px 18px;
+}
+
+@media (min-width: 768px) {
+  .hero-slide {
+    height: 225px;
+    padding: 22px 26px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-slide {
+    height: 142px;
+    padding: 12px 14px;
+  }
+}
+
+.hero-title {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+}
+
+.hero-desc {
+  font-size: 0.78rem;
+  -webkit-line-clamp: 1;
+}
+
+.hero-get-btn {
+  padding: 7px 15px;
+  font-size: 0.78rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+/* Contour polish on sections, cards, screenshots & panels */
+.store-section {
+  border: 1.5px solid var(--border-color);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.03), var(--shadow-sm);
+}
+
+.game-card {
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.game-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--bg-secondary);
+}
+
+.game-icon-wrap {
+  border: 1px solid var(--border-color);
+}
+
+.card-get-btn {
+  border: 1px solid rgba(1, 135, 95, 0.28);
+}
+
+body.dark-theme .card-get-btn {
+  border-color: rgba(52, 211, 153, 0.32);
+}
+
+.screenshot-img {
+  height: 148px;
+  border: 1.5px solid var(--border-color);
+  box-shadow: var(--shadow-sm);
+}
+
+.download-hero-card,
+.download-packages-panel,
+.about-game-box,
+.hardware-card {
+  border: 1.5px solid var(--border-color);
+}
+
+.package-download-link {
+  border: 1.5px solid var(--border-color);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.package-download-link:hover {
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   COMPACT CARDS, SMALLER FONTS & VIVID COLORS (v9)
+   ========================================================= */
+:root {
+  --accent: #00a86b;
+  --accent-hover: #00875a;
+  --accent-soft: rgba(0, 168, 107, 0.14);
+  --gold: #ffaa00;
+}
+
+body.dark-theme {
+  --accent: #00f5a0;
+  --accent-hover: #00d9f5;
+  --accent-soft: rgba(0, 245, 160, 0.16);
+  --gold: #ffd000;
+}
+
+html {
+  font-size: 13px;
+}
+
+.arena-wordmark .logo-store-text {
+  fill: #00d9f5;
+}
+
+body:not(.dark-theme) .arena-wordmark .logo-store-text {
+  fill: #0077ff;
+}
+
+/* Vivid Play-Gamer Accents */
+.tab-btn.active {
+  color: var(--accent);
+}
+.tab-btn.active::after {
+  background: linear-gradient(90deg, #00f5a0, #00d9f5);
+}
+
+.hero-carousel-viewport {
+  border-color: rgba(0, 217, 245, 0.55);
+  box-shadow: 0 0 0 1px rgba(0, 245, 160, 0.2), 0 10px 28px rgba(0, 217, 245, 0.14);
+}
+
+.hero-tag {
+  background: linear-gradient(135deg, #00d9f5, #7b2cbf);
+  color: #ffffff;
+  font-size: 0.6rem;
+}
+
+.hero-get-btn {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5);
+  color: #09111a;
+  font-size: 0.72rem;
+  padding: 6px 13px;
+}
+
+/* Much more compact cards */
+.games-grid {
+  grid-template-columns: repeat(auto-fill, minmax(114px, 1fr));
+  gap: 9px;
+}
+
+.game-card {
+  flex: 0 0 114px;
+  padding: 6px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 217, 245, 0.26);
+  background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-secondary) 100%);
+}
+
+.game-card:hover {
+  border-color: #00f5a0;
+  box-shadow: 0 6px 18px rgba(0, 245, 160, 0.16);
+}
+
+.game-icon-wrap {
+  border-radius: 10px;
+  margin-bottom: 6px;
+  border: 1px solid rgba(0, 217, 245, 0.35);
+}
+
+.platform-mini-tag {
+  font-size: 0.54rem;
+  padding: 1px 5px;
+  background: linear-gradient(135deg, #7b2cbf, #00d9f5);
+}
+
+.game-card-title {
+  font-size: 0.71rem;
+  line-height: 1.24;
+  min-height: 1.85em;
+  margin-bottom: 2px;
+  font-weight: 600;
+}
+
+.game-card-meta {
+  font-size: 0.62rem;
+  margin-bottom: 4px;
+}
+
+.card-get-btn {
+  padding: 4px 0;
+  font-size: 0.66rem;
+  border-radius: 7px;
+  background: linear-gradient(135deg, rgba(0, 245, 160, 0.18), rgba(0, 217, 245, 0.18));
+  border: 1px solid rgba(0, 245, 160, 0.45);
+  color: var(--accent);
+}
+
+.game-card:hover .card-get-btn {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5);
+  color: #09111a;
+  border-color: transparent;
+}
+
+.section-title {
+  font-size: 0.92rem;
+}
+
+.section-subtitle {
+  font-size: 0.68rem;
+}
+
+@media (max-width: 600px) {
+  html {
+    font-size: 12.5px;
+  }
+  .games-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+  }
+  .game-card {
+    flex: 0 0 102px;
+    padding: 5px;
+  }
+  .game-card-title {
+    font-size: 0.68rem;
+  }
+}
+
+
+/* =========================================================
+   DARK MODE DEFAULT FALLBACK (v10)
+   ========================================================= */
+:root,
+html:not(.light-theme):not(.gamer-theme) {
+  --bg-primary: #121316;
+  --bg-secondary: #1e2025;
+  --bg-card: #17191e;
+  --bg-chip: #133329;
+  --text-primary: #e8eaed;
+  --text-secondary: #9aa0a6;
+  --border-color: #2c2f36;
+  --accent: #00f5a0;
+  --accent-hover: #00d9f5;
+  --accent-soft: rgba(0, 245, 160, 0.16);
+  --gold: #ffd000;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.6);
+}
+
+
+/* =========================================================
+   INSTALL / DOWNLOAD UNIFIED LABELS & SAFE RECORDING (v11)
+   ========================================================= */
+.card-get-btn,
+.hero-get-btn,
+.primary-download-btn {
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+/* Keep Google Translate bar unobtrusive or hidden during recording if user toggles */
+body.arena-recording-safe #arenaGoogleTranslateBar,
+body.arena-recording-safe .translate-engine,
+body.arena-recording-safe iframe.goog-te-banner-frame {
+  display: none !important;
+}
+
+
+/* =========================================================
+   SUBTLE PLAY STORE REFERENCE LAYOUT (v13)
+   ========================================================= */
+.play-quick-chips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  margin-bottom: 14px;
+  padding: 2px 0;
+}
+.play-quick-chips::-webkit-scrollbar { display: none; }
+
+.play-chip-pill {
+  flex: 0 0 auto;
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-primary);
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.play-chip-pill.is-accent {
+  border-color: rgba(0, 217, 245, 0.45);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+/* Compact Play-style list rows for secondary shelves */
+.play-list-stack {
+  display: grid;
+  gap: 8px;
+}
+
+.play-list-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 10px;
+  border-radius: 12px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  text-decoration: none;
+  color: var(--text-primary);
+}
+
+.play-list-rank {
+  width: 18px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.play-list-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 11px;
+  object-fit: cover;
+  border: 1px solid var(--border-color);
+  flex-shrink: 0;
+}
+
+.play-list-meta {
+  flex: 1;
+  min-width: 0;
+}
+
+.play-list-title {
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.play-list-sub {
+  font-size: 0.65rem;
+  color: var(--text-secondary);
+}
+
+/* Detail page: pill-shaped primary action + clean screenshot contour */
+.primary-download-btn {
+  border-radius: 999px;
+}
+
+.download-hero-main .app-detail-icon {
+  border: 1.5px solid rgba(0, 217, 245, 0.35);
+}
+
+.screenshots-row {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  justify-content: flex-start;
+  scrollbar-width: none;
+  padding-bottom: 4px;
+}
+.screenshots-row::-webkit-scrollbar { display: none; }
+
+.screenshot-img {
+  flex: 0 0 auto;
+  height: 176px;
+  border-radius: 12px;
+}
+
+
+/* =========================================================
+   PLAY STORE SCREENSHOT ALIGNMENT & CLEAN NOTE (v14)
+   ========================================================= */
+.download-note:empty {
+  display: none !important;
+}
+
+.download-hero-main {
+  align-items: flex-start;
+}
+
+.download-hero-main .app-detail-icon {
+  width: 84px;
+  height: 84px;
+  border-radius: 20px;
+}
+
+.download-stats {
+  background: transparent;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  padding: 10px 0;
+  margin: 14px 0;
+  gap: 0;
+}
+
+.download-stats .metric-box {
+  background: transparent;
+  border-radius: 0;
+  position: relative;
+}
+
+.download-stats .metric-box + .metric-box::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 18%;
+  bottom: 18%;
+  width: 1px;
+  background: var(--border-color);
+}
+
+.primary-download-btn {
+  min-height: 44px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+/* Compact horizontal shelves matching the Play screenshots */
+.horizontal-scroll-row .game-card {
+  flex: 0 0 112px;
+}
+
+.game-card-meta {
+  justify-content: flex-start;
+}
+
+
+/* =========================================================
+   THREE MODES: LIGHT & GAMER OVERRIDES (v16)
+   ========================================================= */
+body.light-theme,
+html.light-theme body {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f1f3f4;
+  --bg-card: #ffffff;
+  --bg-chip: #e6f4ea;
+  --text-primary: #202124;
+  --text-secondary: #5f6368;
+  --border-color: #dadce0;
+  --accent: #01875f;
+  --accent-hover: #006d4c;
+  --accent-soft: rgba(1, 135, 95, 0.12);
+  --gold: #f9ab00;
+  --shadow-sm: 0 1px 2px rgba(60, 64, 67, 0.14);
+  --shadow-md: 0 4px 16px rgba(60, 64, 67, 0.16);
+}
+
+html.light-theme .arena-wordmark .logo-store-text {
+  fill: #01875f;
+}
+
+body.gamer-theme,
+html.gamer-theme body {
+  --bg-primary: #070913;
+  --bg-secondary: #101629;
+  --bg-card: #0c1020;
+  --bg-chip: rgba(0, 245, 160, 0.14);
+  --text-primary: #f4f7ff;
+  --text-secondary: #9fb0d9;
+  --border-color: rgba(0, 217, 245, 0.35);
+  --accent: #00f5a0;
+  --accent-hover: #00d9f5;
+  --accent-soft: rgba(0, 245, 160, 0.16);
+  --gold: #ff2a85;
+  --shadow-sm: 0 0 0 1px rgba(0, 217, 245, 0.16), 0 4px 14px rgba(0, 0, 0, 0.55);
+  --shadow-md: 0 0 0 1px rgba(255, 42, 133, 0.25), 0 10px 28px rgba(0, 217, 245, 0.2);
+}
+
+html.gamer-theme .play-header.festive-header {
+  background: linear-gradient(180deg, rgba(12, 16, 32, 0.98), rgba(7, 9, 19, 0.98));
+  border-bottom-color: rgba(0, 217, 245, 0.45);
+  box-shadow: 0 4px 20px rgba(0, 217, 245, 0.12);
+}
+
+html.gamer-theme .store-section,
+html.gamer-theme .download-hero-card,
+html.gamer-theme .download-packages-panel,
+html.gamer-theme .about-game-box,
+html.gamer-theme .hardware-card {
+  border-color: rgba(0, 217, 245, 0.38);
+  box-shadow: inset 0 0 0 1px rgba(255, 42, 133, 0.12), 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+html.gamer-theme .game-card {
+  border-color: rgba(0, 217, 245, 0.42);
+  background: linear-gradient(180deg, #11172d 0%, #090d1a 100%);
+}
+
+html.gamer-theme .game-card:hover {
+  border-color: #ff2a85;
+  box-shadow: 0 0 18px rgba(255, 42, 133, 0.28);
+}
+
+html.gamer-theme .primary-download-btn {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5 55%, #ff2a85);
+  color: #070913;
+  box-shadow: 0 0 20px rgba(0, 217, 245, 0.35);
+}
+
+html.gamer-theme .festive-header #themeToggleBtn {
+  border-color: #ff2a85;
+  color: #00f5a0;
+  box-shadow: 0 0 12px rgba(255, 42, 133, 0.25);
+}
+
+
+/* =========================================================
+   VIVID COLORS & HIGH-CONTRAST POLISH (v18)
+   ========================================================= */
+/* Escuro (padrão): contraste nítido com ciano, verde esmeralda e âmbar */
+body.dark-theme,
+html:not(.light-theme):not(.gamer-theme) body {
+  --bg-primary: #0e1118;
+  --bg-secondary: #181e2c;
+  --bg-card: #121722;
+  --text-primary: #f5f8ff;
+  --text-secondary: #b4c0d8;
+  --border-color: rgba(56, 239, 196, 0.28);
+  --accent: #00f5a0;
+  --accent-hover: #00d9f5;
+  --accent-soft: rgba(0, 245, 160, 0.18);
+  --gold: #ffbe0b;
+}
+
+/* Claro: contraste forte com azul elétrico, esmeralda vivo e coral */
+body.light-theme,
+html.light-theme body {
+  --bg-primary: #f4f7fc;
+  --bg-secondary: #e7eef8;
+  --bg-card: #ffffff;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --border-color: rgba(15, 23, 42, 0.16);
+  --accent: #0077ff;
+  --accent-hover: #00a86b;
+  --accent-soft: rgba(0, 119, 255, 0.12);
+  --gold: #f59e0b;
+}
+
+html.light-theme .play-header.festive-header {
+  background: linear-gradient(90deg, #ffffff 0%, #eef5ff 50%, #e9fbf4 100%);
+  border-bottom-color: rgba(0, 119, 255, 0.25);
+}
+
+html.light-theme .card-get-btn {
+  background: linear-gradient(135deg, rgba(0, 119, 255, 0.14), rgba(0, 168, 107, 0.16));
+  border-color: rgba(0, 119, 255, 0.42);
+  color: #005bb5;
+}
+
+html.light-theme .primary-download-btn {
+  background: linear-gradient(135deg, #0077ff, #00b894);
+  color: #ffffff;
+}
+
+/* Gamer: gradiente vibrante ciano + roxo néon + magenta com alto contraste */
+body.gamer-theme,
+html.gamer-theme body {
+  --bg-primary: #060712;
+  --bg-secondary: #12152e;
+  --bg-card: #0c0f24;
+  --text-primary: #ffffff;
+  --text-secondary: #c7d2fe;
+  --border-color: rgba(0, 229, 255, 0.48);
+  --accent: #00f5a0;
+  --accent-hover: #ff2a85;
+  --accent-soft: rgba(123, 44, 191, 0.28);
+  --gold: #ffbe0b;
+}
+
+html.gamer-theme .play-header.festive-header {
+  background: linear-gradient(90deg, #090b1d 0%, #1b1038 52%, #081e2c 100%);
+  border-bottom-color: #00e5ff;
+}
+
+html.gamer-theme .section-title {
+  background: linear-gradient(90deg, #ffffff, #7dd3fc, #f472b6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+html.gamer-theme .card-get-btn {
+  background: linear-gradient(135deg, rgba(0, 245, 160, 0.22), rgba(255, 42, 133, 0.24));
+  border-color: #00e5ff;
+  color: #ffffff;
+}
+
+html.gamer-theme .game-card:hover .card-get-btn {
+  background: linear-gradient(135deg, #00f5a0, #00d9f5 50%, #ff2a85);
+  color: #060712;
+}
+
+/* Realce cromático comum em todos os modos */
+.hero-tag {
+  background: linear-gradient(135deg, #00d9f5, #7b2cbf 55%, #ff2a85);
+  color: #ffffff !important;
+}
+
+.download-stats .metric-top {
+  color: var(--accent);
+}
+
+.package-download-link.recommended-pkg {
+  border-color: #00d9f5;
+  box-shadow: 0 0 0 1px rgba(0, 217, 245, 0.22);
+}
+
+
+/* =========================================================
+   ULTRA VIVID MULTI-COLOR PALETTE & CONTRAST (v19)
+   ========================================================= */
+/* Escuro (padrão): contraste vivo com ciano elétrico, esmeralda, coral e ouro */
+body.dark-theme,
+html:not(.light-theme):not(.gamer-theme) body {
+  --bg-primary: #0b0f1a;
+  --bg-secondary: #151d32;
+  --bg-card: #101626;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --border-color: rgba(0, 229, 255, 0.36);
+  --accent: #00f5a0;
+  --accent-hover: #38bdf8;
+  --accent-soft: rgba(0, 245, 160, 0.2);
+  --gold: #ffbe0b;
+}
+
+/* Claro: colorido vibrante com azul royal, esmeralda, violeta e coral */
+body.light-theme,
+html.light-theme body {
+  --bg-primary: #eef6ff;
+  --bg-secondary: #dfefff;
+  --bg-card: #ffffff;
+  --text-primary: #0b132b;
+  --text-secondary: #2b3a55;
+  --border-color: rgba(0, 119, 255, 0.28);
+  --accent: #0066ff;
+  --accent-hover: #7c3aed;
+  --accent-soft: rgba(0, 102, 255, 0.14);
+  --gold: #ff6b00;
+}
+
+/* Gamer: explosão cromática controlada com alto contraste */
+body.gamer-theme,
+html.gamer-theme body {
+  --bg-primary: #050614;
+  --bg-secondary: #161136;
+  --bg-card: #0c0b24;
+  --text-primary: #ffffff;
+  --text-secondary: #e0e7ff;
+  --border-color: rgba(255, 42, 133, 0.52);
+  --accent: #00f5a0;
+  --accent-hover: #00e5ff;
+  --accent-soft: rgba(255, 42, 133, 0.22);
+  --gold: #ffbe0b;
+}
+
+/* Faixas coloridas por posição nas secções */
+.store-section:nth-of-type(4n + 1) {
+  border-color: rgba(0, 229, 255, 0.45);
+}
+.store-section:nth-of-type(4n + 2) {
+  border-color: rgba(0, 245, 160, 0.45);
+}
+.store-section:nth-of-type(4n + 3) {
+  border-color: rgba(168, 85, 247, 0.48);
+}
+.store-section:nth-of-type(4n) {
+  border-color: rgba(255, 42, 133, 0.48);
+}
+
+/* Botões Install com gradiente vivo e texto legível */
+.card-get-btn {
+  background: linear-gradient(135deg, #00f5a0 0%, #00d9f5 55%, #7c3aed 100%) !important;
+  color: #060913 !important;
+  border: none !important;
+  font-weight: 800 !important;
+}
+
+html.light-theme .card-get-btn {
+  background: linear-gradient(135deg, #0066ff 0%, #00b894 60%, #ff6b00 100%) !important;
+  color: #ffffff !important;
+}
+
+.primary-download-btn,
+.hero-get-btn {
+  background: linear-gradient(135deg, #00f5a0 0%, #00d9f5 45%, #ff2a85 100%) !important;
+  color: #060913 !important;
+  font-weight: 800 !important;
+}
+
+.festive-banner-strip {
+  background: linear-gradient(90deg, rgba(0, 229, 255, 0.18), rgba(168, 85, 247, 0.18), rgba(255, 42, 133, 0.18)) !important;
+  border-color: #00e5ff !important;
+}
+
+.platform-mini-tag {
+  background: linear-gradient(135deg, #ff2a85, #7c3aed 55%, #00d9f5) !important;
+  color: #ffffff !important;
+}

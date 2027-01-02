@@ -5,14 +5,14 @@
   const SELECTED_KEY = "arena_store_language_selected_v1";
 
   const FLAG_SVGS = {
-    en: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#012169"/><path d="M0 0L60 40M60 0L0 40" stroke="#fff" stroke-width="6.5"/><path d="M0 0L60 40M60 0L0 40" stroke="#C8102E" stroke-width="3.6"/><path d="M30 0V40M0 20H60" stroke="#fff" stroke-width="10.5"/><path d="M30 0V40M0 20H60" stroke="#C8102E" stroke-width="6.2"/></svg>',
-    pt: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#009B3A"/><polygon points="30,5 54,20 30,35 6,20" fill="#FEDF00"/><circle cx="30" cy="20" r="8.5" fill="#002776"/><path d="M21.8 18.8c5.2-1.4 11-.6 16.4 2.4" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/></svg>',
-    es: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#AA151B"/><rect y="10" width="60" height="20" fill="#F1BF00"/><circle cx="17" cy="20" r="4.2" fill="#AA151B" opacity=".88"/></svg>',
-    ru: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#fff"/><rect y="13.33" width="60" height="13.34" fill="#0039A6"/><rect y="26.67" width="60" height="13.33" fill="#D52B1E"/></svg>',
-    ar: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#006C35"/><path d="M12 17.5h36M16 25.5h24" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><path d="M39 25.5l4-2.5" stroke="#fff" stroke-width="2.1" stroke-linecap="round"/></svg>',
-    hi: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#fff"/><rect width="60" height="13.33" fill="#FF9933"/><rect y="26.67" width="60" height="13.33" fill="#138808"/><circle cx="30" cy="20" r="5.2" fill="none" stroke="#000080" stroke-width="1.6"/><circle cx="30" cy="20" r="1.4" fill="#000080"/></svg>',
-    id: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#fff"/><rect width="60" height="20" fill="#CE1126"/></svg>',
-    fr: '<svg class="flag-svg" viewBox="0 0 60 40" width="28" height="19" aria-hidden="true"><rect width="60" height="40" rx="4" fill="#fff"/><rect width="20" height="40" fill="#002395"/><rect x="40" width="20" height="40" fill="#ED2939"/></svg>'
+    en: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#fff"/><g fill="#b22234"><rect y="0" width="28" height="1.54"/><rect y="3.08" width="28" height="1.54"/><rect y="6.16" width="28" height="1.54"/><rect y="9.24" width="28" height="1.54"/><rect y="12.32" width="28" height="1.54"/><rect y="15.4" width="28" height="1.54"/><rect y="18.46" width="28" height="1.54"/></g><rect width="12" height="10.8" rx="1" fill="#3c3b6e"/><g fill="#fff"><circle cx="2.2" cy="2.2" r=".7"/><circle cx="4.8" cy="2.2" r=".7"/><circle cx="7.4" cy="2.2" r=".7"/><circle cx="10" cy="2.2" r=".7"/><circle cx="3.5" cy="4.3" r=".7"/><circle cx="6.1" cy="4.3" r=".7"/><circle cx="8.7" cy="4.3" r=".7"/><circle cx="2.2" cy="6.4" r=".7"/><circle cx="4.8" cy="6.4" r=".7"/><circle cx="7.4" cy="6.4" r=".7"/><circle cx="10" cy="6.4" r=".7"/><circle cx="3.5" cy="8.5" r=".7"/><circle cx="6.1" cy="8.5" r=".7"/><circle cx="8.7" cy="8.5" r=".7"/></g></svg>',
+    pt: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#009b3a"/><polygon points="14,2.5 25,10 14,17.5 3,10" fill="#fedf00"/><circle cx="14" cy="10" r="4.3" fill="#002776"/><path d="M9.9 9.1c2.6-.7 5.5-.3 8.1 1.2" fill="none" stroke="#fff" stroke-width="1.1"/></svg>',
+    es: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#aa151b"/><rect y="5" width="28" height="10" fill="#f1bf00"/><rect x="6" y="7.2" width="3.2" height="5.6" rx=".8" fill="#aa151b"/></svg>',
+    ru: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#fff"/><rect y="6.66" width="28" height="6.67" fill="#0039a6"/><rect y="13.33" width="28" height="6.67" fill="#d52b1e"/></svg>',
+    ar: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#006c35"/><path d="M6 8.5h16M8 12.8h12" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M18.5 12.8l2-1.2" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/></svg>',
+    hi: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#fff"/><rect width="28" height="6.66" fill="#ff9933"/><rect y="13.34" width="28" height="6.66" fill="#138808"/><circle cx="14" cy="10" r="2.6" fill="none" stroke="#000080" stroke-width=".9"/><circle cx="14" cy="10" r=".7" fill="#000080"/></svg>',
+    id: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#fff"/><rect width="28" height="10" fill="#ce1126"/></svg>',
+    fr: '<svg class="flag-svg" viewBox="0 0 28 20" width="24" height="17" aria-hidden="true"><rect width="28" height="20" rx="2.5" fill="#fff"/><rect width="9.33" height="20" fill="#002395"/><rect x="18.67" width="9.33" height="20" fill="#ed2939"/></svg>'
   };
 
   const ICON_GLOBE = '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.8 12h18.4M12 2.5c2.4 2.6 3.5 5.8 3.5 9.5s-1.1 6.9-3.5 9.5c-2.4-2.6-3.5-5.8-3.5-9.5S9.6 5.1 12 2.5Z"/></svg>';
@@ -44,6 +44,122 @@
     }
   }
 
+
+  // v11: Normalize CTA labels to "Install" / "Download" and keep neutral wording for YouTube recording
+
+  // v12: Rewrite redirect / forwarding notices into neutral, safe wording
+
+  // v14: Remove verification redirect notice text & keep Play-like Install/Download CTA
+
+  // v15: Remove "Verified Safe • Multi-File Direct Links" and "ARENA STORE • GAME DETAILS"
+  function stripArenaDetailsBadges() {
+    const patterns = [
+      /verified\s*safe\s*[•·\-|]?\s*multi-?file\s*direct\s*links/gi,
+      /arena\s*store\s*[•·\-|]?\s*game\s*details/gi
+    ];
+    const walk = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walk.nextNode())) {
+      let val = node.nodeValue || "";
+      let changed = false;
+      for (const re of patterns) {
+        if (re.test(val)) {
+          val = val.replace(re, "");
+          changed = true;
+        }
+      }
+      if (changed) {
+        const trimmed = val.trim();
+        node.nodeValue = trimmed;
+        const parent = node.parentElement;
+        if (parent && !trimmed && (parent.classList.contains("eyebrow") || parent.classList.contains("app-detail-sub"))) {
+          parent.classList.add("hidden");
+        }
+      }
+    }
+  }
+
+  function stripVerificationNotice() {
+    const targetPhrases = [
+      /you will be redirected to the verification page before downloading\.?/gi,
+      /voc[eê] ser[aá] redirecionado para a p[aá]gina de verifica[cç][aã]o antes de baixar\.?/gi,
+      /voc[eê] ser[aá] redirecionado para a p[aá]gina de verifica[cç][aã]o antes do download\.?/gi
+    ];
+    const walk = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walk.nextNode())) {
+      let val = node.nodeValue || "";
+      let changed = false;
+      for (const re of targetPhrases) {
+        if (re.test(val)) {
+          val = val.replace(re, "");
+          changed = true;
+        }
+      }
+      if (changed) {
+        const trimmed = val.trim();
+        node.nodeValue = trimmed;
+        const parent = node.parentElement;
+        if (parent && parent.classList && parent.classList.contains("download-note") && !trimmed) {
+          parent.classList.add("hidden");
+        }
+      }
+    }
+  }
+
+  function rewriteRedirectMessages() {
+    const replacements = [
+      [/voc[eê] est[aá] sendo redirecionado[^.]*\.?/gi, "Abrindo a página oficial de download..."],
+      [/redirecionando( para)?[^.]*\.?/gi, "Abrindo o arquivo..."],
+      [/you are being redirected[^.]*\.?/gi, "Opening the download page..."],
+      [/redirecting( to)?[^.]*\.?/gi, "Opening file..."],
+      [/continuar para o download/gi, "Download"],
+      [/continue to download/gi, "Download"]
+    ];
+
+    const walk = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walk.nextNode())) {
+      let text = node.nodeValue || "";
+      let changed = false;
+      for (const [pattern, replacement] of replacements) {
+        if (pattern.test(text)) {
+          text = text.replace(pattern, replacement);
+          changed = true;
+        }
+      }
+      if (changed) node.nodeValue = text;
+    }
+  }
+
+  function applySafeStoreLabels() {
+    const mapExact = {
+      "obter": "Install",
+      "get": "Install",
+      "continue to download": "Download",
+      "continuar para download": "Download",
+      "baixar": "Download"
+    };
+    const walk = document.createTreeWalker(document.body || document.documentElement, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walk.nextNode())) {
+      const raw = (node.nodeValue || "").trim();
+      if (!raw) continue;
+      const lower = raw.toLowerCase();
+      if (mapExact[lower]) {
+        node.nodeValue = node.nodeValue.replace(raw, mapExact[lower]);
+      }
+    }
+    document.querySelectorAll("a, button, span, div").forEach(el => {
+      if (el.children.length > 0) return;
+      const t = (el.textContent || "").trim().toLowerCase();
+      if (t === "obter" || t === "get") el.textContent = "Install";
+      if (t === "continue to download" || t === "continuar para download" || t === "baixar") {
+        el.textContent = "Download";
+      }
+    });
+  }
+
   function updateLabel() {
     const el = document.getElementById("currentLangLabel");
     if (el) el.textContent = current.toUpperCase();
@@ -62,14 +178,14 @@
       bar.id = "arenaGoogleTranslateBar";
       bar.style.cssText =
         "position:fixed;top:0;left:0;right:0;height:40px;z-index:100004;" +
-        "background:linear-gradient(90deg,#5e0914,#961422);color:#fff8e6;" +
+        "background:linear-gradient(90deg,#0d1526,#1f3a5f);color:#fff8e6;" +
         "border-bottom:2px solid #f5dc8b;display:none;align-items:center;" +
         "justify-content:space-between;padding:0 12px;font-size:12px;font-weight:700;gap:10px;";
       bar.innerHTML =
         '<span style="display:inline-flex;align-items:center;gap:6px;">' + ICON_GLOBE +
         '<span>Google Translate:</span> <strong id="arenaGtLangName">English</strong></span>' +
         '<div style="display:flex;align-items:center;gap:8px;">' +
-        '<select id="arenaGtQuickSelect" style="background:#1c0609;color:#fff8e6;border:1px solid #f5dc8b;border-radius:6px;padding:3px 6px;font-size:12px;">' +
+        '<select id="arenaGtQuickSelect" style="background:#090d16;color:#fff8e6;border:1px solid #f5dc8b;border-radius:6px;padding:3px 6px;font-size:12px;">' +
         LANGS.map(x => '<option value="' + x[0] + '">' + x[1] + '</option>').join("") +
         '</select>' +
         '<button type="button" id="arenaGtResetBtn" style="background:#f5dc8b;color:#26060a;border:0;border-radius:6px;padding:3px 8px;font-weight:800;cursor:pointer;">EN</button>' +
@@ -97,106 +213,6 @@
       void banner.offsetWidth;
       banner.classList.add("is-pulsing");
     }
-
-    let layer = document.querySelector(".arena-celebration-layer");
-    if (!layer) {
-      layer = document.createElement("div");
-      layer.className = "arena-celebration-layer";
-      layer.setAttribute("aria-hidden", "true");
-      document.body.appendChild(layer);
-    }
-
-    // Mensagem central: Feliz Ano Novo 2027
-    const oldBurst = layer.querySelector(".arena-greeting-burst");
-    if (oldBurst) oldBurst.remove();
-    const burst = document.createElement("div");
-    burst.className = "arena-greeting-burst";
-    burst.innerHTML =
-      '<div class="burst-kicker">2027</div>' +
-      '<div class="burst-title">Feliz Ano Novo 2027</div>';
-    layer.appendChild(burst);
-    setTimeout(() => burst.remove(), 5000);
-
-    // Balões coloridos bem visíveis
-    const colors = ["#ff3b6b", "#00e5ff", "#ffd166", "#9b5de5", "#00f59b", "#ff7b00"];
-    for (let i = 0; i < 16; i++) {
-      const b = document.createElement("div");
-      b.className = "arena-balloon";
-      const color = colors[i % colors.length];
-      b.style.left = (Math.random() * 90 + 2).toFixed(1) + "%";
-      b.style.background =
-        "radial-gradient(circle at 30% 28%, rgba(255,255,255,0.68), " +
-        color +
-        " 48%, rgba(0,0,0,0.28) 100%)";
-      b.style.setProperty("--dur", (5.6 + Math.random() * 3.4).toFixed(2) + "s");
-      b.style.setProperty("--delay", (Math.random() * 1.4).toFixed(2) + "s");
-      b.style.setProperty("--drift", (Math.random() * 80 - 40).toFixed(1) + "px");
-      layer.appendChild(b);
-      setTimeout(() => b.remove(), 11000);
-    }
-
-    // Fogos de artifício em canvas
-    let canvas = layer.querySelector(".arena-fireworks-canvas");
-    if (!canvas) {
-      canvas = document.createElement("canvas");
-      canvas.className = "arena-fireworks-canvas";
-      layer.prepend(canvas);
-    }
-    const ctx = canvas.getContext("2d");
-    canvas.width = window.innerWidth;
-    canvas.height = window.innerHeight;
-
-    const particles = [];
-    function createBurst() {
-      const x = Math.random() * canvas.width * 0.8 + canvas.width * 0.1;
-      const y = Math.random() * canvas.height * 0.45 + canvas.height * 0.08;
-      const hue = Math.floor(Math.random() * 360);
-      for (let i = 0; i < 40; i++) {
-        const angle = (Math.PI * 2 * i) / 40 + Math.random() * 0.12;
-        const speed = 1.8 + Math.random() * 4.5;
-        particles.push({
-          x, y,
-          vx: Math.cos(angle) * speed,
-          vy: Math.sin(angle) * speed,
-          alpha: 1,
-          decay: 0.014 + Math.random() * 0.014,
-          color: "hsl(" + hue + ", 100%, 60%)"
-        });
-      }
-    }
-
-    let count = 0;
-    createBurst();
-    const burstTimer = setInterval(() => {
-      createBurst();
-      count += 1;
-      if (count >= 5) clearInterval(burstTimer);
-    }, 850);
-
-    function animate() {
-      ctx.clearRect(0, 0, canvas.width, canvas.height);
-      for (let i = particles.length - 1; i >= 0; i--) {
-        const p = particles[i];
-        p.x += p.vx;
-        p.y += p.vy;
-        p.vy += 0.045;
-        p.alpha -= p.decay;
-        if (p.alpha <= 0) {
-          particles.splice(i, 1);
-          continue;
-        }
-        ctx.globalAlpha = p.alpha;
-        ctx.fillStyle = p.color;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, 2.8, 0, Math.PI * 2);
-        ctx.fill();
-      }
-      ctx.globalAlpha = 1;
-      if (particles.length > 0 || count < 5) {
-        requestAnimationFrame(animate);
-      }
-    }
-    animate();
   }
 
   function celebrateOnceAfterLang() {
@@ -242,12 +258,23 @@
     document.body.appendChild(modal);
 
     modal.querySelector(".arena-language-close").addEventListener("click", () => {
-      try { localStorage.setItem(SELECTED_KEY, "1"); } catch (_) {}
+      try {
+        localStorage.setItem(KEY, current);
+        localStorage.setItem(SELECTED_KEY, "1");
+      } catch (_) {}
+      setCookie(current);
       modal.classList.add("hidden");
       celebrateOnceAfterLang();
     });
     modal.addEventListener("click", e => {
-      if (e.target === modal) modal.classList.add("hidden");
+      if (e.target === modal) {
+        try {
+          localStorage.setItem(KEY, current);
+          localStorage.setItem(SELECTED_KEY, "1");
+        } catch (_) {}
+        setCookie(current);
+        modal.classList.add("hidden");
+      }
     });
     modal.querySelectorAll("[data-lang]").forEach(btn => {
       btn.addEventListener("click", () => choose(btn.dataset.lang));
@@ -277,6 +304,12 @@
     } catch (_) {}
     setCookie(code);
     updateLabel();
+    applySafeStoreLabels();
+    rewriteRedirectMessages();
+    stripVerificationNotice();
+    stripArenaDetailsBadges();
+    setTimeout(applySafeStoreLabels, 400);
+    setTimeout(applySafeStoreLabels, 1500);
     ensureTranslateBar(code);
 
     const modal = document.getElementById("arenaLanguagePopup");
@@ -314,24 +347,17 @@
     }
   };
 
-  function injectSnowLayer() {
-    if (document.querySelector(".xmas-snow-layer")) return;
-    if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const layer = document.createElement("div");
-    layer.className = "xmas-snow-layer";
-    layer.setAttribute("aria-hidden", "true");
-    layer.innerHTML = Array.from({ length: 10 }, (_, i) => {
-      const left = (6 + i * 9) + "%";
-      const dur = (12 + (i % 5) * 2) + "s";
-      const delay = (i % 4) + "s";
-      return '<svg style="left:' + left + ';width:11px;height:11px;animation-duration:' + dur + ';animation-delay:' + delay + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9 4.9 19.1"/></svg>';
-    }).join("");
-    document.body.appendChild(layer);
-  }
+  function injectSnowLayer() {}
 
   function init() {
     ensureModal();
     updateLabel();
+    applySafeStoreLabels();
+    rewriteRedirectMessages();
+    stripVerificationNotice();
+    stripArenaDetailsBadges();
+    setTimeout(applySafeStoreLabels, 400);
+    setTimeout(applySafeStoreLabels, 1500);
     setCookie(current);
     ensureTranslateBar(current);
     injectSnowLayer();
@@ -345,11 +371,24 @@
       btn.addEventListener("click", open);
     }
 
-    // Only show language selector popup on first visit (until user selects or closes it)
-    var alreadySelected = false;
+
     try {
-      alreadySelected = localStorage.getItem(SELECTED_KEY) === "1";
+      const obs = new MutationObserver(() => {
+        stripVerificationNotice();
+        stripArenaDetailsBadges();
+        applySafeStoreLabels();
+      });
+      obs.observe(document.body || document.documentElement, { childList: true, subtree: true });
     } catch (_) {}
+
+    // v17: Only show language selector popup if user has not selected/saved a language yet
+    let alreadySelected = false;
+    try {
+      alreadySelected = localStorage.getItem(SELECTED_KEY) === "1" || Boolean(localStorage.getItem(KEY));
+    } catch (_) {}
+    if (!alreadySelected && /(?:^|;\s*)googtrans=/.test(document.cookie || "")) {
+      alreadySelected = true;
+    }
     if (!alreadySelected) {
       open();
     }
