@@ -774,7 +774,7 @@ window.ARENA_GAMES = [
     "downloadConfig": {
         "provider": "none",
         "shortlink": "",
-        "linkvertise": "",
+        "linkvertise": "https://direct-link.net/1275086/eoCysoM70FWP",
         "tutorial": "https://youtu.be/ZbHJG_iFre8",
         "shrinkmeTutorial": "https://youtu.be/ZbHJG_iFre8",
         "linkvertiseTutorial": "https://youtu.be/0bMlw7H3U2k",
