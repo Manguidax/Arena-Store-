@@ -760,6 +760,31 @@ window.ARENA_GAMES = [
         "apk": "https://dl.apkvision.org/god-of-war-ascension/Ascension-Recomp-v1.0.3-full-apkvision.apk",
         "obb": "https://dl.apkvision.net/god-of-war-ascension/God-of-War-Ascension-apkvision.7z"
     }
-}
+},
+{
+    "id": "watch-dogs-2-4064",
+    "title": "Watch Dogs 2",
+    "category": "Ports",
+    "size": "28GB",
+    "rating": 4.9,
+    "featured": true,
+    "icon": "https://apkvision.org/wp-content/uploads/2026/12/Watch-Dogs-2-Icon-140x140.jpg",
+    "banner": "https://img.apkvision.org/watch-dogs-2/watch-dogs-2-5.webp",
+    "description": "Watch Dogs 2 puts you in the shoes of Marcus Holloway, a young hacker who joins DedSec to take down ctOS 2.0, the surveillance system tracking people across the San Francisco Bay Area. Scout a guarded compound with your quadcopter, slip a remote-controlled Jumper past security, and steal the data without ever leaving your hiding spot. If things go sideways, grab a motorcycle and send a driverless car into the path of the cops chasing you. Every new follower gives DedSec more computing power, turning even the busiest streets into your playground",
+    "downloadConfig": {
+        "provider": "none",
+        "shortlink": "",
+        "linkvertise": "",
+        "tutorial": "https://youtu.be/ZbHJG_iFre8",
+        "shrinkmeTutorial": "https://youtu.be/ZbHJG_iFre8",
+        "linkvertiseTutorial": "https://youtu.be/0bMlw7H3U2k",
+        "linkvertiseTutorial1": "https://youtu.be/0bMlw7H3U2k",
+        "linkvertiseTutorial2": "https://youtu.be/SlbmVHxVrvs"
+    },
+    "universalPackages": {
+        "apk": "https://apkvision.org/games/action/watch-dogs-2-136673/download/v1.0.6-apk/",
+        "obb": "https://dl.apkvision.net/watch-dogs-2/Watch-Dogs-2-apkvision.rar"
+    }
+},
 
 ];
